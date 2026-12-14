@@ -1,9 +1,9 @@
 {
   "date": "2026-12-14",
-  "weather": "Budapest: high 7°C, low −3°C, gusty, chance of light snow.",
+  "weather": "Budapest: high 5°C, low −3°C, light rain early, then brighter; windy.",
   "note": {
     "from": "Vincent",
-    "text": ""
+    "text": "Last exam before a well-earned break in both Bangkok and Toronto. Love you so much, and so excited for the next few months!!"
   },
   "snapshot": {
     "asof": "Friday's close",
@@ -29,7 +29,7 @@
       [
         "CAD/HUF",
         "",
-        "237",
+        "238",
         ""
       ],
       [
@@ -43,15 +43,15 @@
   "briefs": [
     {
       "kicker": "Markets",
-      "headline": "A week of rate decisions, with oil setting the mood",
+      "headline": "Oil bounces as Iran and the US dispute what happened in Hormuz",
       "body": [
-        "Three major central banks are expected to raise interest rates within about a day of each other this week. The European Central Bank and the Bank of England both decide on Thursday, and economists expect a quarter-point rise from each: the ECB's deposit rate to 2.75% and the Bank of England's rate to 4.25%. All 73 economists in a Reuters poll expect the ECB move; the British one is seen as the closer call. The Bank of Japan follows on Friday, with a rise to 1.50% expected.",
-        "They follow the US Federal Reserve, which raised rates last week for the second time in four months and signalled more to come in 2027. Markets took that badly. The S&P 500 lost 3.2% over the week, including a 2.9% fall on Thursday alone, and European shares closed on Friday at a two-week low. This morning they opened slightly higher.",
-        "Oil is the other moving part. Crude fell more than 7% last week to its lowest since August, after the US House narrowly backed a resolution to end the war with Iran unless Congress authorises it. It rebounded this morning on fears of more Houthi attacks on Saudi Arabia, after the group claimed five strikes on Saturday, including on Jeddah port and a pipeline pumping station."
+        "Oil prices rose on Monday after their worst week in months. Before European markets opened, Brent crude, the international benchmark, was up 0.84% at $85.48 a barrel, and the US benchmark, WTI, was up 0.78% at $77.80. On Friday both had dropped to their lowest since August, ending the week more than 7% down.",
+        "The rebound follows two sets of claims that nobody has been able to check. Iran's Revolutionary Guards say that five tankers have hit naval mines and caught fire in or near the Strait of Hormuz since Sunday. US Central Command says no ships were hit and that the main routes through the strait have been cleared of mines. Separately, Yemen's Houthis said on Saturday that they had carried out five attacks on Saudi targets, including the port of Jeddah and a pumping station on the pipeline that carries Saudi oil west to the Red Sea. Saudi Arabia did not immediately comment.",
+        "Supply itself looks comfortable. No large loss of oil has been confirmed, and the International Energy Agency still expects a surplus in 2027, though on Friday it cut that forecast to 2.5 million barrels a day from 3.8 million."
       ],
       "why": [
-        "This is the textbook chain running in real time. Energy prices feed inflation, inflation drives rate decisions, and rates set the discount rate used to value every share and bond. When rates rise, profits expected far in the future are worth less today, which hits growth stocks hardest.",
-        "Watch the euro too. It is trading near a 21-month low against the dollar even though the ECB is about to raise rates. Currencies respond to the gap between two economies' rates, and the Fed is moving faster. The hikes themselves are already priced in, so the part of Thursday that can move markets is what each bank says about 2027."
+        "This is what a risk premium looks like. The price of oil reflects today's supply and demand plus the market's estimate of how likely a disruption is, multiplied by how bad it would be. A claim that may be false can still move the price, because traders only have to think it slightly more likely to be true.",
+        "Check the size of the move. A barrel worth 100 that falls 7% is worth 93; a rise of 0.84% takes it to about 93.8. So Monday's bounce recovered roughly an eighth of last week's fall. The market is treating the mine reports as a risk, not a fact. Insurers are also charging more to cover ships in the area, so freight costs rise even if no barrel is lost."
       ],
       "sources": [
         [
@@ -59,177 +59,138 @@
           "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows"
         ],
         [
-          "Morningstar",
-          "https://global.morningstar.com/en-eu/economy/ecb-rate-decision-what-expect-dec-17"
+          "Commodity Board",
+          "https://commodity-board.com/crude-oil-prices-rebound-on-reported-mine-strikes-near-hormuz"
         ],
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/article/ai-trade-set-for-2-key-rebuttals-lutnick-heads-for-congress-g20-kicks-off-what-to-watch-this-week-101735555.html"
+          "Just Security",
+          "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
         ]
       ],
-      "short": "A week of rate decisions",
-      "standfirst": "Three central banks decide within a day of each other, and oil is moving again."
+      "short": "Oil bounces on Hormuz mine claims",
+      "standfirst": "Crude recovers a little of last week's 7% fall after claims about mines that Washington denies."
     },
     {
       "kicker": "World",
-      "headline": "Britain blames Russia for a cyberattack on its energy sector",
+      "headline": "Trump says Russia and Ukraine have agreed a Christmas truce",
       "body": [
-        "The UK government said on Monday it is almost certain that Russia's FSB security service was behind a cyberattack on a target in Britain's energy sector in June. It called the attack the first of its kind by the Russian state against the UK. The target has not been named. Officials said the impact was limited and that energy supply was never at risk, and they did not explain why the announcement came six months later.",
-        "Britain has sanctioned the FSB unit it holds responsible, known as Centre 16, and says it briefed energy company chief executives on protecting their systems. The same unit was blamed for an attack on Poland's power grid in December 2025. The Kremlin's spokesman, Dmitry Peskov, called the accusation baseless.",
-        "Prime Minister Andy Burnham spoke on his way to the G20 summit in Miami, which Vladimir Putin is due to address by video link. Britain's most senior military officer is expected to warn tonight that Russia will step up this kind of activity against NATO countries in 2027: attacks that do damage but stay below the level that would bring a military response."
+        "Opening the G20 summit in Miami on Monday, Donald Trump said Russia and Ukraine had agreed to stop fighting from 24 to 26 December. He said the dates had been added minutes earlier and called it a complete ceasefire. It would sit alongside two pauses announced last week: 31 December to 2 January, and 6 to 8 January, when Orthodox Christians celebrate Christmas.",
+        "Russia's defence ministry has listed the December dates in its own statement. Volodymyr Zelenskyy has said Ukraine supports a holiday ceasefire and is ready to observe one, adding that a Christmas truce could be the beginning of peace. When he last spoke about the December dates in detail, on Friday, he described them as under discussion.",
+        "The sides tell the origin differently. A Kremlin aide says Vladimir Putin proposed the truces; Zelenskyy says the proposal was American.",
+        "A prisoner exchange is planned too: 1,702 people from each side, which the Kremlin aide said could happen on 15 and 16 December. The war, now in its fifth year, has not slowed in the meantime. On Friday a car bomb killed four people in Kyiv, and Russian strikes on buses in Zaporizhzhia killed at least 20; reports differ on the exact toll."
       ],
       "why": [
-        "Markets barely moved, and that is the point worth noticing. Risks like this are hard to price because they are rare, hard to verify and potentially very costly. Finance calls that tail risk. It tends to show up slowly, in higher insurance premiums, bigger security budgets and a higher cost of capital for utilities and grid operators, and then suddenly, when an attack succeeds.",
-        "It also shows sanctions used as a signal. Freezing the UK assets of a Russian intelligence unit changes little in money terms. The audience is other governments, and the companies that now have to show regulators they took the warning seriously. For anyone going into banking or risk, this is why operational resilience has become a regulatory subject in its own right."
+        "Count the days. From 24 December to 8 January is 16 days, and the three pauses cover nine of them. That is a lot of quiet, but each pause has an end date, and that matters for how anyone prices it.",
+        "Investors value what they expect to last. A truce that expires changes little by itself; what matters is whether it raises the odds of a permanent settlement. Earlier pauses in this war were short.",
+        "It is also a lesson in commitment. An announcement costs nothing to make. An exchange of 3,404 prisoners is an action each side can see the other carry out, which is why it is the part of this week to watch."
       ],
       "sources": [
         [
+          "Anadolu Agency",
+          "https://www.aa.com.tr/en/americas/trump-says-russia-ukraine-agree-to-additional-christmas-ceasefire/4158657"
+        ],
+        [
+          "CBS News via Yahoo",
+          "https://www.yahoo.com/news/world/articles/russian-confirms-ukraine-ceasefire-over-141529231.html"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+        ],
+        [
           "Euronews",
-          "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
-        ],
-        [
-          "PBS NewsHour (AP)",
-          "https://www.pbs.org/newshour/world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june"
-        ],
-        [
-          "Kyiv Independent",
-          "https://kyivindependent.com/uk-sanctions-russian-fsb-linked-cyber-unit-over-attacks-on-its-energy-sector/"
+          "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap"
         ]
       ],
-      "short": "Britain blames Russia for a cyberattack"
+      "short": "A Christmas truce, says Trump"
     }
   ],
   "budapest": {
     "kicker": "Budapest",
-    "headline": "ROOTS. On Fire.",
-    "where": "Zrínyi utca 14, District V",
+    "headline": "Matteo's Italian Classics",
+    "where": "Klauzál tér 12, District VII",
     "body": [
-      "A new restaurant a few minutes' walk from St Stephen's Basilica. The cooking draws on Levantine and Moroccan flavours, and much of it is done over open fire. Vegetables lead the menu, though it isn't vegetarian: there is flank steak and fried chicken alongside ember-roasted kapia pepper with labneh and smoked walnut cream.",
-      "Wine is the focus, mostly natural, and there are cocktails. The kitchen is open to the room, and the two founders, who also designed the interior, work the floor themselves.",
-      "We Love Budapest didn't list prices or opening hours, so check before you go."
+      "A homestyle Italian restaurant that opened its second branch on Klauzál tér in early November; the first is in the Rákóczi Market Hall. The founder, Matteo, was born in Florence.",
+      "The menu is the food of an Italian family kitchen: lasagne in several versions, meatballs, aubergine parmigiana, a rich tomato soup, and tiramisu to finish. Many ingredients are brought from Italy, while the vegetables and milk are Hungarian.",
+      "It is open every day from 10am to 10pm. We Love Budapest did not give prices."
     ],
     "sources": [
       [
         "We Love Budapest",
-        "https://welovebudapest.com/en/article/2026/11/27/roots-on-fire-has-arrived-budapest-s-new-restaurant-with-a-fiery-atmosphere/"
+        "https://welovebudapest.com/en/article/2026/11/16/matteo-s-italian-classics-opens-second-budapest-location-near-klauzal-square/"
       ]
     ],
-    "short": "ROOTS. On Fire."
-  },
-  "job": {
-    "kicker": "Job of the day",
-    "headline": "Global Graduate Programme in Finance",
-    "employer": "British American Tobacco, Budapest",
-    "facts": [
-      [
-        "Format",
-        "18-month rotational programme on a permanent contract, with training at the company's graduate academy"
-      ],
-      [
-        "Open until",
-        "Rolling; no closing date shown"
-      ],
-      [
-        "Asks for",
-        "A degree in finance, economics or business from the last three years, fluent English, and openness to moving within Hungary or abroad"
-      ],
-      [
-        "Check first",
-        "A category B driving licence is required"
-      ]
-    ],
-    "why": "Rotations across finance teams are a quick way to find out which side of corporate finance suits you, and a multinational's graduate scheme is recognised by employers elsewhere in Europe.",
-    "sources": [
-      [
-        "Listing on Indeed Hungary",
-        "https://hu.indeed.com/viewjob?jk=3a4bba943c23fb31"
-      ]
-    ],
-    "short": "Graduate finance programme, BAT"
+    "short": "Matteo's Italian Classics"
   },
   "languages": [
     {
       "language": "Hungarian",
       "level": "B1/B2",
-      "title": "Magyar: alanyi vagy tárgyas?",
-      "instruction": "Choose the right verb form. Is the object indefinite or definite?",
-      "numbered": true,
+      "title": "Magyar: lakást keresek",
+      "instruction": "Complete the phone call with the words below.",
+      "bank": [
+        "emeleten",
+        "kaució",
+        "megnézni",
+        "Kiadó",
+        "rezsi",
+        "bútorozott"
+      ],
+      "numbered": false,
       "lines": [
-        "Minden reggel (olvasok / olvasom) újságot.",
-        "(Ismersz / Ismered) azt a kávézót a Bartók Béla úton?",
-        "Tegnap este (láttunk / láttuk) egy jó filmet.",
-        "(Szeretek / Szeretem) a magyar konyhát.",
-        "Hol (vettél / vetted) ezt a kabátot?",
-        "(Kérek / Kérem) egy kávét."
+        "— Jó napot kívánok! A hirdetés miatt telefonálok. ___ még a lakás?",
+        "— Igen, még szabad.",
+        "— Hányadik ___ van?",
+        "— A harmadikon, és van lift.",
+        "— A lakás ___?",
+        "— Igen, minden van benne, ágy és mosógép is.",
+        "— Mennyi a ___ havonta?",
+        "— Télen körülbelül negyvenezer forint.",
+        "— És mennyi a ___?",
+        "— Kéthavi bérleti díj.",
+        "— Mikor lehet ___ a lakást?",
+        "— Holnap délután ötkor jó lesz?"
       ],
-      "translate": "Translate: Do you know this restaurant?",
+      "translate": "Translate: The flat is on the second floor.",
       "answers": [
-        "<b>olvasok</b>: újságot has no article, so the object is indefinite.",
-        "<b>Ismered</b>: azt a kávézót is a definite object.",
-        "<b>láttunk</b>: egy marks an indefinite object.",
-        "<b>Szeretem</b>: a magyar konyhát is definite.",
-        "<b>vetted</b>: ezt a kabátot is definite.",
-        "<b>Kérek</b>: egy kávét is indefinite."
+        "<b>Kiadó</b> még a lakás? (Is the flat still to let?)",
+        "Hányadik <b>emeleten</b> van?",
+        "A lakás <b>bútorozott</b>? (furnished)",
+        "Mennyi a <b>rezsi</b> havonta? (the monthly bills)",
+        "És mennyi a <b>kaució</b>? (the deposit)",
+        "Mikor lehet <b>megnézni</b> a lakást?"
       ],
-      "translate_answer": "Ismered ezt az éttermet?"
+      "translate_answer": "A lakás a második emeleten van."
     },
     {
       "language": "French",
       "level": "A1/A2",
-      "title": "Français : au café",
-      "instruction": "Complete the conversation with the words below.",
-      "bank": [
-        "voudrais",
-        "combien",
-        "avez",
-        "prends",
-        "l'addition"
-      ],
-      "numbered": false,
+      "title": "Français : au, à la, à l' ou aux ?",
+      "instruction": "Choose the right form of à + article.",
+      "numbered": true,
       "lines": [
-        "— Bonjour ! Vous ___ choisi ?",
-        "— Oui, je ___ un café crème, s'il vous plaît.",
-        "— Et avec ça ?",
-        "— Je ___ aussi un croissant.",
-        "Un peu plus tard…",
-        "— ___, s'il vous plaît.",
-        "— Bien sûr.",
-        "— C'est ___ ?",
-        "— Six euros cinquante."
+        "Je vais (au / à la / à l' / aux) boulangerie.",
+        "Nous allons (au / à la / à l' / aux) cinéma ce soir.",
+        "Elle habite (au / à la / à l' / aux) États-Unis.",
+        "Tu vas (au / à la / à l' / aux) université en bus ?",
+        "Ils sont (au / à la / à l' / aux) restaurant.",
+        "Le professeur parle (au / à la / à l' / aux) étudiants."
       ],
-      "translate": "Translate: I would like a tea, please.",
+      "translate": "Translate: I am going to the bank.",
       "answers": [
-        "Vous <b>avez</b> choisi ?",
-        "je <b>voudrais</b> un café crème",
-        "Je <b>prends</b> aussi un croissant.",
-        "<b>L'addition</b>, s'il vous plaît.",
-        "C'est <b>combien</b> ?"
+        "<b>à la</b>: boulangerie is feminine.",
+        "<b>au</b>: cinéma is masculine, and à + le becomes au.",
+        "<b>aux</b>: États-Unis is plural, and à + les becomes aux.",
+        "<b>à l'</b>: université begins with a vowel.",
+        "<b>au</b>: restaurant is masculine.",
+        "<b>aux</b>: étudiants is plural."
       ],
-      "translate_answer": "Je voudrais un thé, s'il vous plaît."
+      "translate_answer": "Je vais à la banque."
     }
   ],
-  "quiz": {
-    "title": "The Friday quiz",
-    "label": "A Friday feature, shown here as a sample",
-    "questions": [
-      "Which planet in the solar system has the shortest day?",
-      "What is the smallest country in the world by area?",
-      "Which chemical element has the symbol Au?",
-      "In which year did euro notes and coins enter circulation?",
-      "Which river flows through more countries than any other?"
-    ],
-    "answers": [
-      "Jupiter. It rotates once in just under ten hours.",
-      "Vatican City.",
-      "Gold.",
-      "2002. The euro had existed as an accounting currency since 1999.",
-      "The Danube, which passes through ten, including Hungary."
-    ],
-    "short": "Friday quiz"
-  },
-  "weather_home": "Vaughan: high 4°C, low 1°C, rain all day.",
+  "weather_home": "Vaughan: high 5°C, low 2°C, heavy rain through the day.",
   "on_this_day": {
-    "year": "1911",
-    "text": "Roald Amundsen and his team became the first people to reach the South Pole."
+    "year": "1900",
+    "text": "Max Planck presented his idea that energy comes in separate packets, or quanta, to the German Physical Society in Berlin, the starting point of quantum physics."
   }
 }
