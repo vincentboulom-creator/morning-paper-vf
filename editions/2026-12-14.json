@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-14",
+  "weather": "Budapest: high 7°C, low −3°C, gusty, chance of light snow.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Friday's close",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "7,066",
+        "+0.3%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "644",
+        "−0.6%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "143,410",
+        "−1.7%"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "237",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "4.88%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Markets",
+      "headline": "A week of rate decisions, with oil setting the mood",
+      "body": [
+        "Three major central banks are expected to raise interest rates within about a day of each other this week. The European Central Bank and the Bank of England both decide on Thursday, and economists expect a quarter-point rise from each: the ECB's deposit rate to 2.75% and the Bank of England's rate to 4.25%. All 73 economists in a Reuters poll expect the ECB move; the British one is seen as the closer call. The Bank of Japan follows on Friday, with a rise to 1.50% expected.",
+        "They follow the US Federal Reserve, which raised rates last week for the second time in four months and signalled more to come in 2027. Markets took that badly. The S&P 500 lost 3.2% over the week, including a 2.9% fall on Thursday alone, and European shares closed on Friday at a two-week low. This morning they opened slightly higher.",
+        "Oil is the other moving part. Crude fell more than 7% last week to its lowest since August, after the US House narrowly backed a resolution to end the war with Iran unless Congress authorises it. It rebounded this morning on fears of more Houthi attacks on Saudi Arabia, after the group claimed five strikes on Saturday, including on Jeddah port and a pipeline pumping station."
+      ],
+      "why": [
+        "This is the textbook chain running in real time. Energy prices feed inflation, inflation drives rate decisions, and rates set the discount rate used to value every share and bond. When rates rise, profits expected far in the future are worth less today, which hits growth stocks hardest.",
+        "Watch the euro too. It is trading near a 21-month low against the dollar even though the ECB is about to raise rates. Currencies respond to the gap between two economies' rates, and the Fed is moving faster. The hikes themselves are already priced in, so the part of Thursday that can move markets is what each bank says about 2027."
+      ],
+      "sources": [
+        [
+          "Euronews",
+          "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows"
+        ],
+        [
+          "Morningstar",
+          "https://global.morningstar.com/en-eu/economy/ecb-rate-decision-what-expect-dec-17"
+        ],
+        [
+          "Yahoo Finance",
+          "https://finance.yahoo.com/markets/article/ai-trade-set-for-2-key-rebuttals-lutnick-heads-for-congress-g20-kicks-off-what-to-watch-this-week-101735555.html"
+        ]
+      ],
+      "short": "A week of rate decisions",
+      "standfirst": "Three central banks decide within a day of each other, and oil is moving again."
+    },
+    {
+      "kicker": "World",
+      "headline": "Britain blames Russia for a cyberattack on its energy sector",
+      "body": [
+        "The UK government said on Monday it is almost certain that Russia's FSB security service was behind a cyberattack on a target in Britain's energy sector in June. It called the attack the first of its kind by the Russian state against the UK. The target has not been named. Officials said the impact was limited and that energy supply was never at risk, and they did not explain why the announcement came six months later.",
+        "Britain has sanctioned the FSB unit it holds responsible, known as Centre 16, and says it briefed energy company chief executives on protecting their systems. The same unit was blamed for an attack on Poland's power grid in December 2025. The Kremlin's spokesman, Dmitry Peskov, called the accusation baseless.",
+        "Prime Minister Andy Burnham spoke on his way to the G20 summit in Miami, which Vladimir Putin is due to address by video link. Britain's most senior military officer is expected to warn tonight that Russia will step up this kind of activity against NATO countries in 2027: attacks that do damage but stay below the level that would bring a military response."
+      ],
+      "why": [
+        "Markets barely moved, and that is the point worth noticing. Risks like this are hard to price because they are rare, hard to verify and potentially very costly. Finance calls that tail risk. It tends to show up slowly, in higher insurance premiums, bigger security budgets and a higher cost of capital for utilities and grid operators, and then suddenly, when an attack succeeds.",
+        "It also shows sanctions used as a signal. Freezing the UK assets of a Russian intelligence unit changes little in money terms. The audience is other governments, and the companies that now have to show regulators they took the warning seriously. For anyone going into banking or risk, this is why operational resilience has become a regulatory subject in its own right."
+      ],
+      "sources": [
+        [
+          "Euronews",
+          "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
+        ],
+        [
+          "PBS NewsHour (AP)",
+          "https://www.pbs.org/newshour/world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june"
+        ],
+        [
+          "Kyiv Independent",
+          "https://kyivindependent.com/uk-sanctions-russian-fsb-linked-cyber-unit-over-attacks-on-its-energy-sector/"
+        ]
+      ],
+      "short": "Britain blames Russia for a cyberattack"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "ROOTS. On Fire.",
+    "where": "Zrínyi utca 14, District V",
+    "body": [
+      "A new restaurant a few minutes' walk from St Stephen's Basilica. The cooking draws on Levantine and Moroccan flavours, and much of it is done over open fire. Vegetables lead the menu, though it isn't vegetarian: there is flank steak and fried chicken alongside ember-roasted kapia pepper with labneh and smoked walnut cream.",
+      "Wine is the focus, mostly natural, and there are cocktails. The kitchen is open to the room, and the two founders, who also designed the interior, work the floor themselves.",
+      "We Love Budapest didn't list prices or opening hours, so check before you go."
+    ],
+    "sources": [
+      [
+        "We Love Budapest",
+        "https://welovebudapest.com/en/article/2026/11/27/roots-on-fire-has-arrived-budapest-s-new-restaurant-with-a-fiery-atmosphere/"
+      ]
+    ],
+    "short": "ROOTS. On Fire."
+  },
+  "job": {
+    "kicker": "Job of the day",
+    "headline": "Global Graduate Programme in Finance",
+    "employer": "British American Tobacco, Budapest",
+    "facts": [
+      [
+        "Format",
+        "18-month rotational programme on a permanent contract, with training at the company's graduate academy"
+      ],
+      [
+        "Open until",
+        "Rolling; no closing date shown"
+      ],
+      [
+        "Asks for",
+        "A degree in finance, economics or business from the last three years, fluent English, and openness to moving within Hungary or abroad"
+      ],
+      [
+        "Check first",
+        "A category B driving licence is required"
+      ]
+    ],
+    "why": "Rotations across finance teams are a quick way to find out which side of corporate finance suits you, and a multinational's graduate scheme is recognised by employers elsewhere in Europe.",
+    "sources": [
+      [
+        "Listing on Indeed Hungary",
+        "https://hu.indeed.com/viewjob?jk=3a4bba943c23fb31"
+      ]
+    ],
+    "short": "Graduate finance programme, BAT"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: alanyi vagy tárgyas?",
+      "instruction": "Choose the right verb form. Is the object indefinite or definite?",
+      "numbered": true,
+      "lines": [
+        "Minden reggel (olvasok / olvasom) újságot.",
+        "(Ismersz / Ismered) azt a kávézót a Bartók Béla úton?",
+        "Tegnap este (láttunk / láttuk) egy jó filmet.",
+        "(Szeretek / Szeretem) a magyar konyhát.",
+        "Hol (vettél / vetted) ezt a kabátot?",
+        "(Kérek / Kérem) egy kávét."
+      ],
+      "translate": "Translate: Do you know this restaurant?",
+      "answers": [
+        "<b>olvasok</b>: újságot has no article, so the object is indefinite.",
+        "<b>Ismered</b>: azt a kávézót is a definite object.",
+        "<b>láttunk</b>: egy marks an indefinite object.",
+        "<b>Szeretem</b>: a magyar konyhát is definite.",
+        "<b>vetted</b>: ezt a kabátot is definite.",
+        "<b>Kérek</b>: egy kávét is indefinite."
+      ],
+      "translate_answer": "Ismered ezt az éttermet?"
+    },
+    {
+      "language": "French",
+      "level": "A1/A2",
+      "title": "Français : au café",
+      "instruction": "Complete the conversation with the words below.",
+      "bank": [
+        "voudrais",
+        "combien",
+        "avez",
+        "prends",
+        "l'addition"
+      ],
+      "numbered": false,
+      "lines": [
+        "— Bonjour ! Vous ___ choisi ?",
+        "— Oui, je ___ un café crème, s'il vous plaît.",
+        "— Et avec ça ?",
+        "— Je ___ aussi un croissant.",
+        "Un peu plus tard…",
+        "— ___, s'il vous plaît.",
+        "— Bien sûr.",
+        "— C'est ___ ?",
+        "— Six euros cinquante."
+      ],
+      "translate": "Translate: I would like a tea, please.",
+      "answers": [
+        "Vous <b>avez</b> choisi ?",
+        "je <b>voudrais</b> un café crème",
+        "Je <b>prends</b> aussi un croissant.",
+        "<b>L'addition</b>, s'il vous plaît.",
+        "C'est <b>combien</b> ?"
+      ],
+      "translate_answer": "Je voudrais un thé, s'il vous plaît."
+    }
+  ],
+  "quiz": {
+    "title": "The Friday quiz",
+    "label": "A Friday feature, shown here as a sample",
+    "questions": [
+      "Which planet in the solar system has the shortest day?",
+      "What is the smallest country in the world by area?",
+      "Which chemical element has the symbol Au?",
+      "In which year did euro notes and coins enter circulation?",
+      "Which river flows through more countries than any other?"
+    ],
+    "answers": [
+      "Jupiter. It rotates once in just under ten hours.",
+      "Vatican City.",
+      "Gold.",
+      "2002. The euro had existed as an accounting currency since 1999.",
+      "The Danube, which passes through ten, including Hungary."
+    ],
+    "short": "Friday quiz"
+  },
+  "weather_home": "Vaughan: high 4°C, low 1°C, rain all day.",
+  "on_this_day": {
+    "year": "1911",
+    "text": "Roald Amundsen and his team became the first people to reach the South Pole."
+  }
+}
