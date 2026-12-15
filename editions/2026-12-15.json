@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-15",
+  "weather": "Budapest: high 4°C, about −2°C at dawn; a rain or snow shower possible this morning, then cloudy.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Monday's close",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "6,985",
+        "−1.2%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "about 642",
+        "−0.2%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "143,229",
+        "−0.1%"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "238",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "4.86%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Markets",
+      "headline": "Wall Street slides again as rate rises and AI doubts bite",
+      "body": [
+        "US shares fell on Monday for a second week running. The S&P 500 lost 1.15% to close at 6,984.58, the Nasdaq Composite fell 1.18% and the Dow Jones 1.01%.",
+        "Two worries are doing the work. The first is interest rates. The Federal Reserve raised its rate on 9 December, and on Monday the head of its St. Louis branch, Alberto Musalem, said he expects a few more increases. The second is artificial intelligence. Investors are asking how the huge spending on data centres will be paid for, after Nvidia flagged financing risks in a filing last week and a data-centre builder, Nscale, paused a project for lack of funding. Chipmakers gave up early gains.",
+        "Money moved to safer places. The yield on the 10-year US Treasury bond slipped to 4.86% as investors bought bonds, and the dollar strengthened. The VIX, an index of how much swing traders expect in share prices, rose to 24.61.",
+        "The S&P 500 now sits 10.67% below the record of 7,818.93 it set on 6 October. A fall of more than 10% from a peak is what traders call a correction."
+      ],
+      "why": [
+        "This is discounting at work. A share is worth its future cash flows, each divided by (1 + r) for every year you wait. Technology firms promise most of their cash far in the future, so their value is the most sensitive to r.",
+        "Try it. A payment of 100 due in ten years is worth 100 / 1.08^10 = 46.3 today at a discount rate of 8%. Raise the rate to 9% and it is worth 42.2, a fall of almost 9% from a single percentage point. The same change takes a payment due next year only from 92.6 to 91.7.",
+        "The AI worry hits the other half of the formula: not the rate, but whether the cash flows arrive at all."
+      ],
+      "sources": [
+        [
+          "Portfolio Terminal",
+          "https://portfolio-terminal.com/markets/stock-market-close/december-14-2026"
+        ],
+        [
+          "Babypips",
+          "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14"
+        ],
+        [
+          "Stock Titan",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+        ]
+      ],
+      "short": "Wall Street slides into a correction",
+      "standfirst": "The S&P 500 is now more than 10% below October's record, with the Fed raising rates and investors questioning who pays for AI."
+    },
+    {
+      "kicker": "World",
+      "headline": "Israel's new government orders an inquiry into 7 October",
+      "body": [
+        "Israel's cabinet voted unanimously on Monday to set up a state commission of inquiry into the failures around the Hamas-led attack of 7 October 2023, in which about 1,200 people were killed. It was one of the first acts of the government of Gadi Eisenkot, a former army chief who defeated Benjamin Netanyahu and had promised the inquiry in his campaign.",
+        "A state commission is the most independent kind of inquiry in Israeli law, because the government does not choose its members. The president of the Supreme Court, Yitzhak Amit, will pick them after consulting the country's president, Isaac Herzog, and others. UPI reports that there will be five members and that they can compel witnesses to appear. According to the Jewish Telegraphic Agency, the commission will look back as far as the end of the 2014 Gaza war, a period that includes Eisenkot's own years at the head of the army, and should give interim findings within a year and final ones within two.",
+        "Netanyahu's government had refused to create such a body, first on the grounds that the country was still at war, later because it did not trust the Supreme Court to choose a fair panel. Netanyahu now calls the inquiry a political whitewash with its conclusions decided in advance, and his Likud party calls it biased.",
+        "Groups of survivors and bereaved families welcomed the vote. Other bereaved families protested outside the prime minister's office, angry that Eisenkot's coalition relies on Arab parties."
+      ],
+      "why": [
+        "The design answers a problem you will know from corporate governance: nobody should choose their own auditor. A firm's managers do not appoint the people who check their accounts, for the same reason that ministers here do not appoint the people who will judge them. Eisenkot himself is expected to be questioned.",
+        "The weak point is acceptance. An audit is only useful if readers trust the auditor, and a large part of Israel's public distrusts the court that names this panel."
+      ],
+      "sources": [
+        [
+          "Jewish Telegraphic Agency",
+          "https://www.jta.org/2026/12/14/israel/eisenkot-government-unanimously-approves-oct-7-state-commission-of-inquiry"
+        ],
+        [
+          "UPI via Yahoo",
+          "https://www.yahoo.com/news/politics/articles/eisenkots-cabinet-votes-establish-oct-150326860.html"
+        ]
+      ],
+      "short": "Israel opens its 7 October inquiry"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "Roots on Fire",
+    "where": "Zrínyi utca 14, District V",
+    "body": [
+      "A new restaurant a short walk from the Basilica, built around cooking over open fire. It is the first restaurant from Kinga Nyoszoli and Péter Kovács-Hidas, the pair behind the design studio Studio Arkhéo, and both work the floor themselves. The chefs, Máté Ascher and Jani Lázár, came from Hachi and Déryné.",
+      "The food is Moroccan and Levantine with a Mediterranean lean, heavy on vegetables without being vegetarian, and the menu changes from day to day. We Love Budapest mentions kapia peppers roasted in the embers and served with labneh, flank steak with baba ganoush, and laffa flatbread baked at 600°C. The drinks list leans on natural wine, and the cocktails are said to be good.",
+      "We Love Budapest did not give prices or opening hours, so check before you go."
+    ],
+    "sources": [
+      [
+        "We Love Budapest",
+        "https://welovebudapest.com/en/article/2026/11/27/roots-on-fire-has-arrived-budapest-s-new-restaurant-with-a-fiery-atmosphere/"
+      ]
+    ],
+    "short": "Roots on Fire"
+  },
+  "job": {
+    "kicker": "Job of the day",
+    "headline": "2027 Finance Internship Program",
+    "employer": "Morgan Stanley, Budapest",
+    "facts": [
+      [
+        "Type",
+        "Internship for current students, 20, 30 or 40 hours a week, flexible around classes"
+      ],
+      [
+        "Work",
+        "Daily financial reporting and one-off reports for teams such as FP&A, Valuation Control, Treasury and the corporate controllers"
+      ],
+      [
+        "Asks for",
+        "Bachelor's or higher studies under way in finance, accounting, business or economics; basic accounting; confident Excel (VBA a plus); a good grasp of shares, bonds and derivatives"
+      ],
+      [
+        "Languages",
+        "Fluent English, spoken and written. Hungarian is not mentioned"
+      ],
+      [
+        "Apply",
+        "With an English CV. No deadline is shown; the firm recruits on a rolling basis and advises applying early"
+      ],
+      [
+        "Unusual",
+        "You can rotate to another team after six months, and it can lead to an extension or a full-time offer after graduation"
+      ]
+    ],
+    "why": "It is an internship, not a graduate job, but it fits around a master's timetable and can turn into a full-time offer. The listing was read on an aggregator, Expertini, where it is marked active; check Morgan Stanley's own careers page for the deadline before applying.",
+    "sources": [
+      [
+        "Expertini",
+        "https://budapest.hu.expertini.com/job/2027-finance-internship-program-budapest-budapest-morgan-stanley-640646250097804070/"
+      ]
+    ],
+    "short": "Finance intern, Morgan Stanley"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: olvasok vagy olvasom?",
+      "instruction": "Choose the right verb form: indefinite or definite conjugation.",
+      "numbered": true,
+      "lines": [
+        "(Olvasok / Olvasom) egy érdekes könyvet.",
+        "(Ismersz / Ismered) ezt a filmet?",
+        "Minden reggel kávét (iszunk / isszuk).",
+        "Péter (keres / keresi) a kulcsát.",
+        "Nem (tudok / tudom), hol van a megálló.",
+        "(Kérek / Kérem) két jegyet."
+      ],
+      "translate": "Translate: I am reading the newspaper.",
+      "answers": [
+        "<b>Olvasok</b>: egy könyvet is an indefinite object.",
+        "<b>Ismered</b>: ezt a filmet is definite (this film).",
+        "<b>iszunk</b>: kávét has no article, so it is indefinite.",
+        "<b>keresi</b>: a possessed object (a kulcsát, his key) counts as definite.",
+        "<b>tudom</b>: when the object is a whole clause (hol van a megálló), the verb is definite.",
+        "<b>Kérek</b>: an object with a number (két jegyet) is indefinite."
+      ],
+      "translate_answer": "Olvasom az újságot."
+    },
+    {
+      "language": "French",
+      "level": "A1/A2",
+      "title": "Français : au café",
+      "instruction": "Complete the conversation with the words below.",
+      "bank": [
+        "combien",
+        "carte",
+        "aussi",
+        "voudrais",
+        "sucre",
+        "addition"
+      ],
+      "numbered": false,
+      "lines": [
+        "— Bonjour ! Vous avez choisi ?",
+        "— Pas encore. Je peux voir la ___, s'il vous plaît ?",
+        "— Bien sûr, voilà.",
+        "— Merci. Je ___ un café crème, s'il vous plaît.",
+        "— Et pour vous, monsieur ?",
+        "— Un café crème pour moi ___.",
+        "— Avec du ___ ?",
+        "— Non, merci.",
+        "Un peu plus tard…",
+        "— L'___, s'il vous plaît.",
+        "— Tout de suite.",
+        "— C'est ___ ?",
+        "— Sept euros en tout."
+      ],
+      "translate": "Translate: I would like a glass of water.",
+      "answers": [
+        "Je peux voir la <b>carte</b> ? (the menu)",
+        "Je <b>voudrais</b> un café crème. (I would like)",
+        "Un café crème pour moi <b>aussi</b>. (for me too)",
+        "Avec du <b>sucre</b> ? (with sugar)",
+        "L'<b>addition</b>, s'il vous plaît. (the bill)",
+        "C'est <b>combien</b> ? (How much is it?)"
+      ],
+      "translate_answer": "Je voudrais un verre d'eau."
+    }
+  ],
+  "weather_home": "Vaughan: high 3°C, low −2°C, some sun; a little snow possible in the evening.",
+  "on_this_day": {
+    "year": "1964",
+    "text": "After months of argument known as the Great Flag Debate, Canada's House of Commons voted to adopt the red and white maple leaf flag, which first flew two months later."
+  }
+}
