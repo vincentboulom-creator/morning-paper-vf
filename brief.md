@@ -38,13 +38,14 @@ Europe/Budapest.
    is still open and say what it asks for, including anything unusual. Do not repeat a job
    used in the last 14 editions. If nothing suitable is open, leave `job` out; no job is
    better than the wrong kind.
-8. **Languages.** Two pages unrelated to the news, each a short lesson followed by
-   exercises on exactly what the lesson taught, with answers:
-   - Hungarian at B1/B2;
-   - French at A1, for someone who learned it once and has forgotten most of the basics.
+8. **Languages.** Two pages unrelated to the news, each with answers:
+   - Hungarian at B1/B2: an exercise only, with no lesson;
+   - French at A1, for someone who learned it once and has forgotten most of the basics:
+     a short lesson followed by exercises on exactly what the lesson taught.
 
-   Every page has a `lesson` object, shown before the exercise:
-   `"lesson": {"title": "...", "points": ["...", "..."], "examples": [["French or Hungarian", "English"], ...]}`.
+   The French page (and only the French page) has a `lesson` object, shown before the
+   exercise:
+   `"lesson": {"title": "...", "points": ["...", "..."], "examples": [["French", "English"], ...]}`.
    `points` explains the idea in two to four short plain-English sentences, as a teacher
    would at the board: what the rule is, when to use it, the one trap to watch for.
    `examples` gives three to five model sentences with translations. The exercise must be
@@ -74,9 +75,10 @@ Europe/Budapest.
    Nothing beyond this list (no passé composé, no object pronouns) until she has been
    through it once. French exercises use short sentences and everyday vocabulary.
 
-   Hungarian picks one B1/B2 point a day (a case ending, a verb prefix, definite or
-   indefinite conjugation, word order, a set of useful phrases) and need not follow a
-   fixed order, but should not repeat a point from the last ten editions.
+   Hungarian is a classic B1/B2 exercise on one point a day (a case ending, a verb
+   prefix, definite or indefinite conjugation, word order, a set of useful phrases). Do
+   not give it a `lesson`; the short reasons in the answers are enough. It need not follow
+   a fixed order, but should not repeat a point from the last ten editions.
 
    The two pages should not look the same on the same day: vary the exercise type (gap
    fill, choose the form, complete a dialogue, match, put the words in order). Set
