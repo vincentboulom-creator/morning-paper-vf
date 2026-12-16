@@ -28,17 +28,60 @@ Europe/Budapest.
 6. **Budapest.** One place worth visiting: a café, shop, restaurant, exhibition or similar.
    Prefer recent, unsponsored coverage. Say so if prices or opening hours were not given.
    Do not repeat a place used in the last 30 editions.
-7. **Job of the day.** One graduate or entry-level role she could apply for. Budapest
-   first; elsewhere in Europe if nothing good is open there. Any kind of firm. Confirm the
-   listing is still open and say what it asks for, including anything unusual. Do not
-   repeat a job used in the last 14 editions. If nothing suitable is open, leave `job` out.
-8. **Languages.** Two classic exercises unrelated to the news, each with answers:
+7. **Job of the day.** One full-time graduate or entry-level job she could start after
+   finishing her master's. Budapest first; elsewhere in Europe if nothing good is open
+   there. Any kind of firm. Allowed: graduate programmes, analyst, associate, junior and
+   trainee roles open to people who have finished their degree. Never include student
+   jobs: no working-student or "diákmunka" roles, no internships or placements, nothing
+   that requires being enrolled at a university, and nothing part-time aimed at students.
+   If the title or the requirements say student or intern, skip it. Confirm the listing
+   is still open and say what it asks for, including anything unusual. Do not repeat a job
+   used in the last 14 editions. If nothing suitable is open, leave `job` out; no job is
+   better than the wrong kind.
+8. **Languages.** Two pages unrelated to the news, each a short lesson followed by
+   exercises on exactly what the lesson taught, with answers:
    - Hungarian at B1/B2;
-   - French at A1/A2.
-   The two must be different kinds of exercise on the same day (for example one grammar
-   choice and one dialogue to complete), and each should differ from that language's
-   exercise in the previous few editions. Set `numbered` to false for dialogues.
-   Check every answer; an error here is worse than a dull exercise.
+   - French at A1, for someone who learned it once and has forgotten most of the basics.
+
+   Every page has a `lesson` object, shown before the exercise:
+   `"lesson": {"title": "...", "points": ["...", "..."], "examples": [["French or Hungarian", "English"], ...]}`.
+   `points` explains the idea in two to four short plain-English sentences, as a teacher
+   would at the board: what the rule is, when to use it, the one trap to watch for.
+   `examples` gives three to five model sentences with translations. The exercise must be
+   doable using only the lesson on that page plus very common words; gloss any word a
+   beginner might not know in brackets.
+
+   **French follows a course, one small step a day, in this order.** Look at the lesson
+   titles in earlier editions to see where the course has got to, and take the next step.
+   Every fifth French page is a review mixing the previous four. When the list is
+   finished, start again from the top with new sentences and slightly more vocabulary.
+   1. Subject pronouns and être
+   2. Avoir, and saying your age
+   3. Un, une, des and the gender of nouns
+   4. Le, la, l', les
+   5. Regular -er verbs in the present
+   6. Negation with ne ... pas
+   7. Asking questions: est-ce que, and qui, où, quand, comment
+   8. Adjectives: agreement and position
+   9. Mon, ma, mes and the other possessives
+   10. Aller, and au, à la, à l', aux
+   11. Numbers, time and days
+   12. Faire and common expressions
+   13. Du, de la, des for food and drink
+   14. Vouloir and pouvoir
+   15. Near future: aller + infinitive
+   16. Regular -ir and -re verbs in the present
+   Nothing beyond this list (no passé composé, no object pronouns) until she has been
+   through it once. French exercises use short sentences and everyday vocabulary.
+
+   Hungarian picks one B1/B2 point a day (a case ending, a verb prefix, definite or
+   indefinite conjugation, word order, a set of useful phrases) and need not follow a
+   fixed order, but should not repeat a point from the last ten editions.
+
+   The two pages should not look the same on the same day: vary the exercise type (gap
+   fill, choose the form, complete a dialogue, match, put the words in order). Set
+   `numbered` to false for dialogues. Check every answer; an error here is worse than a
+   dull exercise.
 9. **Quiz.** Fridays only: five general-knowledge questions with answers, title
    "The Friday quiz", label "Five questions to end the week". Leave `quiz` out on other days.
 

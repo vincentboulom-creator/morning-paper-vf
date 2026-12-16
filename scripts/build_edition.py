@@ -95,10 +95,17 @@ def build_sections(ed: dict) -> list[tuple[str, str, str, str]]:
             lines = '<div class="dialogue">' + "".join(
                 f'<p class="{"line" if q.startswith("—") else "stage"}">{E(q)}</p>' for q in lg["lines"]) + "</div>"
         bank = f'<p class="bank">{" &#160;·&#160; ".join(E(w) for w in lg["bank"])}</p>' if lg.get("bank") else ""
+        les = lg.get("lesson")
+        lesson = ""
+        if les:
+            ex = "".join(f'<tr><td><b>{E(a)}</b></td><td>{E(b)}</td></tr>' for a, b in les.get("examples", []))
+            lesson = (f'<h2>{E(les.get("title", "Lesson"))}</h2>{paras(les.get("points", []))}'
+                      + (f"<table>{ex}</table>" if ex else "") + "<h2>Your turn</h2>")
         ans = "".join(f"<li>{a}</li>" for a in lg["answers"])  # answers may carry <b>
         out.append((f"lang{i}", f'{lg["language"]} ({lg["level"]})', lg["language"],
                     f'<p class="kicker">{E(lg["language"])}, {E(lg["level"])}</p><h1>{E(lg["title"])}</h1>'
-                    f'<p>{E(lg["instruction"])}</p>{bank}{lines}<p>{E(lg["translate"])}</p>'
+                    f'{lesson}<p>{E(lg["instruction"])}</p>{bank}{lines}'
+                    + (f'<p>{E(lg["translate"])}</p>' if lg.get("translate") else "") + f''
                     f'<p class="turn">Answers on the next page</p>'))
         out.append((f"lang{i}a", f'{lg["language"]}: answers', "",
                     f'<p class="kicker">{E(lg["language"])}, answers</p><h1>{E(lg["title"])}</h1>'
