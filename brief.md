@@ -90,8 +90,23 @@ Europe/Budapest.
 ## How to write a brief
 
 - About 250 to 320 words in total: `body` says what happened, `why` says why it matters.
-- `why` should connect the story to something a finance master's student has studied, so
-  she sees how it works in practice. A small calculation she can check is welcome.
+- `why` answers the question a smart reader actually has after the news: so what? Cover,
+  in plain words, whichever of these the story supports:
+  - who is affected and how (people, companies, governments, her own life in Hungary or
+    Europe where that is real);
+  - what is likely to happen next, and what would change that;
+  - what the story shows about how things work that she could not have guessed from the
+    headline;
+  - one concrete thing to watch for in the coming days or weeks.
+- Do not dress the story in finance vocabulary. No analogies that recast politics or
+  world events as financial instruments, and no textbook terms dropped in for their own
+  sake. Use a finance concept only when it is the natural explanation of what happened
+  (a rate decision, a deal structure, a currency move), name it once, and explain it in
+  a sentence. A world story usually needs none.
+- A small calculation is welcome in a markets story when it makes a number easier to
+  grasp. Never add one to a world story.
+- If the honest answer is that the effects are uncertain, say what is known, what is not,
+  and what would settle it.
 - Plain English, short paragraphs, no jargon without a gloss. No opinions on contested
   political questions; describe what each side says.
 - Every brief rests on at least two sources you actually read today. List them in
