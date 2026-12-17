@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-17",
+  "weather": "Budapest: high about 4°C, low about 0°C; foggy all day with a light north-east wind, and a yellow warning for dense fog.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Wednesday's close",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "6,974",
+        "+1.2%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "about 629",
+        "−0.9%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "142,842",
+        "+0.9%"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "237",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "4.90%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Markets",
+      "headline": "Chipmakers pull Wall Street up while Europe waits for the ECB",
+      "body": [
+        "After two days of losses, US shares bounced on Wednesday. The S&P 500 rose 1.2% to 6,974 and the technology-heavy Nasdaq gained 1.5%. The Dow, which holds fewer technology companies, rose only 0.4%.",
+        "Almost all of the energy came from one corner of the market. An index of semiconductor companies jumped about 6%. Micron, which makes memory chips, rose 7.9% after it and Apple announced commitments worth about $8.5 billion to make memory in Virginia; production is not expected to start until 2028. Chip shares were also helped by Beijing's account of Tuesday's Trump–Xi dinner, which says the US is willing to sell China more chips (see the World story).",
+        "Elsewhere the news was less cheerful. US retail sales were flat in November, Brent crude rose more than 3.5% to around $86 a barrel after reports of attacks on tankers in the Gulf, and the yield on ten-year US government debt climbed to 4.90%.",
+        "Europe went the other way: the STOXX 600 fell about 0.9% to roughly 629. Budapest was an exception. The BUX rose 0.85% to 142,842, and Richter closed at a record."
+      ],
+      "why": [
+        "One good day does not mean the worry is over. Chip shares rose about 6%, the whole S&P 500 1.2% and the Dow 0.4%: a few very large technology companies moved the index while most shares did little. A rally that narrow can reverse quickly, especially when it rests on a factory that will not produce until 2028 and a promise the White House has not confirmed.",
+        "What pushed shares down earlier in the week is still there. Borrowing costs rose again and oil is dearer, which feeds into prices everywhere, Hungarian petrol stations included.",
+        "Watch today's European Central Bank meeting. Reuters reports that investors widely expect a rise of a quarter of a percentage point, and one more by June. If the bank hints at more than that, European shares and the forint are likely to feel it."
+      ],
+      "sources": [
+        [
+          "AP via Yahoo Finance",
+          "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+        ],
+        [
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+        ],
+        [
+          "Eurasia Business News",
+          "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+        ],
+        [
+          "Reuters via WHBL",
+          "https://whbl.com/2026/12/16/european-shares-slip-as-defence-stocks-drag-eyes-on-ecb-rate-decision-key-data/"
+        ],
+        [
+          "Privátbankár",
+          "https://privatbankar.hu/cikkek/reszveny/rossz-napja-volt-az-otp-nek-20261216.html"
+        ]
+      ],
+      "short": "Chip rally lifts Wall Street",
+      "standfirst": "The S&P 500 rose 1.2% on a burst of buying in chipmakers, but Europe fell again ahead of an expected interest-rate rise from the ECB today."
+    },
+    {
+      "kicker": "World",
+      "headline": "Trump and Xi dined for hours, and tell different stories about it",
+      "body": [
+        "Donald Trump and Xi Jinping had a private dinner on Tuesday night at Trump's Doral resort near Miami, the last event of the G20 summit held there. It lasted about two and a half hours and was their fourth meeting this year.",
+        "What was said depends on who is telling it. In China's written account, Trump says the US is willing to export more computer chips to China, and the two sides agree to work together on chips. It also has him saying that US policy on Taiwan has not changed and that Washington does not support the views and actions of Taiwan's leader.",
+        "The US has published no detailed account. Trump gave his version to Reuters by phone on Wednesday: he would be happy to sell China chips that are not the most advanced, and Taiwan was \"very little discussed\".",
+        "Taiwan's foreign ministry accused Beijing of trying to mislead other countries. China's said it had nothing to add. No signed agreement came out of the dinner."
+      ],
+      "why": [
+        "The gap between the accounts is the story. Whoever writes the summary first shapes what the world thinks was agreed, and China wrote first. With no version of its own, Washington has left Beijing's wording on Taiwan standing, softened only by a remark in a phone interview. Taiwan and US allies in Asia read that wording closely because they depend on American backing.",
+        "On chips, a sentence at dinner changes nothing by itself. US export controls restrict sales of advanced chips to China, and nothing is different until those rules are.",
+        "The date to watch is 10 January, when the trade truce the two countries agreed in late 2025 runs out. It capped tariffs and restarted Chinese shipments of rare-earth minerals. No extension was announced. If it lapses, higher tariffs and tighter mineral supplies could return, and European manufacturers that need those minerals would feel it too."
+      ],
+      "sources": [
+        [
+          "NBC News via Yahoo",
+          "https://www.yahoo.com/news/politics/articles/chips-taiwan-china-says-trump-141919396.html"
+        ],
+        [
+          "Outlook India",
+          "https://www.outlookindia.com/international/trump-xi-dinner-us-china-trade-rivalry-rare-earths-ai-taiwan"
+        ],
+        [
+          "Reuters via GSM Global",
+          "https://gsmglobalnews.com/article/d20261216-trumpwatch-reutersxi1.html"
+        ]
+      ],
+      "short": "Trump and Xi: two accounts"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "termelő",
+    "where": "Boráros tér 6, District IX",
+    "body": [
+      "A bakery and café that bakes on the premises, opened this autumn by two brothers from Budaörs, Gábor and Tamás Buda. Tamás learned the trade in bakeries in Copenhagen and Norway; Gábor worked in Budapest as a waiter and barista. Before they had a shop they sold at pop-ups and supplied other cafés.",
+      "The thing to order is the bucka, their take on a Scandinavian cardamom bun. It also comes with walnut and vanilla, cottage cheese, plum or rhubarb. There is banana bread, cheesecake, focaccia, bagels and warm sandwiches, and a sourdough loaf made with a good share of wholemeal rye. They choose not to make croissants or other puff pastry, and keep the menu short. Coffee comes from the Budapest roasters Spektrum and Rosa.",
+      "We Love Budapest gave no prices and no opening hours, so check the bakery's Instagram (@termelo_budapest) before you go."
+    ],
+    "sources": [
+      [
+        "We Love Budapest",
+        "https://welovebudapest.com/en/article/2026/11/15/meet-termelo-budapest-s-new-bakery-that-s-already-a-local-favourite/"
+      ]
+    ],
+    "short": "termelő bakery"
+  },
+  "job": {
+    "kicker": "Job of the day",
+    "headline": "Controlling-Reporting Junior Accountant",
+    "employer": "Givaudan, Budapest",
+    "facts": [
+      [
+        "Type",
+        "Full-time, listed by iAgora as a graduate job; hybrid, with one or two days a week in the office"
+      ],
+      [
+        "Work",
+        "Valuing inventory, posting journal entries, month-end and year-end closing, reconciling the balance sheet, transfer pricing, and helping with the budget and regular reports"
+      ],
+      [
+        "Asks for",
+        "A finance degree (or an accounting or tax qualification) and up to two years' experience; controlling, factory or general-ledger experience is preferred but not required. Microsoft Office; SAP is a plus"
+      ],
+      [
+        "Languages",
+        "Fluent English. Hungarian is not mentioned"
+      ],
+      [
+        "Apply",
+        "Through the iAgora listing. No deadline and no salary are shown"
+      ],
+      [
+        "Unusual",
+        "Benefits include private health insurance, a yearly bonus, a cafeteria allowance and travel costs for people commuting from outside Budapest"
+      ]
+    ],
+    "why": "Givaudan is a Swiss maker of flavours and fragrances, and this is hands-on accounting for a company that makes physical things: what stock is worth, and how the books close each month. It accepts people with no experience. The listing was posted on 4 December and iAgora marked it as verified on 14 December, with no closing notice.",
+    "sources": [
+      [
+        "iAgora",
+        "https://www.iagora.com/work/en/offer/job-hungary-finance/6657657"
+      ]
+    ],
+    "short": "Junior accountant, Givaudan"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: hol, hová, honnan?",
+      "instruction": "Add the right ending to the noun in brackets: in (hol?), into (hová?) or out of (honnan?). Mind the vowel harmony.",
+      "bank": [
+        "-ban",
+        "-ben",
+        "-ba",
+        "-be",
+        "-ból",
+        "-ből"
+      ],
+      "numbered": true,
+      "lines": [
+        "Szombaton a barátaimmal (mozi) ___ megyünk.",
+        "A nővérem egy (bank) ___ dolgozik.",
+        "Kivettem a tejet a (hűtő) ___.",
+        "Ötkor jövök haza az (iroda) ___.",
+        "Tedd a kulcsot a (táska) ___!",
+        "A gyerekek a (kert) ___ játszanak."
+      ],
+      "translate": "Translate: I am going to the shop.",
+      "answers": [
+        "<b>moziba</b>: hová? Movement into a place, back vowels, so -ba.",
+        "<b>bankban</b>: hol? She works inside it, so -ban.",
+        "<b>hűtőből</b>: honnan? Out of the fridge; front vowels, so -ből.",
+        "<b>irodából</b>: honnan? Out of the office. The final -a lengthens to -á before the ending.",
+        "<b>táskába</b>: hová? Into the bag, and again -a becomes -á.",
+        "<b>kertben</b>: hol? They are playing in the garden; front vowel, so -ben."
+      ],
+      "translate_answer": "A boltba megyek."
+    },
+    {
+      "language": "French",
+      "level": "A1",
+      "title": "Français : je suis, tu es…",
+      "lesson": {
+        "title": "Subject pronouns and être (to be)",
+        "points": [
+          "French verbs change with the person, so learn each form with its pronoun: je suis, tu es, il / elle est, nous sommes, vous êtes, ils / elles sont.",
+          "Tu is for one person you know well. Vous is for one person you are being polite to, or for several people.",
+          "Ils is for a group of men or a mixed group; elles is only for a group that is all female.",
+          "The trap: est and es sound the same but are spelled differently. Tu es, il est."
+        ],
+        "examples": [
+          [
+            "Je suis étudiante.",
+            "I am a student."
+          ],
+          [
+            "Tu es à Budapest ?",
+            "Are you in Budapest?"
+          ],
+          [
+            "Il est canadien.",
+            "He is Canadian."
+          ],
+          [
+            "Nous sommes amis.",
+            "We are friends."
+          ],
+          [
+            "Elles sont contentes.",
+            "They (women) are happy."
+          ]
+        ]
+      },
+      "instruction": "Choose the right form of être.",
+      "numbered": true,
+      "lines": [
+        "Je (suis / es) à la maison [at home].",
+        "Tu (est / es) fatigué [tired] ?",
+        "Elle (est / sont) hongroise [Hungarian].",
+        "Nous (sommes / sont) à Paris.",
+        "Vous (êtes / est) canadiens ?",
+        "Ils (sont / sommes) amis."
+      ],
+      "translate": "Translate: We are students.",
+      "answers": [
+        "Je <b>suis</b>: suis goes only with je.",
+        "Tu <b>es</b>: with tu the spelling is es, not est.",
+        "Elle <b>est</b>: one person, so est; sont is for ils and elles.",
+        "Nous <b>sommes</b>.",
+        "Vous <b>êtes</b>.",
+        "Ils <b>sont</b>: more than one person."
+      ],
+      "translate_answer": "Nous sommes étudiants. (Étudiantes if you are all women.)"
+    }
+  ],
+  "weather_home": "Vaughan: high 1°C, low −6°C; clear and cold early, some sun around midday, then scattered flurries in the afternoon and evening.",
+  "on_this_day": {
+    "year": "1903",
+    "text": "Orville Wright made the first powered, controlled flight in an aeroplane at Kitty Hawk, North Carolina; it lasted 12 seconds, and his brother Wilbur flew for almost a minute later the same day."
+  }
+}
