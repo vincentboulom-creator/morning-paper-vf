@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-18",
+  "weather": "Budapest: high about 9°C, low about 4°C; overcast and dry, with a light south-easterly wind and little or no sun.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Thursday's close",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "7,197",
+        "+3.2%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "about 636",
+        "+1.2%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "145,385",
+        "+1.8%"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "237",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "about 4.97%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Economy",
+      "headline": "The ECB raises rates a third time, and will not say if it is done",
+      "body": [
+        "The European Central Bank raised its interest rates by a quarter of a percentage point on Thursday, as expected. Its deposit rate, the one that matters most for borrowing costs across the euro area, goes from 2.50% to 2.75% on 23 December. It is the bank's third rise this year, after June and September.",
+        "The reason is energy. Prices in the euro area were 3.7% higher in November than a year earlier, well above the bank's 2% target, and energy alone was up 17.9%. The bank said the energy shock that began in March has lasted longer than it expected. Its staff now forecast inflation of 3.1% in 2027; in September they expected 2.5%.",
+        "Christine Lagarde, the bank's president, would not commit to any path. She is leaving early; Pablo Hernández de Cos, a former governor of the Bank of Spain, takes over on 8 February.",
+        "Shares had a strong day regardless: chipmakers soared again, and the S&P 500 jumped 3.2% to 7,197, with the STOXX 600 up about 1.2%."
+      ],
+      "why": [
+        "Higher rates slowly make mortgages and company loans dearer, which is the point: less borrowing and spending should mean slower price rises. But a central bank cannot bring down the price of oil. It can only stop dearer energy spreading into wages and other prices.",
+        "Nobody knows whether this is the last rise. In a Reuters poll about half of economists thought so and half expected one more, probably in March.",
+        "For Hungary, the gap matters. The central bank here holds its rate at 5.5%, so forint deposits pay 5.5 − 2.75 = 2.75 percentage points more than euro ones. Each ECB rise narrows that gap and with it one reason to hold forints. On Thursday, though, the forint strengthened, to about 365.5 per euro by mid-afternoon.",
+        "Watch the ECB's next decision, on 4 February."
+      ],
+      "sources": [
+        [
+          "Babypips",
+          "https://babypips.com/news/headline-ecb-rate-decision-december-2026-rate-hike-lagarde"
+        ],
+        [
+          "HNGN",
+          "https://www.hngn.com/articles/274154/20261217/ecb-raises-rates-bank-england-holds-chip-stocks-rally.htm"
+        ],
+        [
+          "World Today News",
+          "https://world-today-news.com/ecb-raises-deposit-rate-by-quarter-point-to-2-75-markets-price-in-further-2027-hike"
+        ],
+        [
+          "MLQ.ai",
+          "https://mlq.ai/news/european-stocks-close-up-12-as-chipmakers-rally-and-the-ecb-hikes/"
+        ],
+        [
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+        ],
+        [
+          "Tőzsdefórum",
+          "https://tozsdeforum.hu/bet/premium/tozsdezaras-december-17-eros-raliban-zart-a-bux-a-mol-es-az-otp-is-szarnyalt-ma-a-richter-gyengult/"
+        ],
+        [
+          "Privátbankár",
+          "https://privatbankar.hu/cikkek/reszveny/nagyon-belehuzott-a-forint-nezze-csak.html"
+        ]
+      ],
+      "short": "ECB raises rates again",
+      "standfirst": "The European Central Bank lifted its deposit rate to 2.75% because dear energy is keeping inflation high, and left open whether another rise will follow."
+    },
+    {
+      "kicker": "World",
+      "headline": "An Israeli shell kills four UN peacekeepers in Syria",
+      "body": [
+        "Four soldiers from Nepal serving with the United Nations were killed on Wednesday when an Israeli artillery shell hit their post in southern Syria. Reports of the number wounded differ, from 11 to 15; all are Nepali.",
+        "The post, known as Alpha 12, belongs to a UN force called UNDOF, which has stood between Israeli and Syrian forces since 1974. It has 950 troops, and Nepal sends more of them than any other country.",
+        "Israel's army says the shell hit the post by mistake after veering off target. Israeli media have carried other versions, including one in which the round came from a training exercise inside Israel. The army chief has set up an inquiry, and the prime minister, Gadi Eisenkot, in office for less than a week, expressed deep regret.",
+        "Nepal's prime minister called the attack unacceptable. Syria's foreign ministry called it a flagrant breach of international law and said Israel should leave the land it has held since December 2024, when its troops moved into the buffer zone after Bashar al-Assad fell."
+      ],
+      "why": [
+        "Peacekeepers only work if both armies leave them alone. They are lightly armed, so a country like Nepal sends soldiers on the understanding that they will not be shelled. Deaths like these make governments think twice about sending troops, and without troops there is no buffer.",
+        "The timing is awkward. UNDOF's mandate runs out on 31 December. Israel and Syria had both agreed to a six-month extension, and the Security Council was due to vote on it on Thursday; the sources we read were published before the result.",
+        "It also lands on a new Israeli government. Eisenkot is reported to favour giving up some of the Syrian land in exchange for stricter security arrangements and a larger UN force. Syria's leader says he wants a security deal, but only with an Israeli withdrawal. Watch how openly Israel's inquiry reports, and what Nepal does with its troops."
+      ],
+      "sources": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know"
+        ],
+        [
+          "Latin Times",
+          "https://www.latintimes.com/nepali-peacekeepers-killed-israeli-strike-syria-602925"
+        ],
+        [
+          "Democracy Now via Havana Times",
+          "https://havanatimes.org/news/international-news-briefs-for-thursday-december-17-2026/"
+        ],
+        [
+          "ANI via Business Standard",
+          "https://business-standard.com/amp/external-affairs-defence-security/news/india-condemns-attack-on-un-peacekeepers-in-syria-seeks-accountability-126121800042_1.html"
+        ]
+      ],
+      "short": "Israeli shell kills UN peacekeepers"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "Sisters by Gettó Gulyás",
+    "where": "Wesselényi utca 13, District VII",
+    "body": [
+      "The well-known Hungarian restaurant Gettó Gulyás has opened a younger sister across the street. It has the same chef and the same recipes, but a shorter menu and a quicker, more casual style: no reservations, just walk in.",
+      "This is comfort food for a grey December day. Goulash soup in the style of the Great Plain costs HUF 2,900 (HUF 990 more in a bread bowl), chicken paprikash with bacon and cottage-cheese noodles HUF 2,700, and beef stew in red wine with nokedli or stuffed cabbage HUF 3,700 each. To start there is duck crackling spread on toast (HUF 1,720); to finish, somlói galuska or Rákóczi túrós (HUF 2,300 each). Every wine on the list is made by a woman.",
+      "Expect a collection of porcelain dolls on the walls rather than candlelight. We Love Budapest's review is from October, so prices may have moved, and it gave no opening hours: check before you go."
+    ],
+    "sources": [
+      [
+        "We Love Budapest",
+        "https://welovebudapest.com/en/article/2026/10/08/sisters-by-getto-gulyas-a-new-spot-for-hungarian-comfort-food-in-budapest/"
+      ]
+    ],
+    "short": "Sisters by Gettó Gulyás"
+  },
+  "job": {
+    "kicker": "Job of the day",
+    "headline": "Accountant I",
+    "employer": "Thermo Fisher Scientific, Budapest",
+    "facts": [
+      [
+        "Type",
+        "Listed by iAgora as a graduate job; standard Monday-to-Friday hours, in the office. The listing does not say full-time in so many words, or what kind of contract it is"
+      ],
+      [
+        "Work",
+        "Month-end closing (journal entries, accruals, reports), account reconciliations, keeping to US accounting rules and internal controls, and helping auditors"
+      ],
+      [
+        "Asks for",
+        "A background in accounting, finance or a related field; no number of years is given. SAP or QAD and Excel are required; Hyperion and BlackLine are a plus, as is working towards a qualification such as ACCA or CIMA"
+      ],
+      [
+        "Languages",
+        "English. Hungarian is not mentioned"
+      ],
+      [
+        "Apply",
+        "Through the iAgora listing. No deadline and no salary are shown"
+      ],
+      [
+        "Unusual",
+        "Despite the graduate label, it expects you to work independently and to know month-end closing and SOX (the US rules on financial controls), so say plainly what you have done in practice"
+      ]
+    ],
+    "why": "Thermo Fisher is a large American maker of laboratory equipment, and this is an English-only way into a multinational's finance team in Budapest. It is close in kind to yesterday's job, so the two can be compared. The listing was posted on 4 December and iAgora marked it as verified on 16 December; we could not see a more recent check.",
+    "sources": [
+      [
+        "iAgora",
+        "https://www.iagora.com/work/en/offer/job-hungary-finance/6657200"
+      ]
+    ],
+    "short": "Accountant, Thermo Fisher"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: kivel? mivel?",
+      "instruction": "Write the noun in brackets with the ending -val / -vel (with, by). Remember that the v changes after a consonant.",
+      "numbered": true,
+      "lines": [
+        "Minden reggel (busz) ___ megyek az egyetemre.",
+        "Teát kérek (citrom) ___.",
+        "A levest (kanál) ___ esszük.",
+        "Tegnap a (barátnőm) ___ vacsoráztam.",
+        "Ezzel a (toll) ___ nem tudok írni.",
+        "A kávét (tej) ___ iszom."
+      ],
+      "translate": "Translate: I travel by train.",
+      "answers": [
+        "<b>busszal</b>: after a consonant the v becomes that consonant, and a doubled sz is written ssz.",
+        "<b>citrommal</b>: back vowels, so -val; the v becomes m.",
+        "<b>kanállal</b>: the v becomes l.",
+        "<b>barátnőmmel</b>: front vowels, so -vel; the v becomes m after the possessive ending.",
+        "<b>tollal</b>: toll + lal would give three l's, and Hungarian writes only two.",
+        "<b>tejjel</b>: front vowel, so -vel; the v becomes j."
+      ],
+      "translate_answer": "Vonattal utazom."
+    },
+    {
+      "language": "French",
+      "level": "A1",
+      "title": "Français : j'ai, tu as…",
+      "lesson": {
+        "title": "Avoir (to have), and saying your age",
+        "points": [
+          "Avoir means to have. Its forms are: j'ai, tu as, il / elle a, nous avons, vous avez, ils / elles ont.",
+          "Je becomes j' before a vowel, so it is j'ai, never je ai.",
+          "French uses avoir, not être, for age: you \"have\" your years. The pattern is avoir + number + ans, and the word ans cannot be left out.",
+          "The trap: ils ont (they have) and ils sont (they are) look and sound alike. Ont has no s at the front."
+        ],
+        "examples": [
+          [
+            "J'ai un frère.",
+            "I have a brother."
+          ],
+          [
+            "Tu as quel âge ?",
+            "How old are you?"
+          ],
+          [
+            "Elle a vingt [20] ans.",
+            "She is twenty."
+          ],
+          [
+            "Nous avons un chat.",
+            "We have a cat."
+          ],
+          [
+            "Ils ont une voiture.",
+            "They have a car."
+          ]
+        ]
+      },
+      "instruction": "Complete the conversation with the right form of avoir.",
+      "bank": [
+        "ai",
+        "as",
+        "a",
+        "avons",
+        "avez",
+        "ont"
+      ],
+      "numbered": false,
+      "lines": [
+        "— Tu ___ quel âge ?",
+        "— J'___ vingt-trois [23] ans.",
+        "— Et ton frère [your brother], il ___ quel âge ?",
+        "— Dix-neuf [19] ans. Vous ___ un chat [cat], toi et ta sœur [your sister] ?",
+        "— Oui, nous ___ un chat et un chien [dog].",
+        "— Mes parents [my parents] ___ deux chiens !"
+      ],
+      "translate": "Translate: I am twenty-four. (24 = vingt-quatre)",
+      "answers": [
+        "Tu <b>as</b> quel âge ?",
+        "J'<b>ai</b> vingt-trois ans: age takes avoir.",
+        "Il <b>a</b> quel âge ?",
+        "Vous <b>avez</b> un chat ? Two people, so vous.",
+        "Nous <b>avons</b> un chat et un chien.",
+        "Mes parents <b>ont</b> deux chiens: parents = ils, so ont (not sont)."
+      ],
+      "translate_answer": "J'ai vingt-quatre ans."
+    }
+  ],
+  "quiz": {
+    "title": "The Friday quiz",
+    "label": "Five questions to end the week",
+    "short": "The Friday quiz",
+    "questions": [
+      "Which river flows through more countries than any other in the world?",
+      "Which planet in the solar system has the shortest day?",
+      "Who painted The Night Watch?",
+      "What is the capital of the Canadian province of Nova Scotia?",
+      "In which year did Hungary join the European Union?"
+    ],
+    "answers": [
+      "The Danube, which passes through ten countries, Hungary among them.",
+      "Jupiter: it turns once in just under ten hours.",
+      "Rembrandt, in 1642.",
+      "Halifax.",
+      "2004."
+    ]
+  },
+  "weather_home": "Vaughan: high about 3°C, low about −6°C; mostly cloudy with a west-north-west wind and a small chance of light snow.",
+  "on_this_day": {
+    "year": "1892",
+    "text": "Tchaikovsky's ballet The Nutcracker was performed for the first time, at the Mariinsky Theatre in St Petersburg; the first reviews were mixed, and it became a Christmas favourite only decades later."
+  }
+}
