@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-20",
+  "weather": "Budapest: high about 12°C, low about 6°C; mild and cloudy with light rain likely and a light wind in the city, though strong southerly gusts are forecast in the north-west of the country.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Friday's close",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "7,301",
+        "+1.5%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "about 644",
+        "+1.2%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "145,478",
+        "+0.1%"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "238",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "4.98%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Deals",
+      "headline": "Germany buys half of the company that builds the Leopard tank",
+      "body": [
+        "The German state signed a deal on Friday to buy half of KNDS, the Franco-German group that makes the Leopard 2 and Leclerc battle tanks. It will hold the shares through KfW, its state development bank.",
+        "The seller is Wegmann, the German family firm that has owned that half since KNDS was formed in 2015, when Germany's Krauss-Maffei Wegmann merged with France's state-owned Nexter. France keeps the other half, so the two governments become equal owners.",
+        "The price was not announced. A source in the German parliament told the AFP news agency it would be more than €6.6 billion.",
+        "KNDS employs nearly 11,000 people. It had revenue of €4.4 billion in 2025 and says sales so far this year are 39% higher. Orders waiting to be filled stood at €33.1 billion at the end of 2025."
+      ],
+      "why": [
+        "If the AFP figure is right, half the company at €6.6 billion values the whole at about €13.2 billion, or three times last year's sales. The order book explains why: 33.1 / 4.4 = 7.5, so KNDS already holds about seven and a half years of work at 2025's pace. European armies are still re-equipping, and this is where the tanks and artillery come from.",
+        "It also shows how governments treat arms makers. Berlin did not want a family's half of a strategic company sold to whoever offered most, so it bought the stake itself. The defence minister, Boris Pistorius, spoke of standing on an equal footing with France and of protecting skilled German jobs.",
+        "What is unclear is the stock-market listing. A plan agreed in June would have floated 20% of the shares. AFP says it has been postponed indefinitely because investors have cooled on defence; the company says it still intends to list in Paris and Frankfurt when markets allow. Watch for a date. None of the reports says when the purchase will be completed."
+      ],
+      "sources": [
+        [
+          "AFP via Yahoo Finance",
+          "https://finance.yahoo.com/economy/policy/articles/berlin-acquires-half-franco-german-164320822.html"
+        ],
+        [
+          "The Defense Post",
+          "https://thedefensepost.com/2026/12/19/germany-becomes-equal-co-owner-of-tank-maker-knds-with-france/"
+        ],
+        [
+          "Defence Industry Europe",
+          "https://defence-industry.eu/germany-takes-50-stake-in-land-defence-group-knds-becoming-equal-owner-with-france-ahead-of-possible-ipo/"
+        ]
+      ],
+      "short": "Germany buys half of KNDS",
+      "standfirst": "Berlin becomes equal owner with France of Europe's biggest tank maker, for a price reported at more than €6.6 billion, while a planned stock-market listing stays in doubt."
+    },
+    {
+      "kicker": "World",
+      "headline": "Hungary stops blocking Ukraine's EU membership talks",
+      "body": [
+        "Hungary has dropped its objection to the last stage of Ukraine's negotiations to join the European Union. At a summit in Brussels on Wednesday, EU leaders agreed to open the final two sections of the talks, covering agriculture and the environment, by the end of the year. The government of Péter Magyar, who defeated Viktor Orbán in April's election, backed the text.",
+        "The talks are divided into six groups of topics, called clusters, and every member state must agree before one is opened. Hungary let the first four through between June and October. Under Orbán it had blocked them all, accusing Kyiv of restricting the language and cultural rights of ethnic Hungarians in western Ukraine.",
+        "Reports differ on what changed. Daily News Hungary points to an agreement on minority rights in Transcarpathia, since passed by Ukraine's parliament, and to new protections for EU farmers. Polish radio, quoted by India's National Herald, credits pressure from Poland's prime minister, Donald Tusk. That paper says Slovakia dropped its objection too.",
+        "Euronews reported on Friday that the clusters had been opened; an earlier report expected the formal meeting early this week."
+      ],
+      "why": [
+        "Opening every cluster starts the long part; it does not finish anything. Each chapter must later be closed, again by all 27 members, so Hungary and everyone else keep a veto at every step. One EU diplomat told Euronews that membership could take ten years. A leaked European Commission letter said Ukraine had carried out only 15% of the reforms required, and it is the one leading candidate without even a provisional date.",
+        "The country that gains most may be Moldova. Its application was tied to Ukraine's, so it was stuck whenever Ukraine was. It can now move at its own speed, and aims to finish negotiating by the end of 2028.",
+        "Watch whether the formal meeting with Ukraine and Moldova takes place this week, and whether any chapter is closed in the first half of 2027, as President Zelensky hopes."
+      ],
+      "sources": [
+        [
+          "Euronews",
+          "https://www.euronews.com/2026/12/18/hungary-lifts-its-veto-on-ukraines-eu-accession-but-the-real-winner-is-moldova"
+        ],
+        [
+          "Daily News Hungary",
+          "https://dailynewshungary.com/hungary-drops-veto-ukraine-eu-accession-talks/"
+        ],
+        [
+          "National Herald",
+          "https://www.nationalheraldindia.com/international/hungary-slovakia-lift-vetoes-on-advancing-ukraines-eu-membership-talks"
+        ]
+      ],
+      "short": "Hungary lifts its Ukraine veto"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "Deszka Presszó",
+    "where": "Sas utca 9, District V",
+    "body": [
+      "The bigger sister of Deszka, the brunch café near Fővám tér, which stays open. This one opened in May, three minutes' walk from St Stephen's Basilica. It is run by Dávid Major, a former bartender, with the food overseen by Árpád Borbély; pastries come from Lisboa Bakery.",
+      "The menu is brunch with Hungarian jokes in the names. Pofám leszakad is beef cheek braised in red wine with wild mushrooms and sweet-potato pancakes (4,990 forints). Bundás kenyér, the Hungarian French toast, comes with melted cheddar, bacon and pumpkin-seed oil (4,590), and there is a mákos guba made with brioche, passion fruit and lime (2,990). Lángos is served with scrambled eggs. Because of the owner's old trade, cocktails get proper attention: a Bloody Mary is 2,990 forints, and homemade kombucha 1,600.",
+      "Dogs are welcome, and the café's own, Mázli, is usually there. We Love Budapest's review is from May and gave no opening hours, and prices may have risen since, so check before you go."
+    ],
+    "sources": [
+      [
+        "We Love Budapest",
+        "https://welovebudapest.com/en/article/2026/05/21/deszka-opens-a-bigger-new-brunch-cafe-in-central-budapest/"
+      ]
+    ],
+    "short": "Deszka Presszó"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: mikor?",
+      "instruction": "Time expressions. Choose the right form in each sentence.",
+      "numbered": true,
+      "lines": [
+        "A film nyolc (órakor / órában) kezdődik.",
+        "Két év (óta / múlva) élek Budapesten.",
+        "Tíz perc (múlva / ezelőtt) indul a vonat, siessünk!",
+        "Három évvel (ezelőtt / múlva) költöztem ide.",
+        "(Hétfőn / Hétfőben) vizsgám van.",
+        "(Decemberben / Decemberen) korán sötétedik.",
+        "Reggeltől (estig / estére) dolgozom.",
+        "(Nyáron / Nyárban) a Balatonra megyünk."
+      ],
+      "translate": "Translate: I have been learning Hungarian for a year.",
+      "answers": [
+        "<b>órakor</b>: clock times take -kor.",
+        "<b>óta</b>: since, for something that began in the past and is still going on. Hungarian uses the present tense here.",
+        "<b>múlva</b>: in ten minutes, looking forward from now.",
+        "<b>ezelőtt</b>: ago, looking back; the amount of time takes -val/-vel (három évvel).",
+        "<b>Hétfőn</b>: days of the week take -n (except vasárnap, which takes nothing).",
+        "<b>Decemberben</b>: months take -ban/-ben.",
+        "<b>estig</b>: -ig means until; -tól ... -ig is from ... to. Estére would mean by the evening.",
+        "<b>Nyáron</b>: nyáron and télen take -n, but tavasszal and ősszel take -val."
+      ],
+      "translate_answer": "Egy éve tanulok magyarul. (Also correct: Egy év óta tanulok magyarul.)"
+    },
+    {
+      "language": "French",
+      "level": "A1",
+      "title": "Français : le, la, l', les",
+      "lesson": {
+        "title": "Le, la, l', les",
+        "points": [
+          "These four words all mean the. Le goes with a masculine noun, la with a feminine one, and les with any plural.",
+          "Before a vowel or a silent h, both le and la shrink to l': l'ami, l'école, l'hôtel. This is the trap, because l' hides the gender, so you still have to learn it.",
+          "Use them, as in English, for a particular thing both speakers know about: le livre is the book, un livre is a book."
+        ],
+        "examples": [
+          [
+            "Le livre est sur la table.",
+            "The book is on the table."
+          ],
+          [
+            "La voiture est à Marie.",
+            "The car is Marie's."
+          ],
+          [
+            "L'hôtel est à Paris.",
+            "The hotel is in Paris."
+          ],
+          [
+            "Les enfants sont à la maison.",
+            "The children are at home."
+          ],
+          [
+            "J'ai la clé.",
+            "I have the key."
+          ]
+        ]
+      },
+      "instruction": "Write le, la, l' or les. The brackets give the meaning and the gender (m. or f.) or tell you the noun is plural.",
+      "numbered": true,
+      "lines": [
+        "___ stylo [pen, m.] est sur la table.",
+        "___ maison [house, f.] est à Budapest.",
+        "___ amis [friends, plural] de Marie sont à Paris.",
+        "___ ami [friend, m.] de Paul a un chien.",
+        "Tu as ___ clé [key, f.] ?",
+        "___ école [school, f.] est ici [here].",
+        "___ chats [cats, plural] sont dans [in] la voiture."
+      ],
+      "translate": "Translate: The hotel is in Paris and the children are at the hotel. (at = à)",
+      "answers": [
+        "<b>Le</b> stylo: masculine.",
+        "<b>La</b> maison: feminine.",
+        "<b>Les</b> amis: plural, so les.",
+        "<b>L'</b>ami: masculine, but le becomes l' before a vowel.",
+        "Tu as <b>la</b> clé ? Feminine.",
+        "<b>L'</b>école: feminine, but la becomes l' before a vowel.",
+        "<b>Les</b> chats: plural."
+      ],
+      "translate_answer": "L'hôtel est à Paris et les enfants sont à l'hôtel."
+    }
+  ],
+  "weather_home": "Vaughan: high about 5°C, low about 0°C; cloudy and breezy with snow likely, according to the one forecast we could read.",
+  "on_this_day": {
+    "year": "1803",
+    "text": "France formally handed Louisiana over to the United States at a ceremony in New Orleans, completing a purchase that cost $15 million and roughly doubled the size of the young country."
+  }
+}
