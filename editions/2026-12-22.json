@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-22",
+  "weather": "Budapest: high about 7°C, low about 6°C; rain overnight and through the morning, easing to light rain later, with a light wind.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Monday's close",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "7,349",
+        "+0.7%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "647",
+        "+0.5%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "144,758",
+        "−0.5%"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "238",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "5.02%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Markets",
+      "headline": "Shares rise a fourth day as the US 10-year yield climbs back above 5%",
+      "body": [
+        "Wall Street began Christmas week with another gain. The S&P 500 rose 0.66% on Monday to 7,349.16, its fourth rise in a row. It is up 6.6% in four sessions.",
+        "Alphabet led, up 2.7% after early praise for a new version of its Gemini AI model. Chipmakers slipped. Anthropic had a rough first day in the Nasdaq-100 index: The Company Chronicle puts its close at $148.50, down 4.2%, and Investrade says it was down as much as 11% during the day.",
+        "US government bonds went the other way. The yield on the 10-year Treasury rose 0.04 percentage points to 5.02%, its first close at or above 5% since 8 December.",
+        "In Europe the STOXX 600 rose 0.52% to 647. Carmakers gained after the EU and Britain agreed to delay by two years post-Brexit rules on electric cars and batteries, avoiding a 10% tariff due at the start of 2027. In Budapest the BUX fell 0.5% to 144,758 in thin holiday trading."
+      ],
+      "why": [
+        "The 10-year yield is the yearly return for lending to the US government for a decade, and mortgages and company loans are priced from it. It is rising because investors expect the Federal Reserve to keep raising interest rates: the Fed lifted its range to 4.00%-4.25% this month and meets again on 26-27 January. Investrade says traders put the chance of another rise then at 83%.",
+        "Shares and yields rarely climb together for long. When a government bond pays 5% with almost no risk, shares have to promise more to be worth holding, and borrowing gets dearer for the companies behind them.",
+        "The rally also has less behind it than four straight gains suggest. The S&P 500 is still 6.0% below its record close of 7,818.93, set on 6 October, and because the starting point is lower it needs a 6.4% rise to get back there.",
+        "Watch Wednesday: US inflation, growth and jobless-claims figures all arrive before markets close early on Thursday."
+      ],
+      "sources": [
+        [
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026"
+        ],
+        [
+          "Eurasia Business News",
+          "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+        ],
+        [
+          "Investrade",
+          "https://investrade.com/market-review-december-21-2026/"
+        ],
+        [
+          "Longbridge (HKEJ)",
+          "https://longbridge.com/en/news/309406345"
+        ],
+        [
+          "ad-hoc-news",
+          "https://www.ad-hoc-news.de/boerse/news/marktberichte/bux-closes-monday-0-50-prozent-lower-at-144-757-94-as-profit-taking-weighs/70693683"
+        ]
+      ],
+      "short": "US 10-year yield tops 5%",
+      "standfirst": "The S&P 500 has gained 6.6% in four sessions, but the yield on 10-year US government debt is back above 5% as investors expect another Fed rate rise in January."
+    },
+    {
+      "kicker": "World",
+      "headline": "Malaysia's prime minister loses his biggest partner and says he can govern on",
+      "body": [
+        "Malaysia's governing alliance split on Monday. Barisan Nasional, the coalition built around the UMNO party, said it no longer supports the prime minister, Anwar Ibrahim, and has lost confidence in him. Its chairman, Ahmad Zahid Hamidi, who was Anwar's deputy prime minister, said its ministers and deputy ministers would resign. Reports differ on whether all of them have gone or only those from UMNO.",
+        "Zahid's complaint, as reported by the Malay Mail, is that Anwar approached another senior UMNO figure about taking Zahid's job as deputy prime minister, which he says broke the agreement the two sides signed in November 2022. He wants parliament dissolved at once and a new election.",
+        "Anwar moved fast. He named UMNO's Mohamed Khaled Nordin as deputy prime minister in Zahid's place, gave up the finance ministry and took the home ministry himself. He said the government still has a comfortable majority and can serve its full term. New ministers were due to be sworn in today."
+      ],
+      "why": [
+        "Anwar's coalition won the most seats in 2022 but not a majority, and Barisan's support was what let him govern. Reuters reports that without it he has around 126 of the 222 members of parliament. That includes 13 opposition and independent members who signed a pledge to back him.",
+        "He has also lost the two-thirds majority needed to change the constitution, Al Jazeera notes, which puts plans such as a two-term limit for prime ministers out of reach.",
+        "An election is not due until February 2028, and nobody has announced a confidence vote. But Malaysia went through a string of collapsed governments after 2018, and investors remember: Reuters says shares fell to an 18-month low and the ringgit to its weakest since November 2025.",
+        "Watch whether Barisan's smaller parties follow UMNO out, and whether the 13 hold."
+      ],
+      "sources": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+        ],
+        [
+          "Malay Mail",
+          "https://malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946"
+        ],
+        [
+          "Reuters via SRN News",
+          "https://srnnews.com/malaysias-barisan-nasional-coalition-withdraws-support-for-pm-ministers-to-resign/"
+        ]
+      ],
+      "short": "Malaysia's coalition splits"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "HACHI",
+    "where": "Address not given in the article; look it up before you go",
+    "body": [
+      "HACHI, a Japanese comfort-food restaurant, reopened this autumn after a refit, two years after it first opened. The dining room is bigger, the kitchen has new equipment, and the interior is again by the ARKHÉO studio, which designed the original.",
+      "The menu is built around noodles and small plates. There is a shio tori ramen with chicken ham, chicken wontons and a marinated egg; a niku udon with steak and smoked teriyaki; a mushroom udon; and a torikatsu don, which is breaded chicken on rice. To share there are wagyu gyoza, Mangalica croquettes and fried mushrooms done karaage-style. The owners plan to change the menu roughly every three months, so some of this may already have moved on.",
+      "A warm bowl of ramen suits a wet day like today. We Love Budapest's article is from October and gave no address, prices or opening hours, so check all three first."
+    ],
+    "sources": [
+      [
+        "We Love Budapest",
+        "https://welovebudapest.com/en/article/2026/10/12/hachi-is-back-the-japanese-favourite-returns-with-a-fresh-look-and-new-flavours/"
+      ]
+    ],
+    "short": "HACHI, Japanese comfort food"
+  },
+  "job": {
+    "kicker": "Job of the day",
+    "headline": "Associate, Market Data Services",
+    "employer": "BlackRock, Budapest",
+    "facts": [
+      [
+        "Type",
+        "Listed by iAgora as a graduate job. The advert does not say full-time or permanent in so many words"
+      ],
+      [
+        "Work",
+        "Management reporting and analysis; keeping track of the deals and contracts through which the firm buys index and market data; improving and automating processes. Regulatory and supplier-risk work may be added later"
+      ],
+      [
+        "Asks for",
+        "A bachelor's or master's degree in a relevant field, a working understanding of financial reporting, and good Excel. It also asks for experience in financial services, accounting, operations or contract management, without saying how many years"
+      ],
+      [
+        "Languages",
+        "English. Hungarian is not mentioned"
+      ],
+      [
+        "Pay",
+        "12,000,000 to 18,300,000 forints a year, plus a discretionary yearly bonus, with healthcare and retirement benefits"
+      ],
+      [
+        "Apply",
+        "Through the iAgora listing, which says the advert comes from the company's website. No deadline is shown"
+      ],
+      [
+        "Unusual",
+        "At least four days a week in the office and one at home. The advert asks for fluency with AI tools and has a section on how candidates may use AI when applying"
+      ]
+    ],
+    "why": "It is rare for a Budapest advert to state the pay, and this range is high for a first job. The catch is the request for some experience: with no number of years given, internships and a relevant master's may count, but that is a guess, so it is worth applying rather than assuming. The work is about contracts and reporting, not investing. The listing was posted on 22 December and was open when we read it this morning.",
+    "sources": [
+      [
+        "iAgora",
+        "https://www.iagora.com/work/en/offer/job-hungary-finance/6714822"
+      ]
+    ],
+    "short": "Associate, market data, BlackRock"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: szeretnék, mennék, kellene",
+      "instruction": "The conditional (-na / -ne / -ná / -né). Complete the conversation with the words below. Use each one once.",
+      "bank": [
+        "tudnál",
+        "Szeretnék",
+        "lenne",
+        "mennél",
+        "mennék",
+        "ennék",
+        "kérnék",
+        "kellene"
+      ],
+      "numbered": false,
+      "lines": [
+        "— Szia, Dóri! ___ segíteni egy kicsit?",
+        "— Persze. Miben?",
+        "— ___ venni egy ajándékot anyukámnak, de nincs ötletem.",
+        "— Mi ___, ha egy szép sálat vennél neki?",
+        "— Jó ötlet! Te hova ___ a helyemben?",
+        "— Én a karácsonyi vásárba ___.",
+        "— Rendben. De előbb ___ valamit, mert éhes vagyok.",
+        "— Jó, én is ___ egy forró teát.",
+        "— És utána sietnünk ___, mert hatkor bezár a vásár."
+      ],
+      "translate": "Translate: If I had time, I would go to the cinema.",
+      "answers": [
+        "<b>Tudnál</b> segíteni? (Could you help?) Tud + -ná- + -l: a polite request to one person.",
+        "<b>Szeretnék</b> venni egy ajándékot. (I would like to buy a present.) It is followed by an infinitive here, so kérnék cannot fit.",
+        "Mi <b>lenne</b>, ha…? (How about…?) Lenne is the conditional of van.",
+        "Te hova <b>mennél</b> a helyemben? (Where would you go in my place?) The -l ending is for te.",
+        "Én a vásárba <b>mennék</b>. (I would go to the market.) The -k ending is for én.",
+        "Előbb <b>ennék</b> valamit. (I would eat something first.) Eszik has the conditional stem en-.",
+        "Én is <b>kérnék</b> egy forró teát. (I would like a hot tea too.) Kérnék is the usual polite way to order.",
+        "Sietnünk <b>kellene</b>. (We ought to hurry.) Kellene is softer than kell."
+      ],
+      "translate_answer": "Ha lenne időm, moziba mennék. (Ha volna időm is also correct.)"
+    },
+    {
+      "language": "French",
+      "level": "A1",
+      "title": "Français : je parle, tu parles…",
+      "lesson": {
+        "title": "Regular -er verbs in the present",
+        "points": [
+          "Most French verbs end in -er: parler (to speak), aimer (to like), habiter (to live). To use one, take off -er and add an ending that matches the subject.",
+          "The endings are: je -e, tu -es, il/elle -e, nous -ons, vous -ez, ils/elles -ent. So: je parle, tu parles, elle parle, nous parlons, vous parlez, ils parlent.",
+          "The trap is the sound. Parle, parles and parlent are all said the same way; the -s and the -ent are silent. Only -ons and -ez can be heard.",
+          "Before a vowel or a silent h, je becomes j': j'aime, j'habite."
+        ],
+        "examples": [
+          [
+            "Je parle anglais.",
+            "I speak English."
+          ],
+          [
+            "Tu aimes le thé ?",
+            "Do you like tea?"
+          ],
+          [
+            "Elle habite à Toronto.",
+            "She lives in Toronto."
+          ],
+          [
+            "Nous parlons français.",
+            "We speak French."
+          ],
+          [
+            "Ils aiment la musique.",
+            "They like music."
+          ]
+        ]
+      },
+      "instruction": "Write the verb in brackets in the right form. Square brackets give the meaning.",
+      "numbered": true,
+      "lines": [
+        "Je (parler) ___ français.",
+        "Tu (habiter) ___ à Budapest ? [habiter = to live]",
+        "Elle (travailler) ___ dans une banque. [travailler = to work; banque = bank]",
+        "Nous (regarder) ___ un film. [regarder = to watch]",
+        "Vous (aimer) ___ le café ?",
+        "Ils (écouter) ___ la radio. [écouter = to listen to]",
+        "J' (aimer) ___ le chocolat.",
+        "Marie et Paul (chercher) ___ les clés. [chercher = to look for; clés = keys]"
+      ],
+      "translate": "Translate: I live in Budapest and I work in a café. We speak French.",
+      "answers": [
+        "Je <b>parle</b> français: je takes -e.",
+        "Tu <b>habites</b> à Budapest ? Tu takes -es; the s is silent.",
+        "Elle <b>travaille</b> dans une banque: elle takes -e.",
+        "Nous <b>regardons</b> un film: nous takes -ons.",
+        "Vous <b>aimez</b> le café ? Vous takes -ez.",
+        "Ils <b>écoutent</b> la radio: ils takes -ent, which is silent.",
+        "J'<b>aime</b> le chocolat: je takes -e, and je becomes j' before a vowel.",
+        "Marie et Paul <b>cherchent</b> les clés: two people, so the ils/elles form, -ent."
+      ],
+      "translate_answer": "J'habite à Budapest et je travaille dans un café. Nous parlons français."
+    }
+  ],
+  "weather_home": "Vaughan: high about 5°C, low about −1°C; a mix of sun and cloud, turning mainly cloudy by evening.",
+  "on_this_day": {
+    "year": "1989",
+    "text": "Berlin's Brandenburg Gate was reopened after almost three decades shut behind the Wall, and the West German chancellor, Helmut Kohl, walked through it to be met by the East German prime minister, Hans Modrow."
+  }
+}
