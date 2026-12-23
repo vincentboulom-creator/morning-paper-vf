@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-23",
+  "weather": "Budapest: high about 8°C, low about 3°C; dry with sunny spells and a gusty wind.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Tuesday's close",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "7,318",
+        "−0.4%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "651",
+        "+0.5%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "144,581",
+        "−0.1%"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "239",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "5.01%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Markets",
+      "headline": "Chip shares sink as Congress votes to tighten AI exports to China",
+      "body": [
+        "Wall Street's four-day rally ended on Tuesday, and chipmakers were the reason. The S&P 500 fell 0.42% to 7,318.07 and the Nasdaq lost 1.08%. The Philadelphia Semiconductor index, which tracks the big chip companies, dropped 4.57%.",
+        "Two things hit the sector at once. On Monday the House of Representatives voted 331 to 0 for a bill that tightens the rules on selling advanced AI chips to China and widens controls on chipmaking equipment. The Senate had already passed it, so it now goes to President Trump, who has not said whether he will sign. China has promised countermeasures without naming any.",
+        "Separately, S&P Global Ratings cut Nvidia's credit rating one notch, from AA to AA-, pointing to weak internal controls and investigations into possible export-rule breaches, not to its finances. No breach has been established. Nvidia fell 4.6% to $134.93.",
+        "Europe felt it too: ASML fell 3.2%. But carmakers, oil companies and insurers rose, and the STOXX 600 gained 0.53% to 650.54, a fourth rise in a row. In Budapest the BUX slipped 0.12% to 144,580.82."
+      ],
+      "why": [
+        "The fall was narrow. The Company Chronicle reports that most S&P 500 shares rose, and a version of the index that gives every company the same weight lost only about 0.1%. The usual index weights companies by size, so a bad day for a few very large chipmakers can pull it down while most shares go up.",
+        "The vote also shows how little room the president has: a bill passed with no votes against has far more than the two-thirds support needed to override a veto. And the trade truce between Washington and Beijing expires on 10 January.",
+        "Watch two things: whether Trump signs, and today's US inflation figure, the measure the Federal Reserve follows most closely. Forecasters polled by Dow Jones expect prices to be 3.7% higher than a year earlier. US markets close early tomorrow and are shut on Friday."
+      ],
+      "sources": [
+        [
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+        ],
+        [
+          "Eurasia Business News",
+          "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+        ],
+        [
+          "JournalArta",
+          "https://journalarta.com/en/2026/12/23/stock-market-today-nasdaq-and-sp-500-fall-after-congress-backs-chip-export-curbs/"
+        ],
+        [
+          "MLQ.ai",
+          "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day"
+        ],
+        [
+          "ad-hoc-news",
+          "https://www.ad-hoc-news.de/boerse/news/marktberichte/bux-closes-tuesday-0-12-prozent-lower-at-144-580-82-amid-mixed-blue-chips/70695877"
+        ]
+      ],
+      "short": "Chip shares sink on export bill",
+      "standfirst": "A unanimous vote in Congress to restrict AI chip sales to China, and a cut to Nvidia's credit rating, ended Wall Street's four-day rally."
+    },
+    {
+      "kicker": "World",
+      "headline": "The UN cannot agree on a new leader, so a caretaker will step in",
+      "body": [
+        "The United Nations will start 2027 without a properly chosen secretary-general. On Monday the Security Council recommended that Catherine Pollard, a senior UN official from Guyana, run the organisation as a caretaker for two months, from 1 January to 28 February. António Guterres's second term ends on 31 December.",
+        "Pollard joined the UN in 1989 and is now the under-secretary-general in charge of management, which includes the budget. The resolution says she cannot be considered for the permanent job. The General Assembly of all 193 member states still has to appoint her. She would be the first woman to lead the UN in its 81 years.",
+        "The Council has been trying to choose a successor since July. It has held eleven informal secret ballots, the latest on 16 December, and seven candidates remain. None has cleared the bar: nine votes in favour and no objection from any of the five permanent members, the United States, Russia, China, France and Britain."
+      ],
+      "why": [
+        "The reason is the veto. Any one of the five can block a candidate, and according to an analysis published by the Council on Foreign Relations, the two leading names are each stopped by it. Rebeca Grynspan of Costa Rica has the most support, but the US and Russia are reported to oppose her, and neither has said why in public. Lana Nusseibeh of the United Arab Emirates is second; Britain is reported to be her only opponent, over the UAE's alleged role in Sudan's war.",
+        "This has happened only once before, in 1961, after Dag Hammarskjöld died in a plane crash. A caretaker keeps the offices running. She is not expected to launch reforms or lead mediation in a crisis, and the UN is short of money: Al Jazeera reports that the US owes more than $3bn in unpaid contributions.",
+        "Nobody has said when voting resumes. Five new countries, among them Austria and Portugal, join the Council in January, which could shift the count.",
+        "Watch whether two months turns out to be enough."
+      ],
+      "sources": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+        ],
+        [
+          "UN News",
+          "https://news.un.org/en/story/2026/12/1169042"
+        ],
+        [
+          "Council on Foreign Relations",
+          "https://cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock"
+        ]
+      ],
+      "short": "UN to get a caretaker chief"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "Tandem Book and Coffee",
+    "where": "1034 Budapest, Bécsi út 135 (Óbuda)",
+    "body": [
+      "Tandem is a bookshop with a café in it, or the other way round. For years it was in Nagykovácsi, a small town in the hills outside Budapest, where it became a meeting place for local readers. This year the mother and daughter who run it moved the whole shop to Óbuda instead of opening a second branch.",
+      "We Love Budapest describes a homely room full of books where you are welcome to sit with a coffee without buying anything, and staff who will recommend a title and tell you something about it. The old shop hosted book clubs and film screenings; the article expected those to follow to the new address but did not confirm any dates.",
+      "It is a quiet place for the days around Christmas. The article is from March and gave no prices or opening hours, and it did not say which languages the books are in, so check the shop's Instagram page (tandemkonyveskave) before making the trip, especially this week."
+    ],
+    "sources": [
+      [
+        "We Love Budapest",
+        "https://welovebudapest.com/en/article/2026/03/09/new-cosy-book-cafe-in-budapest-tandem-book-and-coffee/"
+      ]
+    ],
+    "short": "Tandem, a book café in Óbuda"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: mennem kell",
+      "instruction": "After kell, szabad and fontos the infinitive takes a personal ending (-nom/-nem/-nöm, -nod/-ned/-nöd, -nia/-nie …). Write the verb in brackets in the right form for the person shown.",
+      "numbered": true,
+      "lines": [
+        "Holnap korán kell ___. (én, kel)",
+        "Nem kell ___, van még időnk. (te, siet)",
+        "Annának sokat kell ___ a vizsgára. (tanul)",
+        "Péntekig be kell ___ a projektet. (mi, fejez)",
+        "Nektek is el kell ___ a buliba! (jön)",
+        "A gyerekeknek nyolckor le kell ___. (fekszik)",
+        "Szabad ide ___? (én, ül)",
+        "Péternek fontos időben ___. (érkezik)"
+      ],
+      "translate": "Translate: We have to buy bread, and you (te) have to call your mum.",
+      "answers": [
+        "Holnap korán kell <b>kelnem</b>. (I have to get up early tomorrow.) Én: -nem after a front-vowel verb.",
+        "Nem kell <b>sietned</b>. (You don't have to hurry.) Te: -ned.",
+        "Annának sokat kell <b>tanulnia</b>. (Anna has to study a lot.) Third person: -nia after back vowels; the person takes -nak/-nek.",
+        "Be kell <b>fejeznünk</b> a projektet. (We have to finish the project.) Mi: -nünk. The prefix be stands before kell.",
+        "Nektek is el kell <b>jönnötök</b>. (You have to come too.) Ti: -nötök after ö; the infinitive is jönni, so nn stays.",
+        "A gyerekeknek le kell <b>feküdniük</b>. (The children have to go to bed.) Ők: -niük; fekszik has the infinitive feküdni.",
+        "Szabad ide <b>ülnöm</b>? (May I sit here?) Én: -nöm after ü.",
+        "Péternek fontos időben <b>érkeznie</b>. (It is important for Péter to arrive on time.) Third person: -nie after front vowels."
+      ],
+      "translate_answer": "Kenyeret kell vennünk, neked pedig fel kell hívnod anyukádat."
+    },
+    {
+      "language": "French",
+      "level": "A1",
+      "title": "Français : je ne parle pas",
+      "lesson": {
+        "title": "Negation with ne ... pas",
+        "points": [
+          "To say not, put ne before the verb and pas after it: je parle (I speak) becomes je ne parle pas (I don't speak). French has no word like do or don't here; the two small words go around the verb.",
+          "Before a vowel or a silent h, ne becomes n': je n'aime pas, elle n'habite pas, tu n'es pas.",
+          "The trap: after a negative, un, une and des change to de (d' before a vowel). J'ai un chat becomes je n'ai pas de chat. Le, la and les do not change: je n'aime pas le café.",
+          "With être nothing changes either: c'est un problème, ce n'est pas un problème."
+        ],
+        "examples": [
+          [
+            "Je ne parle pas italien.",
+            "I don't speak Italian."
+          ],
+          [
+            "Tu n'es pas en retard.",
+            "You are not late."
+          ],
+          [
+            "Elle n'aime pas le café.",
+            "She doesn't like coffee."
+          ],
+          [
+            "Nous n'avons pas de voiture.",
+            "We don't have a car."
+          ],
+          [
+            "Ils n'ont pas d'enfants.",
+            "They don't have children."
+          ]
+        ]
+      },
+      "instruction": "Make each sentence negative. Square brackets give the meaning.",
+      "numbered": true,
+      "lines": [
+        "Je suis fatiguée. [fatiguée = tired] → ___",
+        "Tu habites à Paris. → ___",
+        "Elle aime le thé. → ___",
+        "Nous regardons la télé. → ___",
+        "Vous êtes français. → ___",
+        "Ils travaillent aujourd'hui. [aujourd'hui = today] → ___",
+        "J'ai une voiture. [voiture = car] → ___",
+        "Il a des amis à Budapest. [amis = friends] → ___"
+      ],
+      "translate": "Translate: I don't speak German [allemand]. She doesn't have a dog [un chien].",
+      "answers": [
+        "Je <b>ne suis pas</b> fatiguée: ne and pas go around the verb.",
+        "Tu <b>n'habites pas</b> à Paris: ne becomes n' before the silent h.",
+        "Elle <b>n'aime pas</b> le thé: n' before a vowel; le does not change.",
+        "Nous <b>ne regardons pas</b> la télé: la does not change.",
+        "Vous <b>n'êtes pas</b> français: n' before the vowel ê.",
+        "Ils <b>ne travaillent pas</b> aujourd'hui.",
+        "Je <b>n'ai pas de</b> voiture: j' goes back to je, and une becomes de after the negative.",
+        "Il <b>n'a pas d'</b>amis à Budapest: des becomes de, which is d' before a vowel."
+      ],
+      "translate_answer": "Je ne parle pas allemand. Elle n'a pas de chien."
+    }
+  ],
+  "weather_home": "Vaughan: high about 11°C, low about 8°C; mild and wet, with rain for much of the day and a special weather statement in effect.",
+  "on_this_day": {
+    "year": "1947",
+    "text": "Researchers at Bell Laboratories in New Jersey demonstrated the first working transistor to their managers; the small switch went on to replace the vacuum tube and is the basic part of every computer chip."
+  }
+}
