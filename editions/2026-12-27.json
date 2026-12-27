@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-27",
+  "weather": "Budapest: high about 3°C to 4°C, low about −1°C; fog in the morning, then overcast and misty, with light wind and little chance of anything falling.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Thursday's close",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "7,431",
+        "+0.7%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "658",
+        "+0.2%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "145,730",
+        "+0.8% Wed"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "238",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "5.03%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Deals",
+      "headline": "Fifth time lucky: Imperial Brands leans towards a £40-a-share sale",
+      "body": [
+        "Imperial Brands, the British tobacco company, has been turning down the same two suitors all month. America's Altria and Japan Tobacco, bidding together, made four approaches, starting at £36.40 a share and rising to £38.50. The board said no each time.",
+        "On Wednesday they came back with £40 a share in cash and called it their best and final price. On Thursday Imperial's board said that this was a level it would be minded to recommend to shareholders, if a firm offer follows. The proposal values the company at about £30.2 billion.",
+        "The price is 32% above the £30.30 at which the shares closed on 25 November, the last day before the talks became public. Under the plan Altria would make the offer and Japan Tobacco would take Imperial's American business."
+      ],
+      "why": [
+        "Nothing is agreed yet. Under Britain's takeover rules a suitor that has been named must, by a set date, either make a firm offer or walk away; the City calls this put up or shut up. That date was Christmas Eve. It is now 5pm on 15 January.",
+        "The shares show how much doubt remains. On Thursday they rose as high as £38.75. A buyer at that price would make £1.25 if the deal goes through at £40, a little over 3%: the market's price for waiting and for the risk of collapse.",
+        "Two things could go wrong. The bidders have not yet examined Imperial's books in detail, and the board wants firmer promises about winning approval from regulators; the buyers themselves only say they are confident of clearance before April 2028. Not every owner is pleased, either: one investor, Framtiden Holdings, has argued for £52 and called the offer a very poor deal.",
+        "Having called the bid final, Altria can raise it only if a rival appears or the regulator allows it. Watch for a firm offer before 15 January."
+      ],
+      "sources": [
+        [
+          "Quartz",
+          "https://qz.com/imperial-brands-altria-japan-tobacco-takeover-board-122426"
+        ],
+        [
+          "StockAnalysis",
+          "https://stockanalysis.com/news/imperial-brands-board-minded-back-altria-offer/"
+        ],
+        [
+          "The Private Banker",
+          "https://leprivatebanker.com/2026/12/24/imperial-brands-says-it-is-minded-to-recommend-40-altria-and-japan-tobacco-bid-valuing-it-at-30-2-billion-with-deadline-pushed-to-jan-15/"
+        ],
+        [
+          "FinancialMarkets, Saturday review",
+          "https://www.financialmarkets.com/article/financial-market-news-saturday-review-a3de"
+        ]
+      ],
+      "short": "Imperial Brands leans towards £40",
+      "standfirst": "After rejecting four approaches, the board of Imperial Brands says it would back a £30.2 billion cash bid from Altria and Japan Tobacco, who now have until 15 January to make it firm."
+    },
+    {
+      "kicker": "World",
+      "headline": "An American warship appears off Cuba as Trump weighs military action",
+      "body": [
+        "Passengers on a cruise ship, the MS Volendam, filmed an American warship off Cuba's north coast on Christmas Eve. Reuters verified the video and identified the vessel as the USS Hershel \"Woody\" Williams, a floating base for helicopters and special forces. It was about 12 kilometres from Playa Covarrubias, a beach far to the east of Havana.",
+        "The same day President Trump said he would decide in the next couple of weeks whether military operations against Cuba were necessary. He said the island cannot have offensive weapons that threaten the United States, and added that America does not know whether it is making any.",
+        "The US military command for the region did not answer Reuters's questions about the ship. American forces have held sea and landing exercises in the Caribbean in recent days, including near Guantanamo Bay. Al Jazeera reports that the US aviation authority rerouted flights into southern Florida until Saturday night, citing unspecified special operations. Cuba says it will resist any attempt to overturn its socialist system and has updated its defence plans."
+      ],
+      "why": [
+        "This has been building all year. In January Mr Trump signed an order that in effect blocks fuel shipments to Cuba. The Associated Press reports power cuts of more than 30 hours, 2.5 million people without running water and four in five medicines unavailable. A Cuban economist quoted by the agency says UN forecasts show the economy shrinking by more than 11% this year, with tourism down 70%.",
+        "Cuba is also losing friends nearby. Trinidad and Tobago said on Thursday that it is withdrawing its diplomats, and Colombia cut ties earlier this month.",
+        "What is not known is what Washington intends. The administration has hinted at an invasion but has published no demands and no plan for what would follow.",
+        "Watch for Mr Trump's decision, which by his own timetable falls in early January, and for whether the flight restrictions over Florida return."
+      ],
+      "sources": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+        ],
+        [
+          "Reuters via CP24",
+          "https://www.cp24.com/news/world/2026/12/26/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/"
+        ],
+        [
+          "AP via PBS NewsHour",
+          "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade"
+        ]
+      ],
+      "short": "US warship seen off Cuba"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "MonoKultur",
+    "where": "Bródy Sándor utca 30/A, District VIII, in the Palace District near Kálvin tér",
+    "body": [
+      "Five friends who were at secondary school together, and who have moved home from abroad, run this basement café, bar and record shop a few streets behind the National Museum. It opened quietly last December and was finished in January; We Love Budapest counted it among the best new places of 2026.",
+      "There are two rooms. The first has the bar and a DJ booth. A short passage leads to the shop, which sells vinyl only: mostly second-hand, mostly electronic music, with some hip-hop, and chosen with care. Two turntables let you listen before you buy. Record prices are not given, since they depend on condition. The walls carry small, changing exhibitions, and a child's pedal car hangs upside down from the ceiling as a plant pot.",
+      "Prices are gentle for the centre. We Love Budapest's review lists coffee from 690 to 1,690 forints, the dearest being an espresso tonic; Kőbányai beer at 990 and two other beers at 1,490; fröccs (wine and soda) at 600 forints a decilitre; and cocktails from 2,500 to 4,000. Food is limited to cold sandwiches, with no prices given.",
+      "It is shut today. The review gives the hours as Tuesday to Thursday 10:00 to 20:00, and until midnight on Friday and Saturday, closed on Sunday and Monday. Those hours were printed in January and nothing is said about the days around New Year, so check before you set out."
+    ],
+    "sources": [
+      [
+        "We Love Budapest (in Hungarian)",
+        "https://welovebudapest.com/cikk/2026/01/16/monokultur-bar-lemezbolt-kavezo-elektronikus-zene-palotanegyed-jozsefvaros/"
+      ],
+      [
+        "We Love Budapest, best new places of 2026",
+        "https://welovebudapest.com/en/toplist/the-best-new-restaurants-cafes-and-bars-that-opened-in-budapest-in-2026/"
+      ]
+    ],
+    "short": "MonoKultur: coffee, bar and vinyl"
+  },
+  "job": {
+    "kicker": "Job of the day",
+    "headline": "Financial Analyst, Future Opportunities Campaign",
+    "employer": "Citi, Budapest",
+    "facts": [
+      [
+        "Type",
+        "Full-time and hybrid, with up to two days a week from home. The advert does not say whether the contract is permanent"
+      ],
+      [
+        "Work",
+        "One advert for four finance teams: regulatory reporting (reports for central banks and regulators), product control (the daily profit and loss of the trading desks, and checking prices), valuation control (independent checks on what positions are worth) and treasury (funding, capital and liquidity risk). It does not say which team a hire would join"
+      ],
+      [
+        "Asks for",
+        "A recent graduate or a junior with up to three years of experience. A degree in finance, accounting, economics or actuarial science is an advantage, not a condition. Strong Excel, and confident analytical and communication skills"
+      ],
+      [
+        "Languages",
+        "A good command of English. Hungarian is not mentioned"
+      ],
+      [
+        "Pay",
+        "The page shows a salary range of 6,703,790 to 20,474,640 forints, presumably a year, though it does not say so; the width reflects the range of seniority. Benefits listed: cafeteria, a home-office allowance, private medical care, a pension contribution and life insurance"
+      ],
+      [
+        "Where",
+        "Budapest. No office address is given in the advert"
+      ],
+      [
+        "Apply",
+        "Through the Apply button on Citi's careers site. Posted on 19 October; no deadline is shown"
+      ],
+      [
+        "Unusual",
+        "This is a standing campaign for career starters, not a single vacancy, so there may be no desk waiting on a given day. Training on the bank's own systems is provided"
+      ]
+    ],
+    "why": "It is the nearest thing to an open door at a large bank in Budapest: full-time, in English, aimed at people straight out of a degree, and covering four kinds of work that a finance master's leads to naturally. Product and valuation control sit close to the trading floor without being trading. The catch is the vagueness. You apply to a pool, and cannot choose the team from the advert alone, so say in the application which of the four you want. The Apply button was on the copy of the page we read, saved on Saturday morning.",
+    "sources": [
+      [
+        "Citi careers",
+        "https://jobs.citi.com/job/budapest/financial-analyst-future-opportunities-campaign/287/102161069232"
+      ]
+    ],
+    "short": "Graduate analyst pool, Citi"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: szabad? lehet?",
+      "instruction": "The ending -hat / -het means may or can (permission or possibility). It goes between the verb stem and the personal ending: vár → várhat → várhatok. Write the verb in brackets with -hat / -het, in the right person. Watch for the definite conjugation.",
+      "numbered": true,
+      "lines": [
+        "Anya, ___ a moziba? (elmegy, én)",
+        "Ebben a teremben nem ___. (telefonál, ti)",
+        "Holnap már ___ dolgozni. (jön, te)",
+        "A gyerekek este nyolcig ___ tévét. (néz, ők)",
+        "Ha kész a házi feladat, ___. (játszik, mi)",
+        "___ valamiben? (segít, én)",
+        "Ezt a könyvet bárki ___. (elolvas, ő)",
+        "Éhes vagy? Itt ___ valamit. (eszik, mi)"
+      ],
+      "translate": "Translate: May I open the window?",
+      "answers": [
+        "Anya, <b>elmehetek</b> a moziba? (Mum, may I go to the cinema?) Megy has the short stem me-: mehet, mehetek.",
+        "Ebben a teremben nem <b>telefonálhattok</b>. (You may not make phone calls in this room.) Back vowels, so -hat; ti takes -tok.",
+        "Holnap már <b>jöhetsz</b> dolgozni. (You can come to work from tomorrow.) Jön has the stem jö-: jöhet, jöhetsz.",
+        "A gyerekek este nyolcig <b>nézhetnek</b> tévét. (The children may watch television until eight in the evening.) Front vowel, so -het; tévét has no article, so the indefinite ending -nek.",
+        "Ha kész a házi feladat, <b>játszhatunk</b>. (If the homework is done, we can play.) The -ik drops: játsz- + -hat + -unk.",
+        "<b>Segíthetek</b> valamiben? (Can I help with something?) Front vowels, so -het.",
+        "Ezt a könyvet bárki <b>elolvashatja</b>. (Anyone can read this book.) Ezt a könyvet is a definite object, so the definite ending -ja.",
+        "Itt <b>ehetünk</b> valamit. (We can eat something here.) Eszik has the stem e- before -het: ehet. Valamit is indefinite, so -ünk."
+      ],
+      "translate_answer": "Kinyithatom az ablakot? (Az ablakot is a definite object, so kinyithatom, not kinyithatok.)"
+    },
+    {
+      "language": "French",
+      "level": "A1",
+      "title": "Français : mon, ma, mes",
+      "lesson": {
+        "title": "Mon, ma, mes and the other possessives",
+        "points": [
+          "The word for my, your, his or her changes with the noun that follows it: mon, ton, son before a masculine noun; ma, ta, sa before a feminine noun; mes, tes, ses before any plural.",
+          "It agrees with the thing owned, never with the owner. So son père means his father or her father, and sa mère means his mother or her mother.",
+          "Our, your (with vous) and their have only two forms each: notre, votre, leur before one thing; nos, vos, leurs before several.",
+          "The trap: before a feminine noun that begins with a vowel, use mon, ton, son so that it is easy to say: mon amie, not ma amie."
+        ],
+        "examples": [
+          [
+            "C'est mon livre.",
+            "It is my book."
+          ],
+          [
+            "Ta maison est grande.",
+            "Your house is big."
+          ],
+          [
+            "Marie aime son frère.",
+            "Marie loves her brother."
+          ],
+          [
+            "Nos amis habitent à Paris.",
+            "Our friends live in Paris."
+          ],
+          [
+            "Ils parlent à leur professeur.",
+            "They are talking to their teacher."
+          ]
+        ]
+      },
+      "instruction": "Choose the right word in round brackets. Square brackets give the meaning and the gender (m = masculine, f = feminine).",
+      "numbered": true,
+      "lines": [
+        "C'est (mon / ma / mes) frère. [le frère = the brother, m]",
+        "Voici (mon / ma / mes) sœur. [voici = here is; la sœur = the sister, f]",
+        "Où sont (ton / ta / tes) clés ? [les clés = the keys, plural]",
+        "Paul aime (son / sa / ses) mère. [la mère = the mother, f]",
+        "Marie parle à (son / sa / ses) père. [le père = the father, m]",
+        "C'est (mon / ma) amie Sophie. [une amie = a female friend, f]",
+        "Nous habitons avec (notre / nos) parents. [avec = with; les parents = the parents, plural]",
+        "Vous avez (votre / vos) passeport ? [le passeport = the passport, m]",
+        "Ils aiment (leur / leurs) chien. [le chien = the dog, m, one dog]"
+      ],
+      "translate": "Translate: My mother and my father live in Budapest. Her friends are French. [friends = les amis; French = français]",
+      "answers": [
+        "C'est <b>mon</b> frère. (He is my brother.) Frère is masculine.",
+        "Voici <b>ma</b> sœur. (Here is my sister.) Sœur is feminine.",
+        "Où sont <b>tes</b> clés ? (Where are your keys?) Clés is plural.",
+        "Paul aime <b>sa</b> mère. (Paul loves his mother.) Mère is feminine; it does not matter that Paul is a man.",
+        "Marie parle à <b>son</b> père. (Marie is talking to her father.) Père is masculine; it does not matter that Marie is a woman.",
+        "C'est <b>mon</b> amie Sophie. (She is my friend Sophie.) Amie is feminine but begins with a vowel, so mon.",
+        "Nous habitons avec <b>nos</b> parents. (We live with our parents.) Parents is plural.",
+        "Vous avez <b>votre</b> passeport ? (Do you have your passport?) One passport.",
+        "Ils aiment <b>leur</b> chien. (They love their dog.) One dog, so no -s."
+      ],
+      "translate_answer": "Ma mère et mon père habitent à Budapest. Ses amis sont français. (Ses, because amis is plural; ses means her or his.)"
+    }
+  ],
+  "weather_home": "Vaughan: high about 4°C, low about −2°C; overcast from the morning on but dry, with a light north-east wind.",
+  "on_this_day": {
+    "year": "1945",
+    "text": "The International Monetary Fund and the World Bank came into being when 29 countries signed, in Washington, the agreements drawn up at Bretton Woods the year before."
+  }
+}
