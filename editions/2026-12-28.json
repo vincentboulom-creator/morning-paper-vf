@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-28",
+  "weather": "Budapest: high about 5°C, low about 1°C; cloudy with some brighter spells in the morning, rain in the afternoon (take an umbrella), drier again by evening.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Thursday's close",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "7,431",
+        "+0.7%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "659",
+        "+0.2%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "145,730",
+        "+0.8% Wed"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "239",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "5.03%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Markets",
+      "headline": "Trump refuses to sign the chip export bill, and it becomes law anyway",
+      "body": [
+        "President Trump said on Sunday that he will not sign the Export Controls Modernization Act of 2026. He will not veto it either. In America a bill the president leaves alone for ten days becomes law without him; the Associated Press says this one does so on 1 January.",
+        "The law bans the sale of Nvidia's advanced Blackwell chips to China. Advanced chips sold abroad must carry location checks or other safeguards so that they cannot be quietly passed on. The government must tell Congress whenever it approves certain chip sales to China. Another part leans on foreign makers of chipmaking machines, such as ASML of the Netherlands, to sell less to China.",
+        "Writing on Truth Social, Mr Trump called the bill unnecessary and said it does serious damage to relations with China. Days earlier he had told NBC News he would sign.",
+        "Asian chip shares fell on Monday. Chip Dispatch reports SMIC, a Chinese chipmaker, down more than 5% in Hong Kong, SK Hynix down 2.2% and Samsung 1.5%."
+      ],
+      "why": [
+        "Why not veto a bill he calls dangerous? Because he would probably lose. The House passed it 331 to 0 and the Senate without objection, and Congress overturned one of his vetoes only this month.",
+        "The larger point is who decides. Until now limits on chip sales were set by the administration, which could tighten or loosen them as talks with Beijing went. Written into law, they are no longer Mr Trump's to trade away.",
+        "The cost may come from China. Its commerce ministry says it will take countermeasures, and it is reported to be weighing wider limits on exports of rare earths, the metals that electronics and carmakers depend on. The six-month extension of the trade truce covers tariffs, not technology.",
+        "Watch how American chip shares open today, and what Beijing announces around 1 January."
+      ],
+      "sources": [
+        [
+          "Yahoo Finance",
+          "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+        ],
+        [
+          "AP via Yahoo Finance Canada",
+          "https://ca.finance.yahoo.com/news/trump-says-won-t-sign-215737801.html"
+        ],
+        [
+          "Chip Dispatch",
+          "https://chipdispatch.com/articles/chip-export-bill-heads-to-law-without-trump-signature-asia-chip-stocks-slide"
+        ]
+      ],
+      "short": "Chip export bill becomes law unsigned",
+      "standfirst": "The president calls the new limits on chip sales to China dangerous but will let them take effect on 1 January, and Asian chipmakers' shares fell on Monday."
+    },
+    {
+      "kicker": "World",
+      "headline": "Serbia elects a chemistry professor backed by its student movement",
+      "body": [
+        "Serbia voted for a new president on Sunday, and the result was not close. Radomir Saicic, a 65-year-old chemistry professor with no political past, took 83.7% according to CRTA, an independent election watchdog. The student movement that put him forward counted 86.6%. The official count was unfinished on Sunday night, but either figure is far above the 50% needed to avoid a second round.",
+        "His rivals were two former allies of Aleksandar Vucic, who ran Serbia for 14 years. Ivica Dacic, the outgoing interior minister, won about 9% and Bogoljub Karic, a businessman, about 4%.",
+        "Mr Vucic's own party, the SNS, put up nobody. He resigned as president in September, barred from a third term, to lead his party in October's parliamentary election, which the students' list won. The SNS says its members have been persecuted since.",
+        "Only about a third of voters turned out, against nearly 70% in October. CRTA said it was the first election in a long time without serious irregularities."
+      ],
+      "why": [
+        "The vote completes a change of power that began on the street. Protests started after a railway station canopy collapsed in Novi Sad in November 2024, killing 16 people. The movement has now won both parliament and the presidency.",
+        "On paper the president commands the army and nominates the prime minister. Mr Vucic made the office the centre of power; Mr Saicic is expected to hand that back to the government. That government, under Dejan Soskic, a former central bank governor, is not expected before mid-January.",
+        "Do not expect a sudden turn abroad. Mr Saicic supports the reforms that EU membership requires but opposes sanctions on Russia.",
+        "One thing hangs over all of it. Explosions at a munitions factory in Baric on 12 December killed 20 people. AP reports that Western intelligence agencies suspect Russian sabotage; Moscow denies it, and Serbian investigators have not named a cause. Watch for their findings, and for the official result."
+      ],
+      "sources": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+        ],
+        [
+          "IntelliNews",
+          "https://www.intellinews.com/serbias-student-backed-candidate-wins-presidential-election/"
+        ],
+        [
+          "AFP via Yahoo News",
+          "https://www.yahoo.com/news/politics/articles/student-backed-professor-radomir-saicic-210432064.html"
+        ],
+        [
+          "AP via ClickOnDetroit",
+          "https://www.clickondetroit.com/news/world/2026/12/27/polls-open-in-serbias-presidential-vote-held-in-the-wake-of-explosives-factory-blasts/"
+        ]
+      ],
+      "short": "Serbia elects students' candidate"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "Café Arkitekter",
+    "where": "Petőfi Sándor utca 12, District V, in the city centre near Ferenciek tere",
+    "body": [
+      "An architecture practice has opened a café underneath its own office. Studio Arkitekter, led by Viktor Csap, designed the interiors of Mazel Tov and BRKLYN among others; here it is its own client. The café is also its showroom: the chairs and tables are the studio's own designs, put out to see how they stand up to real use.",
+      "The room was once a passage through a Bauhaus-style building by Gedeon Gerlóczy, so the ceiling is very high and daylight comes from a skylight. The concrete columns still show the marks of the boards they were cast in, the counter is built from marble blocks that a supplier would have thrown away, and the walls carry what look like working drawings, with dimensions and colour codes.",
+      "The joke is on the dessert plate. The signature cake is a lifelike concrete building block, in fact coconut and mango mousse on chocolate sponge; a second, shaped like a Bauhaus building, is strawberry and matcha and gluten-free. Time Out priced them at 2,500 forints in August, and the café's own menu now shows 2,800 for the block. Time Out also listed espresso at 850, a flat white at 1,450, a matcha latte at 2,200 and cocktails from 3,200 to 4,500. The café's site has a filled croissant at 2,500 and cookies from 1,300. Savoury plates include Turkish eggs and a kimchi grilled-cheese sandwich; no prices were given for those.",
+      "Both the café's site and Time Out give the hours as 08:00 to 19:00 every day. Neither says anything about the days around New Year, and the site was last updated in August, so check before you go."
+    ],
+    "sources": [
+      [
+        "We Love Budapest (in Hungarian)",
+        "https://welovebudapest.com/cikk/2026/07/27/cafe-arkitekter-uj-kavezo-budapest-petofi-sandor-utca/"
+      ],
+      [
+        "Time Out Budapest (in Hungarian)",
+        "https://www.timeout.com/hu/budapest/hirek/egy-falat-bauhaus-a-belvarosban-megnyilt-a-cafe-arkitekter-080526"
+      ],
+      [
+        "Café Arkitekter",
+        "https://cafearkitekter.com/"
+      ]
+    ],
+    "short": "Café Arkitekter: cake like concrete"
+  },
+  "job": {
+    "kicker": "Job of the day",
+    "headline": "Finance Early Career Leadership Development Program",
+    "employer": "Eaton, Budapest",
+    "facts": [
+      [
+        "Type",
+        "A 24-month graduate programme, full-time. The advert does not say what kind of contract follows"
+      ],
+      [
+        "Work",
+        "Three postings in finance. The first year is two six-month assignments, in operations finance and in a specialist finance team; the second is one twelve-month assignment in financial planning and analysis or commercial finance. Examples given: analysing profit and loss, forecasting, building dashboards"
+      ],
+      [
+        "Asks for",
+        "A bachelor's or master's degree in business with a major in finance, accounting, economics, management or analytics, finished no later than August 2027. Up to two years of experience, and internships count. The right to work in the country"
+      ],
+      [
+        "Languages",
+        "Fluent English. Hungarian is not mentioned"
+      ],
+      [
+        "Pay",
+        "Not stated. Mentoring, leadership training and help with relocation are listed"
+      ],
+      [
+        "Where",
+        "Budapest to begin with. No office address is given"
+      ],
+      [
+        "Apply",
+        "Through iAgora, which needs a free account. Posted on 22 December and checked by the site on 28 December; no deadline is shown"
+      ],
+      [
+        "Unusual",
+        "You must be willing to move. Assignments can be at Eaton's other European sites; the advert names Hengelo in the Netherlands, Vantaa in Finland and Titchfield in England"
+      ]
+    ],
+    "why": "Eaton is an industrial group that makes electrical equipment, and this is its route into finance for people straight out of a degree: three different desks in two years, with training attached. The graduation cut-off of August 2027 means it is written for someone finishing a master's about now. The price is mobility. If spending six or twelve months in the Netherlands or Finland appeals, this is a strong start; if you want to stay in Budapest, read that condition carefully before applying.",
+    "sources": [
+      [
+        "iAgora",
+        "https://www.iagora.com/work/en/offer/graduate-programme-hungary-finance/6716640"
+      ]
+    ],
+    "short": "Finance graduate programme, Eaton"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: láttam vagy láttad?",
+      "instruction": "The past tense (-t / -tt) also has two conjugations. Choose the right form in brackets: indefinite if there is no object or an indefinite one (egy film), definite if the object is definite (a film, ezt a könyvet).",
+      "numbered": true,
+      "lines": [
+        "Tegnap este (láttam / láttalak) egy jó filmet.",
+        "Már (olvastál / olvastad) ezt a könyvet?",
+        "Péter (vett / vette) egy új telefont.",
+        "Ki (nyitott / nyitotta) ki az ablakot?",
+        "A gyerekek sokat (játszottak / játszották) a kertben.",
+        "Tavaly Olaszországban (voltunk / voltuk).",
+        "Anna tegnap (írt / írta) meg a levelet.",
+        "(Hallottatok / Hallottátok) a hírt?"
+      ],
+      "translate": "Translate: Did you see my keys? (te)",
+      "answers": [
+        "Tegnap este <b>láttam</b> egy jó filmet. (I saw a good film last night.) In the first person singular the past has one form for both conjugations; láttalak means I saw you.",
+        "Már <b>olvastad</b> ezt a könyvet? (Have you read this book yet?) Ezt a könyvet is a definite object.",
+        "Péter <b>vett</b> egy új telefont. (Péter bought a new phone.) Egy új telefont is indefinite.",
+        "Ki <b>nyitotta</b> ki az ablakot? (Who opened the window?) Az ablakot is definite.",
+        "A gyerekek sokat <b>játszottak</b> a kertben. (The children played a lot in the garden.) There is no object, so indefinite.",
+        "Tavaly Olaszországban <b>voltunk</b>. (We were in Italy last year.) Van cannot take an object, so it has no definite forms; voltuk does not exist.",
+        "Anna tegnap <b>írta</b> meg a levelet. (Anna wrote the letter yesterday.) A levelet is definite.",
+        "<b>Hallottátok</b> a hírt? (Did you hear the news?) A hírt is definite."
+      ],
+      "translate_answer": "Láttad a kulcsaimat? (A noun with a possessive ending counts as a definite object, so láttad, not láttál.)"
+    },
+    {
+      "language": "French",
+      "level": "A1",
+      "title": "Français : je vais au marché",
+      "lesson": {
+        "title": "Aller, and au, à la, à l', aux",
+        "points": [
+          "Aller (to go) is irregular, so learn it by heart: je vais, tu vas, il / elle va, nous allons, vous allez, ils / elles vont.",
+          "The word à means to or at. Before la or l' nothing changes: à la gare, à l'école.",
+          "The trap: à + le always becomes au, and à + les always becomes aux. Never write à le or à les.",
+          "Before the name of a town use à alone: à Paris, à Budapest."
+        ],
+        "examples": [
+          [
+            "Je vais au cinéma.",
+            "I am going to the cinema."
+          ],
+          [
+            "Tu vas à la banque ?",
+            "Are you going to the bank?"
+          ],
+          [
+            "Elle va à l'école.",
+            "She goes to school."
+          ],
+          [
+            "Nous allons aux toilettes.",
+            "We are going to the toilets."
+          ],
+          [
+            "Vous allez à Budapest.",
+            "You are going to Budapest."
+          ]
+        ]
+      },
+      "instruction": "Each sentence has two gaps. In the first write the right form of aller; in the second write au, à la, à l' or aux. Square brackets give the meaning and the gender (m = masculine, f = feminine).",
+      "numbered": true,
+      "lines": [
+        "Je ___ ___ marché. [le marché = the market, m]",
+        "Tu ___ ___ piscine ? [la piscine = the swimming pool, f]",
+        "Elle ___ ___ université. [l'université = the university, f]",
+        "Nous ___ ___ restaurant ce soir. [le restaurant, m; ce soir = this evening]",
+        "Vous ___ ___ gare ? [la gare = the station, f]",
+        "Ils ___ ___ États-Unis. [les États-Unis = the United States, plural]",
+        "Paul ___ ___ hôpital. [l'hôpital = the hospital, m]",
+        "Les enfants ___ ___ parc. [les enfants = the children; le parc = the park, m]",
+        "Je ne ___ pas ___ bureau aujourd'hui. [le bureau = the office, m; aujourd'hui = today]"
+      ],
+      "translate": "Translate: We are going to the cinema. Marie is going to Paris.",
+      "answers": [
+        "Je <b>vais au</b> marché. (I am going to the market.) À + le = au.",
+        "Tu <b>vas à la</b> piscine ? (Are you going to the swimming pool?) Feminine, so à la.",
+        "Elle <b>va à l'</b>université. (She goes to the university.) The noun begins with a vowel, so à l'.",
+        "Nous <b>allons au</b> restaurant ce soir. (We are going to the restaurant this evening.) À + le = au.",
+        "Vous <b>allez à la</b> gare ? (Are you going to the station?) Feminine, so à la.",
+        "Ils <b>vont aux</b> États-Unis. (They are going to the United States.) À + les = aux.",
+        "Paul <b>va à l'</b>hôpital. (Paul is going to the hospital.) The h is silent, so à l', as before a vowel.",
+        "Les enfants <b>vont au</b> parc. (The children are going to the park.) Les enfants = ils, so vont.",
+        "Je ne <b>vais</b> pas <b>au</b> bureau aujourd'hui. (I am not going to the office today.) Ne ... pas goes around the verb."
+      ],
+      "translate_answer": "Nous allons au cinéma. Marie va à Paris. (À alone before the name of a town.)"
+    }
+  ],
+  "weather_home": "Vaughan: high about 4°C, low about −1°C; a mix of sun and cloud and dry, with a cold north wind.",
+  "on_this_day": {
+    "year": "1895",
+    "text": "The Lumière brothers held the first public film screening for a paying audience, showing ten short films in the basement of the Grand Café in Paris."
+  }
+}
