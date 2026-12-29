@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-29",
+  "weather": "Budapest: high about 8°C, low about 3°C; dry and partly cloudy through the day, turning cloudy in the evening, with a noticeable breeze.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Monday's close",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "7,419",
+        "−0.2%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "662",
+        "+0.4%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "147,120",
+        "+1.0%"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "238",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "5.04%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Economy",
+      "headline": "Trump names America's most dangerous enemy: its own central bank",
+      "body": [
+        "On Sunday night President Trump wrote on Truth Social that the Federal Reserve, and not China or Russia, is America's biggest and most dangerous enemy. He said the country's largest cost is the interest on its debt, larger than the armed forces, and that America ought to pay the lowest interest rates in the world.",
+        "The trigger was the Fed's meeting on 8 and 9 December. It raised its main rate by a quarter of a percentage point, to a range of 4.00% to 4.25%, by 12 votes to none. That was the second rise in three months, after three cuts in 2025. The Fed's reason is inflation: its preferred measure of prices was 3.8% higher in November than a year before, against a target of 2%.",
+        "Markets took the post calmly. On Monday the S&P 500 slipped 0.2% and the yield on ten-year US government debt stayed at 5.04%."
+      ],
+      "why": [
+        "The president cannot set interest rates; the Fed's committee does. And the rates that matter most to Mr Trump, on ten-year government debt and on mortgages, are set by neither. They are whatever investors demand for lending money for years. If investors came to believe the Fed would give way and let inflation run, they would ask for more, not less.",
+        "His complaint about cost is real. A columnist at 24/7 Wall St, citing Treasury figures, puts last year's interest bill at $1.05 trillion against $965 billion for defence. The same writer notes that the average 30-year mortgage rate is 7.21%, up from 6.18% a year ago: about $205 a month more on a $300,000 loan, or roughly $2,460 a year. But he argues that tariffs and large deficits, which are the president's own policies, help to keep inflation and borrowing costs up.",
+        "Watch Wednesday evening, when the Fed publishes the minutes of the December meeting, and 26 to 27 January, when it meets again. Futures prices put the chance of another rise then at about 85%."
+      ],
+      "sources": [
+        [
+          "ABC News via Yahoo Finance",
+          "https://finance.yahoo.com/economy/policy/articles/trump-says-federal-biggest-most-234434487.html"
+        ],
+        [
+          "Yahoo Finance",
+          "https://finance.yahoo.com/economy/policy/article/trump-calls-federal-reserve-the-uss-biggest-most-dangerous-enemy-162624565.html"
+        ],
+        [
+          "The Hill via Yahoo Finance",
+          "https://finance.yahoo.com/economy/policy/articles/trump-says-fed-bigger-enemy-174239945.html"
+        ],
+        [
+          "24/7 Wall St via Yahoo Finance",
+          "https://finance.yahoo.com/economy/policy/articles/trump-calls-fed-america-most-154145044.html"
+        ],
+        [
+          "AP via Yahoo Finance (Monday's close)",
+          "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+        ]
+      ],
+      "short": "Trump calls the Fed an enemy",
+      "standfirst": "The president is furious about December's rate rise, but the borrowing costs he most wants to bring down are set by investors, not by him or by the Fed."
+    },
+    {
+      "kicker": "World",
+      "headline": "America bombs a shipyard in Havana, and Cuba cuts its last ties",
+      "body": [
+        "American aircraft struck Cuba early on Monday. President Trump said they had destroyed a military facility and naval shipyard in the port of Havana where, he says, Cuba was building attack drones able to reach the United States within minutes. He told Fox News that F-35 jets dropped 32 guided bombs. He added that America is not finished, and that his secretary of state, Marco Rubio, is talking to Cuban officials.",
+        "Cuba's president, Miguel Díaz-Canel, said one person was wounded and infrastructure damaged. He denied that Cuba has offensive weapons and said it would never attack the United States, though it keeps the right to defend itself. The Associated Press reports that Havana broke off its remaining diplomatic relations and ordered American diplomats out; Fox News says only that it is moving to do so.",
+        "The evidence offered so far is thin. AP says the images released show a small submarine-like craft and two small drones, which experts described as unsophisticated or experimental."
+      ],
+      "why": [
+        "AP calls this the most direct clash between the two countries since the failed Bay of Pigs invasion of 1961, and the third major American military action this year, after the seizure of Venezuela's Nicolás Maduro and the war with Iran.",
+        "The open question is what Washington wants. Mr Trump said the target was a weapons programme, but he also wrote that Cuba's government should not be allowed to stand. Those are very different aims, and he has not said which one decides what comes next.",
+        "At home the argument is about who may start a war. Democrats call the strike illegal. Some Republicans are uneasy too: Senator Mike Lee asked why Congress was not asked first. Others, such as Representative Mario Díaz-Balart of Florida, support it. Congress does not sit again until 3 January.",
+        "Watch the UN Security Council, which meets today at 10:00 in New York (16:00 in Budapest) at the request of Russia and China, and whether the talks Mr Trump mentioned turn out to be real."
+      ],
+      "sources": [
+        [
+          "AP via AOL",
+          "https://www.aol.com/articles/know-rising-tensions-between-us-200551000.html"
+        ],
+        [
+          "AP via ABC News",
+          "https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916"
+        ],
+        [
+          "Fox News live updates",
+          "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"
+        ]
+      ],
+      "short": "US strikes Cuba; ties severed"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "\"Not panel\" at the Kiscelli Museum",
+    "where": "Kiscelli Múzeum, in the former church hall (Templomtér), on the hill above Óbuda, District III",
+    "body": [
+      "Ask anyone what Budapest built between 1960 and 1980 and the answer is panel blocks: the grey prefabricated estates that came out of the 1960 plan to build a million new flats in fifteen years. This exhibition, whose Hungarian title is Nem panel, is about everything else.",
+      "Its curator, Márta Branczik of the museum's architecture collection, has gathered the one-off houses of those years: terraced houses stepping down the Buda hills, small blocks of four flats faced in rough stone, a row house with walls entirely of glass, studio-flat buildings, and homes designed for pensioners and for young couples. You follow some of them from the first drawing through the model to photographs of the finished house. There are also the architects' own tools, from slide rule to pen nib, period tiles and parquet, and wooden models of interiors made for the show.",
+      "The most telling room is about who got these homes. A special class of flat, known as KO, was built for Communist Party officials. It was exempt from the size limits everyone else lived with, and came with an aerial for colour television and a telephone on the government's own closed lines. A magazine run by the city notes that the private villas, too, went mostly to artists, athletes, doctors and politicians.",
+      "It runs until 28 March. Múlt-kor, a history magazine, gives the hours as Tuesday to Sunday, 10:00 to 18:00. No ticket prices were given in anything I could read, and nothing was said about New Year's Eve or New Year's Day; the museum's own page would not open this morning, so check before you set out. The labels are presumably in Hungarian first, but plans, models and photographs need little translation."
+    ],
+    "sources": [
+      [
+        "Én Budapestem (in Hungarian)",
+        "https://enbudapestem.hu/2026/12/01/hol-laktak-akik-nem-panelre-vartak"
+      ],
+      [
+        "Tervlap (in Hungarian)",
+        "https://tervlap.hu/cikk-nezet/nem-panel-egyedi-lakohazak-budapesten-1960-1980-megnyilt-a-kiscelli-muzeum-kiallitasa"
+      ],
+      [
+        "Múlt-kor (in Hungarian)",
+        "https://mult-kor.hu/nem-panel-egyedi-budapesti-lakohazakat-mutat-be-a-kiscelli-muzeum-20261125"
+      ],
+      [
+        "We Love Budapest (in Hungarian)",
+        "https://welovebudapest.com/program/nem-panel-kiallitas-kiscelli-muzeum-2026-december/"
+      ]
+    ],
+    "short": "Kiscelli Museum: homes that weren't panel"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: senki, semmi, soha",
+      "instruction": "Hungarian uses double negation: a negative word (senki, semmi, soha, sehol…) normally needs nem, sem or ne as well. Fill each gap with one word from the list; each is used once. Mind the case ending. senki · senkit · senkinek · semmi · semmit · soha · sehol · sehova",
+      "numbered": true,
+      "lines": [
+        "Ma még ___ nem ettem.",
+        "___ nem tudja a választ.",
+        "Még ___ nem voltam Kanadában.",
+        "Mindenhol kerestem a kulcsomat, de ___ nem találom.",
+        "Hétvégén ___ nem megyünk, otthon maradunk.",
+        "Új vagyok itt, nem ismerek ___.",
+        "___ baj, majd holnap megcsinálom.",
+        "Ez titok, ___ ne mondd el!"
+      ],
+      "translate": "Translate: Nobody said anything.",
+      "answers": [
+        "Ma még <b>semmit</b> nem ettem. (I haven't eaten anything yet today.) It is the object of ettem, so it takes -t.",
+        "<b>Senki</b> nem tudja a választ. (Nobody knows the answer.) Subject, so no ending. Senki sem is equally correct.",
+        "Még <b>soha</b> nem voltam Kanadában. (I have never been to Canada.)",
+        "Mindenhol kerestem a kulcsomat, de <b>sehol</b> nem találom. (I looked for my key everywhere, but I can't find it anywhere.) Hol? Sehol.",
+        "Hétvégén <b>sehova</b> nem megyünk, otthon maradunk. (We aren't going anywhere at the weekend, we're staying at home.) Hová? Sehova, because megy shows movement.",
+        "Új vagyok itt, nem ismerek <b>senkit</b>. (I am new here, I don't know anyone.) Object, so -t; and ismerek is indefinite, because senkit counts as an indefinite object.",
+        "<b>Semmi</b> baj, majd holnap megcsinálom. (No problem, I'll do it tomorrow.) A fixed phrase with no verb, so no nem.",
+        "Ez titok, <b>senkinek</b> ne mondd el! (It's a secret, don't tell anyone!) Kinek? Senkinek. With the imperative the negative is ne, not nem."
+      ],
+      "translate_answer": "Senki nem mondott semmit. (Or: Senki sem mondott semmit. Two negative words and nem, all in one sentence; mondott is indefinite.)"
+    },
+    {
+      "language": "French",
+      "level": "A1",
+      "title": "Français : il est trois heures",
+      "lesson": {
+        "title": "Numbers, time and days",
+        "points": [
+          "The numbers from 1 to 12: un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze.",
+          "To tell the time say Il est + number + heures: Il est trois heures. The trap is one o'clock: Il est une heure, with une and no s. Noon is midi and midnight is minuit. À means at: à huit heures.",
+          "The days of the week: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche (Monday to Sunday). They take no capital letter.",
+          "French has no word for on before a day: Je travaille lundi means I am working on Monday."
+        ],
+        "examples": [
+          [
+            "Quelle heure est-il ? Il est deux heures.",
+            "What time is it? It is two o'clock."
+          ],
+          [
+            "Il est une heure.",
+            "It is one o'clock."
+          ],
+          [
+            "Il est midi.",
+            "It is noon."
+          ],
+          [
+            "Le cours est à neuf heures.",
+            "The class is at nine o'clock."
+          ],
+          [
+            "Je vais au cinéma samedi.",
+            "I am going to the cinema on Saturday."
+          ]
+        ]
+      },
+      "instruction": "Write the missing number, time or day in French, in words. The square brackets tell you what to write and gloss any new word.",
+      "numbered": true,
+      "lines": [
+        "Il est ___ heures. [4]",
+        "Il est ___ heures. [7]",
+        "Il est ___ . [one o'clock]",
+        "Le film est à ___ heures. [8]",
+        "J'ai ___ chats. [3; un chat = a cat]",
+        "Nous allons à Paris ___ . [on Friday]",
+        "Le jour après mardi est ___ . [le jour = the day; après = after]",
+        "Je ne travaille pas ___ . [on Sunday; travailler = to work]",
+        "Le train est à ___ heures. [11]",
+        "Il est ___ . [noon]"
+      ],
+      "translate": "Translate: It is ten o'clock. I am going to the market on Thursday. [the market = le marché]",
+      "answers": [
+        "Il est <b>quatre</b> heures. (It is four o'clock.)",
+        "Il est <b>sept</b> heures. (It is seven o'clock.)",
+        "Il est <b>une heure</b>. (It is one o'clock.) Une, not un, and heure without s.",
+        "Le film est à <b>huit</b> heures. (The film is at eight o'clock.)",
+        "J'ai <b>trois</b> chats. (I have three cats.)",
+        "Nous allons à Paris <b>vendredi</b>. (We are going to Paris on Friday.) No word for on.",
+        "Le jour après mardi est <b>mercredi</b>. (The day after Tuesday is Wednesday.)",
+        "Je ne travaille pas <b>dimanche</b>. (I am not working on Sunday.)",
+        "Le train est à <b>onze</b> heures. (The train is at eleven o'clock.)",
+        "Il est <b>midi</b>. (It is noon.) No heures after midi."
+      ],
+      "translate_answer": "Il est dix heures. Je vais au marché jeudi. (No capital on jeudi, and no word for on.)"
+    }
+  ],
+  "weather_home": "Vaughan: high about 2°C, low about −3°C; dry, with cloud and some sunny breaks, and feeling colder in the wind.",
+  "on_this_day": {
+    "year": "1170",
+    "text": "Thomas Becket, the Archbishop of Canterbury, was killed inside his own cathedral by four knights of King Henry II, with whom he had quarrelled over the rights of the Church."
+  }
+}
