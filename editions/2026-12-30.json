@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-30",
+  "weather": "Budapest: high about 6°C, low about 1°C; dry and cloudy all day, with a light breeze.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Tuesday's close",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "7,393",
+        "−0.3%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "662",
+        "+0.1%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "148,257",
+        "+0.8%"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "238",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "5.06%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Markets",
+      "headline": "Chip shares drag Wall Street down as the 10-year yield touches 5.10%",
+      "body": [
+        "American shares fell for a second day on Tuesday. The S&P 500 lost 0.3% to close at 7,393, the Nasdaq, which is heavy with technology companies, lost 0.6%, and the Dow was almost flat. About 58% of the companies in the S&P 500 ended lower.",
+        "Chipmakers led the fall. Micron dropped 4.5%, Intel 1.6%, AMD 1.5% and Nvidia 1.2%. The Associated Press ties the weakness to the new American law that further limits sales of advanced chips and chipmaking machines to China, which takes effect on Friday. Travel companies also slipped after Monday's strike on Havana.",
+        "Government bonds were sold too. The yield on ten-year US debt rose from 5.04% to 5.06%, and briefly reached 5.10%, its highest in nearly four weeks. Europe barely moved: the STOXX 600 added 0.1%, its eighth gain in a row. In Budapest the BUX rose 0.8%."
+      ],
+      "why": [
+        "None of this spoils the year. The S&P 500 is up 8% in 2026 and sits within 5.5% of its October record. But the two things that fell on Tuesday are connected, and they are the story to carry into January.",
+        "A bond's yield is the yearly return a buyer gets at today's price. At 5.06%, lending the American government $10,000 for ten years pays about $506 a year, with almost no risk. The more that safe option pays, the less investors will pay for company profits that lie years ahead, and chipmakers' prices rest heavily on such profits. Nvidia is already about 25% lower this year.",
+        "Yields are high because the Federal Reserve, America's central bank, raised its rate in December and signalled more rises. Tonight, Budapest time, it publishes the minutes of that meeting. Read them for how worried its members are about inflation. Thursday brings weekly figures on jobless claims, after a report showing employers cut 6,000 jobs in November."
+      ],
+      "sources": [
+        [
+          "AP via Yahoo Finance",
+          "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+        ],
+        [
+          "AP via Pittsburgh Post-Gazette",
+          "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+        ],
+        [
+          "TL;DR Daily News",
+          "https://tldrdailynews.com/news/business/business/wall-street-extends-losses-as-tech-slides-and-treasury-yields-hit-506percent-vqr2usa5v"
+        ],
+        [
+          "Trading Economics (STOXX 600)",
+          "https://tradingeconomics.com/euro-area/stock-market"
+        ],
+        [
+          "ad-hoc-news (BUX)",
+          "https://www.ad-hoc-news.de/boerse/news/marktberichte/bux-closes-tuesday-0-77-prozent-higher-at-148-257-14-points/70709621"
+        ]
+      ],
+      "short": "Chips fall, bond yields climb",
+      "standfirst": "Wall Street slipped for a second day as chipmakers fell and the return on safe American government debt crept higher, with the Fed's December minutes due tonight."
+    },
+    {
+      "kicker": "World",
+      "headline": "Putin admits a Russian missile flew into Finland, and calls it a malfunction",
+      "body": [
+        "Vladimir Putin has confirmed that the missile Finnish fighter jets shot down on 23 December was Russian. After telephoning Finland's president, Alexander Stubb, on Monday, he told reporters that a combat missile had regrettably violated Finnish airspace because a technical fault sent it off course. He called it unintentional, said Russia recognised its responsibility, and promised an investigation. CBS News notes that he stopped short of apologising.",
+        "He added that an order to destroy the missile was given, but the Russian military did not have time to act.",
+        "Mr Stubb said the call was Mr Putin's idea and that he had demanded a full account. Finland will keep investigating and will shortly decide on further measures, on its own and with its partners in the EU and NATO. He has said there is so far no reason to think the act was deliberate. The missile was a Kh-101, launched from bombers and carrying a 450 kg warhead. Al Jazeera reports that it was flying near an ammunition depot."
+      ],
+      "why": [
+        "The admission is the news. CBS says it appears to be the first time Mr Putin has acknowledged that a Russian weapon entered a NATO country. In the same remarks he denied that a Russian drone had crossed into Poland last week.",
+        "Why admit this one? One analyst quoted by the Associated Press, John Lough of the NEST Centre, suggests Moscow feared the affair could get out of control and does not want a shooting war with NATO.",
+        "What nobody outside Russia can yet check is whether it really was a fault. Finland's investigators hold the missile's electronic parts, and their findings are the thing to wait for. Watch, too, what measures Helsinki announces, and whether the New Year truce in Ukraine, due from 31 December to 2 January, holds; Kyiv says Russia is preparing a large strike first."
+      ],
+      "sources": [
+        [
+          "AP via ABC News",
+          "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568"
+        ],
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+        ]
+      ],
+      "short": "Putin admits missile entered Finland"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "Madal Cafe at Nyugati",
+    "where": "Teréz körút 58, District VI, a few steps from Nyugati station",
+    "body": [
+      "Madal was one of the first cafés in Budapest to take coffee seriously, and it has just opened its fifth shop, on the Grand Boulevard beside Nyugati station. The first opened in 2013 on Hollán Ernő utca in Újlipótváros; the others are on Ferenciek tere, Alkotmány utca and Király utca.",
+      "The name comes from Sri Chinmoy, a teacher of meditation who was called Madal as a child, and the idea behind the cafés is a calm place where anyone can sit and recharge. The house motto is Good Coffee. Good Karma. Since 2014 the chain has roasted its own beans every week in a small roastery outside the city.",
+      "The menu is what you would hope for: espresso, cappuccino, flat white and several filter coffees, with pastries and biscuits at the counter, some of them vegan. This winter all five shops also serve a purple cardamom chai latte made with ube, a purple yam. The new shop has a quieter corner meant for reading or working on a laptop, which is useful if you have an hour before a train.",
+      "We Love Budapest reported the opening on 2 December without giving a date, hours or prices. A later piece in Street Kitchen, which is marked as sponsored, says the café opened in early December and opens at 7:30 on weekdays; it gives no closing time and no weekend hours. Nothing was said about New Year's Eve or New Year's Day, so check before you go."
+    ],
+    "sources": [
+      [
+        "We Love Budapest (in Hungarian)",
+        "https://welovebudapest.com/cikk/2026/12/02/uj-madal-cafe-kavezo-terez-korut-nyugati-palyaudvar/"
+      ],
+      [
+        "Budapest Going Out (in Hungarian)",
+        "https://budapestgoingout.hu/cikk/uj-madal-kavezo-nyilt-a-nyugati-palyaudvar-kozeleben"
+      ],
+      [
+        "Street Kitchen (in Hungarian, sponsored)",
+        "https://streetkitchen.hu/cikkek/madal-cafe-nyugati-terez-korut-specialty-kavezo"
+      ]
+    ],
+    "short": "Madal's new café at Nyugati"
+  },
+  "job": {
+    "kicker": "Job of the day",
+    "headline": "Junior Compliance Officer (Junior Compliance munkatárs)",
+    "employer": "UniCredit Bank Hungary, Budapest",
+    "facts": [
+      [
+        "Type",
+        "Full-time, listed by iAgora as a graduate job. Not an internship"
+      ],
+      [
+        "Work",
+        "Advising the bank's business teams on consumer protection, conflicts of interest and capital-markets rules; running regular control checks and taking part in ethics investigations and risk analysis; keeping compliance policies up to date; following changes in Hungarian and international regulation and summarising them for management"
+      ],
+      [
+        "Asks for",
+        "A university degree in economics or law. Analytical and problem-solving skills, teamwork and good communication. A law degree or compliance experience is an advantage; no years of experience are required"
+      ],
+      [
+        "Languages",
+        "Fluent business English, written and spoken. No level of Hungarian is stated, but the advert itself is written in Hungarian and lists Hungarian as a language, so expect to need it at work"
+      ],
+      [
+        "Pay",
+        "Not stated. Listed benefits include a performance bonus, cafeteria benefits, private health insurance after probation, help with commuting and an extra day off a year"
+      ],
+      [
+        "Where",
+        "Budapest; the head office on Szabadság tér is mentioned. Home office is possible under the bank's internal policy, with no number of days given"
+      ],
+      [
+        "Apply",
+        "Through iAgora, which needs a free account, or by email to unicreditjob@unicreditgroup.hu. Posted on 1 December and checked by the site on 30 December"
+      ],
+      [
+        "Unusual",
+        "The deadline shown is 1 November 2027, almost a year away, which may be a mistake; do not rely on it"
+      ]
+    ],
+    "why": "Compliance is the part of a bank that checks the bank itself follows the rules, and it is a common way in for economics graduates who like regulation more than spreadsheets. This advert asks for a degree and fluent English and no experience, which is rare. The open question is Hungarian. Everything about the advert suggests the daily work is partly in Hungarian, and B1/B2 may or may not be enough. It is worth one email to the address above to ask before you apply.",
+    "sources": [
+      [
+        "iAgora",
+        "https://www.iagora.com/work/en/offer/job-hungary-finance/6643654"
+      ]
+    ],
+    "short": "Junior compliance officer, UniCredit"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: megcsinálom vagy csinálom meg?",
+      "instruction": "Where does the verbal prefix (igekötő) go? In a neutral sentence it stays on the front of the verb. After nem, after a question word, after a stressed word such as csak, and in the imperative it moves behind the verb. With kell, akar and szeretne it stands in front of them or stays on the infinitive. Choose the right form in brackets.",
+      "numbered": true,
+      "lines": [
+        "Tegnap nem (elmentem / mentem el) az órára.",
+        "Holnap (megírom / írom meg) a házi feladatot.",
+        "Ki (megette / ette meg) a tortámat?",
+        "Nyáron szeretnék (elmenni / menni el) Kanadába.",
+        "Sajnos (fel kell hívnom / felhívnom kell) a főnökömet.",
+        "(Leülj / Ülj le), kérlek!",
+        "Csak Anna (megnézte / nézte meg) a filmet.",
+        "Már (befejeztem / fejeztem be) a könyvet."
+      ],
+      "translate": "Translate: I don't want to get up. [to get up = felkelni]",
+      "answers": [
+        "Tegnap nem <b>mentem el</b> az órára. (I didn't go to class yesterday.) After nem the prefix moves behind the verb.",
+        "Holnap <b>megírom</b> a házi feladatot. (I'll write the homework tomorrow.) A neutral sentence: the prefix stays in front.",
+        "Ki <b>ette meg</b> a tortámat? (Who ate my cake?) A question word stands directly before the verb, so the prefix moves behind it.",
+        "Nyáron szeretnék <b>elmenni</b> Kanadába. (I would like to go to Canada in the summer.) On an infinitive the prefix stays attached. El szeretnék menni is also correct; menni el is not.",
+        "Sajnos <b>fel kell hívnom</b> a főnökömet. (Unfortunately I have to call my boss.) In a neutral sentence the prefix jumps in front of kell.",
+        "<b>Ülj le</b>, kérlek! (Sit down, please!) In the imperative the prefix follows the verb.",
+        "Csak Anna <b>nézte meg</b> a filmet. (Only Anna watched the film.) Csak Anna is stressed and takes the place before the verb.",
+        "Már <b>befejeztem</b> a könyvet. (I have already finished the book.) Neutral, so the prefix stays in front."
+      ],
+      "translate_answer": "Nem akarok felkelni. (Nem stands before akarok, and the prefix stays on the infinitive.)"
+    },
+    {
+      "language": "French",
+      "level": "A1",
+      "title": "Français : je fais les courses",
+      "lesson": {
+        "title": "Faire and common expressions",
+        "points": [
+          "Faire means to do or to make. It is irregular: je fais, tu fais, il/elle fait, nous faisons, vous faites, ils/elles font.",
+          "The trap is the plural: vous faites (not faisez) and ils font (not faisent).",
+          "French uses faire for many everyday activities: faire les courses (to do the shopping), faire la cuisine (to cook), faire le ménage (to do the housework), faire une promenade (to go for a walk).",
+          "It is also the verb for the weather, always with il: il fait beau (the weather is nice), il fait froid (it is cold), il fait chaud (it is hot)."
+        ],
+        "examples": [
+          [
+            "Je fais la cuisine.",
+            "I am cooking."
+          ],
+          [
+            "Tu fais les courses samedi ?",
+            "Are you doing the shopping on Saturday?"
+          ],
+          [
+            "Nous faisons une promenade.",
+            "We are going for a walk."
+          ],
+          [
+            "Vous faites le ménage.",
+            "You are doing the housework."
+          ],
+          [
+            "Il fait froid à Budapest.",
+            "It is cold in Budapest."
+          ]
+        ]
+      },
+      "instruction": "Complete the conversation with the words below. Fais and fait are each used twice, the others once. Square brackets give the meaning.",
+      "bank": [
+        "fais",
+        "fais",
+        "fait",
+        "fait",
+        "faisons",
+        "faites",
+        "font",
+        "froid"
+      ],
+      "numbered": false,
+      "lines": [
+        "— Marc, qu'est-ce que tu ___ samedi ? [qu'est-ce que = what]",
+        "— Je ___ les courses avec ma mère.",
+        "— Et dimanche, ta mère et toi, vous ___ une promenade ? [toi = you]",
+        "— Non, il fait trop ___ ! [trop = too]",
+        "— Alors, qu'est-ce que vous faites ? [alors = so]",
+        "— Nous ___ la cuisine à la maison. [à la maison = at home]",
+        "— Et ton père, il ___ la cuisine aussi ? [aussi = too, also]",
+        "— Non ! Mon père et mon frère ___ le ménage.",
+        "— Aujourd'hui il ___ beau. Tu vas au parc ? [aujourd'hui = today]",
+        "— Oui, à trois heures."
+      ],
+      "translate": "Translate: It is hot. We are doing the shopping and my sisters are cooking. [my sisters = mes sœurs; and = et]",
+      "answers": [
+        "Qu'est-ce que tu <b>fais</b> samedi ? (What are you doing on Saturday?) Tu fais.",
+        "Je <b>fais</b> les courses avec ma mère. (I am doing the shopping with my mother.) Je fais: the same form as for tu.",
+        "Vous <b>faites</b> une promenade ? (Are you going for a walk?) Vous faites, not faisez.",
+        "Non, il fait trop <b>froid</b> ! (No, it is too cold!) Il fait + froid for the weather.",
+        "Nous <b>faisons</b> la cuisine à la maison. (We cook at home.) Nous faisons.",
+        "Il <b>fait</b> la cuisine aussi ? (Does he cook too?) Il fait.",
+        "Mon père et mon frère <b>font</b> le ménage. (My father and my brother do the housework.) Two people = ils, so font.",
+        "Aujourd'hui il <b>fait</b> beau. (The weather is nice today.) Weather always takes il fait."
+      ],
+      "translate_answer": "Il fait chaud. Nous faisons les courses et mes sœurs font la cuisine. (Mes sœurs = elles, so font.)"
+    }
+  ],
+  "weather_home": "Vaughan: high about 1°C, low about −2°C; dry and mostly cloudy, with a north-west breeze.",
+  "on_this_day": {
+    "year": "1916",
+    "text": "Charles IV was crowned King of Hungary in the Matthias Church in Buda, in the middle of the First World War; it was the last coronation of a Hungarian king."
+  }
+}
