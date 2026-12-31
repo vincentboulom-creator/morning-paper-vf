@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-31",
+  "weather": "Budapest: high about 10°C, low about 6°C; mild and cloudy, with light rain in the morning and more rain in the evening (take an umbrella tonight), and a moderate southerly breeze.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Wednesday's close",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "7,331",
+        "−0.8%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "663",
+        "+0.1%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "149,109",
+        "+0.6%"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "238",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "5.07%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Markets",
+      "headline": "The Fed's minutes point to more rate rises, and Wall Street falls for a third day",
+      "body": [
+        "The Federal Reserve, America's central bank, published the minutes of its December meeting on Wednesday evening. They show that almost all of its officials think inflation is more likely to surprise on the high side, and almost all expect that further rate rises will be needed, at a gradual pace.",
+        "The December rise itself, a quarter of a percentage point to a range of 4.00% to 4.25%, was unanimous. The minutes add a detail the vote hid: a couple of officials would have been ready to raise by half a point.",
+        "Shares were already falling before the minutes came out, and stayed down. The S&P 500 lost 0.8% to 7,331, its third loss in a row, and the Dow fell 1.0%, back under 50,000. Nvidia and Meta each lost more than 2%. The ten-year government bond yield barely moved, at 5.07%. In Europe the STOXX 600 edged up to 663, and the BUX rose 0.6%."
+      ],
+      "why": [
+        "Minutes rarely change the story; they show how firmly the Fed believes it. This set says December's rise was not a one-off. The officials' own median forecast puts the rate at 4.6% at the end of 2027. The middle of today's range is 4.125%, so that is roughly two more quarter-point rises.",
+        "That explains why bonds hardly reacted: a yield above 5% already assumed it. Shares had more to lose, because higher safe returns make investors pay less for profits that lie years ahead.",
+        "Europeans feel it through the dollar, which reached its strongest level since March 2025 on one common index. That makes oil and other goods priced in dollars dearer for anyone paying in euros or forints.",
+        "Wall Street trades today and closes on Friday. Watch the weekly jobless claims this afternoon, and the Fed's next meeting on 26 and 27 January; estimates of the chance of a rise then range from about 60% to 85%, depending on the source."
+      ],
+      "sources": [
+        [
+          "Yahoo Finance live",
+          "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+        ],
+        [
+          "FinanceInTime",
+          "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived"
+        ],
+        [
+          "Eurasia Business News",
+          "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+        ],
+        [
+          "Babypips",
+          "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-30"
+        ],
+        [
+          "MLQ.ai (STOXX 600)",
+          "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+        ],
+        [
+          "ad-hoc-news (BUX)",
+          "https://www.ad-hoc-news.de/boerse/news/marktberichte/bux-closes-wednesday-0-57-prozent-higher-at-149-108-50-points/70712279"
+        ]
+      ],
+      "short": "Fed minutes signal more rises",
+      "standfirst": "Almost all of the Fed's officials expect to raise interest rates again in 2027, the December minutes show, and American shares ended lower for a third day."
+    },
+    {
+      "kicker": "World",
+      "headline": "Ukraine and Russia swap prisoners before a New Year truce that starts tonight",
+      "body": [
+        "A 48-hour ceasefire between Russia and Ukraine is due to begin at 11 pm Kyiv time tonight, which is 10 pm in Budapest. It is the second of three holiday truces agreed this winter; the first was at Christmas.",
+        "It comes with an exchange of 1,400 prisoners, 700 from each side, over two days. The first group, about 350 each way, crossed at the border between Ukraine and Belarus on Wednesday; the rest are due today.",
+        "The night before was violent. Ukraine says Russia fired about 55 missiles and 350 drones at power, heating and water systems, leaving more than 420,000 households without electricity. One person was killed near Kyiv. Russia says it hit military and energy targets. In Russia's Kursk region, the governor said a Ukrainian strike on the town of Lgov killed people at a grocery shop and a police station; reports of the toll range from 10 to 15. Kyiv has not commented."
+      ],
+      "why": [
+        "Two things are true at once. Prisoners are going home in large numbers. And each pause has been preceded by a heavy attack. President Zelensky said strikes like Tuesday night's take away people's heat and light and also empty diplomacy of meaning.",
+        "How the Christmas truce went is described differently. CBS says each side accused the other of breaking it and that bombardment resumed when it ended; Quartz, citing the BBC, says it held without major incidents despite hundreds of small violations.",
+        "These are pauses, not peace. CBS reports that the American-led talks have made no breakthrough on the main disputes. A Kremlin aide says America's envoys are working towards a new round in Abu Dhabi, possibly in January.",
+        "Watch whether tonight's truce holds until Saturday, whether today's exchange is completed, and the third truce planned for Orthodox Christmas in the first week of January."
+      ],
+      "sources": [
+        [
+          "CBS News / AP",
+          "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+        ],
+        [
+          "The National",
+          "https://www.thenationalnews.com/news/europe/2026/12/30/prisoner-of-war-swap-begins-between-ukraine-and-russia-before-new-year-ceasefire/"
+        ],
+        [
+          "Quartz",
+          "https://qz.com/russia-ukraine-deadly-strikes-prisoner-swap-new-year-ceasefire-123026"
+        ]
+      ],
+      "short": "Ukraine truce begins tonight"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "The Stühmer chocolate exhibition",
+    "where": "Hungarian Museum of Trade and Tourism (Magyar Kereskedelmi és Vendéglátóipari Múzeum, MKVM), Óbuda, District III",
+    "body": [
+      "If you have ever bought a Tibi bar or a flowered box of Százszorszép, you have met Stühmer. This exhibition tells the whole story, and it fills the museum's entire upper floor with more than 500 objects, about four fifths of them never shown in public before.",
+      "The business goes back to 1868, when Frigyes Stühmer, who was born in Hamburg, set up as a sweet-maker in Pest. Between the wars it became Hungary's largest chocolate factory, on Vágóhíd utca in Ferencváros, with more than 60 shops of its own, including one in Paris. One family rule survives: the Stühmer children were allowed to eat only the chocolate that came out wrong. The state took the firm over in 1948 and renamed it the Budapest Chocolate Factory; the name was revived about twenty years ago.",
+      "Much of the show is about design, because Stühmer hired good artists. There are original posters, shop-front designs, and the cocoa-bird trademark drawn by Jenő Haranghy. There is a period shop interior, a Christmas tree hung with old ornaments, and a tool once used to fringe the paper on szaloncukor, the Christmas sweets. The newest exhibit is a bar of space chocolate: a Stühmer chocolate flew to the International Space Station in 2025 with the Hungarian astronaut Tibor Kapu, whose mission patch is on display too.",
+      "It is built for everyone, with scents, sounds, games, Braille labels and objects to touch. Nothing I read mentions English texts, but posters and packaging explain themselves.",
+      "The exhibition runs until 10 May and then moves to Eger. None of the articles gave the street address, opening hours or ticket prices, and the museum's own page would not open this morning. Many museums close on 1 January, so check before you set out."
+    ],
+    "sources": [
+      [
+        "Múlt-kor (in Hungarian)",
+        "https://mult-kor.hu/kiallitas-nyilt-a-stuhmer-csokoladegyar-150-eves-torteneterol-budapesten-20261204"
+      ],
+      [
+        "Turizmus.com (in Hungarian)",
+        "https://turizmus.com/cikk/programok/stuhmer-kiallitas-mkvm-urcsokitol-kakaomadarig"
+      ],
+      [
+        "Magyar Múzeumok (in Hungarian)",
+        "https://magyarmuzeumok.hu/cikk/a-kis-cukorkauzemtol-a-vilagurig-nagyszabasu-stuhmer-kiallitas-nyilik-az-mkvm-ben"
+      ],
+      [
+        "We Love Budapest (in Hungarian)",
+        "https://welovebudapest.com/program/stuhmer-kiallitas-magyar-kereskedelmi-es-vendeglatoipari-muzeum-2026-december/"
+      ]
+    ],
+    "short": "Stühmer: 150 years of chocolate"
+  },
+  "job": {
+    "kicker": "Job of the day",
+    "headline": "Operational Center Analyst, Citi Security & Investigative Services",
+    "employer": "Citi, Budapest",
+    "facts": [
+      [
+        "Type",
+        "Full-time, listed by iAgora as a graduate job. Nothing in the advert mentions students or interns"
+      ],
+      [
+        "Work",
+        "The finance desk of the bank's security department: raising purchase orders, confirming deliveries and getting invoices paid; calculating and posting accruals (costs recorded before the invoice arrives); journal entries, including for fixed assets; keeping supplier records up to date; regular expense reports; helping to bring contractors on board"
+      ],
+      [
+        "Asks for",
+        "A bachelor's degree at least, or equivalent work experience. Experience of accounts payable and invoice processing is preferred, not required; no number of years is given. A self-starter with strong communication and computer skills"
+      ],
+      [
+        "Languages",
+        "English. Hungarian is not mentioned"
+      ],
+      [
+        "Pay",
+        "A range of 6,465,320 to 10,069,680 forints a year is shown, which is about 539,000 to 839,000 a month. Benefits listed include cafeteria, a home-office allowance, private medical care, a voluntary pension contribution and life insurance"
+      ],
+      [
+        "Where",
+        "Budapest, hybrid: up to two days a week from home. No office address is given"
+      ],
+      [
+        "Apply",
+        "Through iAgora, which needs a free account; the listing says it comes from Citi's own careers site. Posted on 23 December and checked by iAgora on 30 December. No deadline is shown"
+      ],
+      [
+        "Unusual",
+        "The title is misleading. It sounds like a security control room, but the duties described are accounting and purchasing support"
+      ]
+    ],
+    "why": "This is a plain way into a large bank: a real full-time job, in English, that asks for a degree and no fixed years of experience, and unusually for Budapest it shows the pay. The work is the routine end of finance, paying invoices and booking costs, so it suits someone who wants a first job with a known name more than someone set on analysis from day one. One caution: the range is wide and its low end is modest, so ask early where a new graduate would start.",
+    "sources": [
+      [
+        "iAgora",
+        "https://www.iagora.com/work/en/offer/job-hungary-finance/6718563"
+      ]
+    ],
+    "short": "Finance operations analyst, Citi"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: gondolok rád",
+      "instruction": "Many Hungarian verbs demand a particular case ending on the noun that follows (their vonzat), and it is often not the one English suggests. Add the right ending to the word in brackets.",
+      "numbered": true,
+      "lines": [
+        "Sokat gondolok ___. (a nagymamám)",
+        "Anna nagyon fél ___. (a kutyák)",
+        "Holnap találkozom ___. (a barátom)",
+        "Nagyon örülök ___. (az ajándék)",
+        "Már egy órája várok ___. (a busz)",
+        "Péter szerelmes ___. (Kati)",
+        "Egész este ___ beszéltünk. (a vizsga)",
+        "Segítesz ___ a házi feladatban? (a testvéred)"
+      ],
+      "translate": "Translate: I am afraid of the exam.",
+      "answers": [
+        "Sokat gondolok <b>a nagymamámra</b>. (I think of my grandmother a lot.) Gondol valakire: -ra/-re.",
+        "Anna nagyon fél <b>a kutyáktól</b>. (Anna is very afraid of dogs.) Fél valamitől: -tól/-től.",
+        "Holnap találkozom <b>a barátommal</b>. (I am meeting my friend tomorrow.) Találkozik valakivel: -val/-vel, and the v becomes the last consonant: barátom + mal.",
+        "Nagyon örülök <b>az ajándéknak</b>. (I am very happy about the present.) Örül valaminek: -nak/-nek.",
+        "Már egy órája várok <b>a buszra</b>. (I have been waiting for the bus for an hour.) Vár valamire: -ra/-re. Várom a buszt is also possible, but then the verb is definite.",
+        "Péter szerelmes <b>Katiba</b>. (Péter is in love with Kati.) Szerelmes valakibe: -ba/-be, into, not with.",
+        "Egész este <b>a vizsgáról</b> beszéltünk. (We talked about the exam all evening.) Beszél valamiről: -ról/-ről; the final a lengthens to á.",
+        "Segítesz <b>a testvérednek</b> a házi feladatban? (Will you help your brother or sister with the homework?) Segít valakinek: -nak/-nek."
+      ],
+      "translate_answer": "Félek a vizsgától. (Fél takes -tól/-től; vizsga becomes vizsgá- before the ending.)"
+    },
+    {
+      "language": "French",
+      "level": "A1",
+      "title": "Français : révision",
+      "lesson": {
+        "title": "Review: possessives, aller, numbers and time, faire",
+        "points": [
+          "My is mon before a masculine noun, ma before a feminine noun and mes before a plural; your (tu) and his or her work the same way: ton, ta, tes and son, sa, ses. Before a feminine noun that begins with a vowel use mon, ton, son: mon amie.",
+          "Aller (to go): je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont. After it, à + le becomes au and à + les becomes aux; à la and à l' do not change.",
+          "The time is Il est + number + heures, but Il est une heure for one o'clock. Days take no capital letter and no word for on: Je travaille lundi.",
+          "Faire (to do, to make): je fais, tu fais, il/elle fait, nous faisons, vous faites, ils/elles font. The weather uses il fait: il fait froid. The trap today: vous faites, never faisez."
+        ],
+        "examples": [
+          [
+            "Ma sœur va à la banque.",
+            "My sister is going to the bank."
+          ],
+          [
+            "Nous allons au cinéma samedi.",
+            "We are going to the cinema on Saturday."
+          ],
+          [
+            "Il est une heure.",
+            "It is one o'clock."
+          ],
+          [
+            "Vous faites les courses ?",
+            "Are you doing the shopping?"
+          ],
+          [
+            "Il fait froid aujourd'hui.",
+            "It is cold today."
+          ]
+        ]
+      },
+      "instruction": "Choose the right word or words in round brackets. Square brackets give the meaning and the gender (m = masculine, f = feminine).",
+      "numbered": true,
+      "lines": [
+        "C'est (mon / ma) mère. [la mère = the mother, f]",
+        "Nous (allons / allez) au parc. [le parc = the park, m]",
+        "Elle va (au / à la) gare. [la gare = the station, f]",
+        "Il est (un heure / une heure).",
+        "Vous (faites / faisez) la cuisine ? [faire la cuisine = to cook]",
+        "Paul aime (son / ses) parents. [les parents = the parents, plural]",
+        "Je vais (à le / au) marché. [le marché = the market, m]",
+        "Aujourd'hui il (est / fait) beau. [aujourd'hui = today]",
+        "(Mon / Ma) amie Sophie va à Paris. [une amie = a female friend, f]",
+        "Mes frères (fait / font) le ménage (dimanche / le Dimanche). [les frères = the brothers; faire le ménage = to do the housework; on Sunday]"
+      ],
+      "translate": "Translate: It is eight o'clock. My father is going to the office and I am doing the shopping. [the office = le bureau, m; and = et]",
+      "answers": [
+        "C'est <b>ma</b> mère. (She is my mother.) Mère is feminine.",
+        "Nous <b>allons</b> au parc. (We are going to the park.) Nous allons; allez goes with vous.",
+        "Elle va <b>à la</b> gare. (She is going to the station.) Gare is feminine, so à la.",
+        "Il est <b>une heure</b>. (It is one o'clock.) Heure is feminine: une, and no -s.",
+        "Vous <b>faites</b> la cuisine ? (Are you cooking?) Vous faites; faisez does not exist.",
+        "Paul aime <b>ses</b> parents. (Paul loves his parents.) Parents is plural, so ses.",
+        "Je vais <b>au</b> marché. (I am going to the market.) À + le always becomes au.",
+        "Aujourd'hui il <b>fait</b> beau. (The weather is nice today.) Weather takes il fait, not il est.",
+        "<b>Mon</b> amie Sophie va à Paris. (My friend Sophie is going to Paris.) Amie is feminine but begins with a vowel, so mon.",
+        "Mes frères <b>font</b> le ménage <b>dimanche</b>. (My brothers are doing the housework on Sunday.) Mes frères = ils, so font; the day has no capital and no word for on."
+      ],
+      "translate_answer": "Il est huit heures. Mon père va au bureau et je fais les courses. (À + le = au; je fais.)"
+    }
+  ],
+  "weather_home": "Vaughan: high about 3°C, low about −3°C; a mix of sun and cloud in the morning, mainly sunny in the afternoon, and dry for most of the day.",
+  "on_this_day": {
+    "year": "1857",
+    "text": "Queen Victoria chose Ottawa, then a small lumber town, as the capital of the Province of Canada, ahead of Toronto, Kingston, Montreal and Quebec City."
+  }
+}
