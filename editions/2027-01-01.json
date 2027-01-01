@@ -1,0 +1,259 @@
+{
+  "date": "2027-01-01",
+  "weather": "Budapest: high about 8°C, low about 4°C; mostly dry with some sunshine and a light breeze, though a passing shower is possible. Rain is much more likely on Saturday.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Thursday's close (BUX: Wednesday, its last session of 2026)",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "7,266",
+        "−0.9%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "663",
+        "0.0%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "149,109",
+        "+0.6%"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "238",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "5.21%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Markets",
+      "headline": "Wall Street ends 2026 up 6%, its smallest gain in four years, as oil jumps again",
+      "body": [
+        "American shares closed the year on a sour note. On Thursday the S&P 500 fell 0.9% to 7,266, its fourth loss in a row; the Dow and the Nasdaq dropped by about as much. Oil did the damage. Brent crude jumped 7% to about $90 a barrel after reports that President Trump is considering new strikes on Iran (see the next story). The ten-year government bond yield rose to 5.21% from 5.06%.",
+        "For the whole of 2026 the S&P 500 gained 6.1%, the Nasdaq 5.4% and the Dow 3.0%. It is the fourth annual rise in a row but the smallest of the four, and December was the S&P 500's fourth monthly fall running, its longest such streak since 2011.",
+        "Europe did better. The STOXX 600 was almost unchanged on Thursday at 663 and rose 11.9% over the year, led by energy companies, up 40.8%. Budapest did not trade on Thursday; one closing table puts the BUX about 34% higher for the year."
+      ],
+      "why": [
+        "The year's number hides its shape. Investors began 2026 expecting interest rates to be cut. Then the war with Iran closed the Strait of Hormuz, Brent rose about 48% over the year, inflation picked up and the Fed raised rates twice instead.",
+        "Bonds tell the story best. The ten-year yield, the rate America pays to borrow for a decade, started the year at 4.18%. At 5.21% it is 1.03 percentage points higher, and one report says it is the highest year-end level since 1999.",
+        "That is why oil refiners were the winners and last year's favourites the losers: Nvidia fell 41% in the final quarter alone. Europe, with few big technology firms and many energy ones, came out ahead of America for a second year. Not everywhere, though: France's CAC 40 lost 2.8%.",
+        "Markets are shut today and reopen on Monday. Watch for any decision on Iran, which would move oil first, and the Fed's meeting on 27 January, where futures prices imply a high chance of another rise."
+      ],
+      "sources": [
+        [
+          "AP via The Journal Gazette",
+          "https://www.journalgazette.net/business/markets-slides-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_bb0661f8-f5ff-5a51-9b0c-eb265cac67a1.html"
+        ],
+        [
+          "Unbiased Headlines",
+          "https://unbiasedheadlines.com/article/sp-500-closes-2026-up-614-after-four-straight-daily-losses-weakest-year-since"
+        ],
+        [
+          "StockTitan live",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        ],
+        [
+          "Reuters via Business Recorder (Europe)",
+          "https://www.brecorder.com/news/40456196/european-shares-end-2026-with-fourth-straight-annual-gain"
+        ],
+        [
+          "ad-hoc-news (BUX)",
+          "https://www.ad-hoc-news.de/boerse/news/marktberichte/bux-closes-wednesday-0-57-prozent-higher-at-149-108-50-points/70712279"
+        ]
+      ],
+      "short": "Wall Street's 2026: up 6%",
+      "standfirst": "The S&P 500 finished 2026 with a gain of 6.1% after a fourth straight monthly fall, while oil jumped and the ten-year yield closed the year at 5.21%."
+    },
+    {
+      "kicker": "World",
+      "headline": "Trump weighs new strikes on Iran, and Tehran says it is ready for war",
+      "body": [
+        "President Trump met his national security team at his Florida home on Wednesday to discuss options on Iran, including a return to air strikes, according to Reuters, which cites two people familiar with the talks. The news site Axios reported that an American official said the aim would be to push Iran back to negotiations. Asked on Thursday, Trump told Axios that no decision had been made.",
+        "Iran's foreign minister, Abbas Araghchi, told Washington not to threaten his country and said it was more ready for war than ever. He said the reports were meant to undermine diplomacy. Iran's military said several tankers caught fire after hitting mines in the Strait of Hormuz; reports of the number differ, and the claim has not been independently confirmed.",
+        "The war began in February with American and Israeli strikes, one of which killed Iran's supreme leader, Ali Khamenei. A ceasefire agreed in June fell apart within weeks. Since then the United States has blockaded Iran's ports, and neither side has given way."
+      ],
+      "why": [
+        "The meeting can be read two ways: as pressure meant to restart talks, which is how the American official described it, or as preparation for an attack. Nobody outside the room knows which, and Trump says he has not chosen.",
+        "Everyone who buys fuel is affected. Oil rose by 6% to 7% on Thursday on the reports alone, and Europe buys its oil at world prices.",
+        "There is also a clock in Washington. Democrats take control of both houses of Congress next week and have promised to limit the president's power to wage war; the House has already narrowly passed a resolution to that effect.",
+        "Watch the talks that Qatar and Oman are holding to calm things down, and whether the reports from the strait are confirmed. Israel's defence minister says his country is preparing for every possibility."
+      ],
+      "sources": [
+        [
+          "ABC News (Australia) / Reuters",
+          "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"
+        ],
+        [
+          "TimesLIVE / Reuters",
+          "https://www.timeslive.co.za/news/world/2026-12-31-iran-warns-it-is-ready-for-war-as-trump-weighs-resuming-strikes/"
+        ],
+        [
+          "International Business Times",
+          "https://www.ibtimes.com/iran-warns-war-trump-weighs-renewed-strikes-3811462"
+        ]
+      ],
+      "short": "Trump weighs new Iran strikes"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "Keramikcafe",
+    "where": "Rökk Szilárd utca 3, District VIII (Palotanegyed)",
+    "body": [
+      "A café where the point is to do something with your hands. Keramikcafe opened this autumn in the Palace Quarter, a few steps from Bródy Sándor utca and Gutenberg tér, and its shelves hold about 170 plain ceramic pieces: salt shakers, animal figures, mugs, bowls, planters and vases. You choose one, sit down and paint it.",
+      "You do not need to book a workshop or know anything about ceramics, and paints and brushes are provided. The pieces are already shaped; your part is the decoration. They are then fired on the spot, so you come back a few days later to collect yours.",
+      "It is run by Zsuzsa, who works in hospitality and has always made things, with an idea from her elder daughter: people her age, she said, have few places to go where they can do something other than talk. Some visitors come only for coffee and end up painting anyway.",
+      "The coffee is from the Casino Mocca roastery, and there is matcha, tea, fruit syrups, prosecco, pastries, sandwiches and pizza made with Moto Pizza. A big glass front faces the street and a gallery upstairs has quieter corners.",
+      "The article gave no prices, for the ceramics or the menu, and no opening hours, and it does not say whether staff speak English. Today is a public holiday, so check its Instagram page (keramikcafebp) before you go."
+    ],
+    "sources": [
+      [
+        "We Love Budapest (in Hungarian)",
+        "https://welovebudapest.com/cikk/2026/11/18/keramikcafe-kreativ-kavezo-budapest-palotanegyed-jozsefvaros"
+      ],
+      [
+        "We Love Budapest, new places of 2026 (in Hungarian)",
+        "https://welovebudapest.com/toplista/budapest-legjobb-uj-ettermei-gasztro-2026"
+      ]
+    ],
+    "short": "A café where you paint ceramics"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: jobb, szebb, legnagyobb",
+      "instruction": "Comparing things. Write the adjective in brackets in the comparative (-bb) or, where it says so, the superlative (leg- … -bb). Some stems change, and a few are irregular.",
+      "numbered": true,
+      "lines": [
+        "Budapest ___, mint Debrecen. (nagy)",
+        "Ez a kávé sokkal ___, mint a tegnapi. (jó)",
+        "A bátyám két évvel ___ nálam. (idős)",
+        "Ma ___ van, mint tegnap. (hideg)",
+        "Ő az osztály ___ diákja. (okos, superlative)",
+        "Neked ___ időd van, mint nekem. (sok)",
+        "Ez a feladat ___ volt, mint gondoltam. (nehéz)",
+        "Kérek egy ___ szeletet, nem vagyok nagyon éhes. (kicsi)",
+        "Melyik a világ ___ folyója? (hosszú, superlative)",
+        "Anna ___ beszél magyarul, mint én. (szép; here an adverb is needed)"
+      ],
+      "translate": "Translate: My younger sister is taller than me.",
+      "answers": [
+        "Budapest <b>nagyobb</b>, mint Debrecen. (Budapest is bigger than Debrecen.) -bb with a linking vowel after a consonant: nagy + obb.",
+        "Ez a kávé sokkal <b>jobb</b>, mint a tegnapi. (This coffee is much better than yesterday's.) Jó is irregular: jobb.",
+        "A bátyám két évvel <b>idősebb</b> nálam. (My older brother is two years older than me.) Nálam does the job of mint én.",
+        "Ma <b>hidegebb</b> van, mint tegnap. (It is colder today than yesterday.) Front vowels, so -ebb.",
+        "Ő az osztály <b>legokosabb</b> diákja. (He or she is the cleverest student in the class.) Superlative: leg- in front of the comparative.",
+        "Neked <b>több</b> időd van, mint nekem. (You have more time than I do.) Sok is irregular: több.",
+        "Ez a feladat <b>nehezebb</b> volt, mint gondoltam. (This exercise was harder than I thought.) Nehéz shortens its vowel: nehez-.",
+        "Kérek egy <b>kisebb</b> szeletet. (I would like a smaller slice.) Kicsi and kis share the comparative kisebb.",
+        "Melyik a világ <b>leghosszabb</b> folyója? (Which is the longest river in the world?) Hosszú loses its ú: hosszabb.",
+        "Anna <b>szebben</b> beszél magyarul, mint én. (Anna speaks Hungarian more beautifully than I do.) Szép becomes szebb, and the adverb adds -en."
+      ],
+      "translate_answer": "A húgom magasabb, mint én. (Or: A húgom magasabb nálam. Húg already means younger sister.)"
+    },
+    {
+      "language": "French",
+      "level": "A1",
+      "title": "Français : du pain, de la confiture",
+      "lesson": {
+        "title": "Du, de la, des for food and drink",
+        "points": [
+          "When you mean some of a food or drink, not a counted number, French needs a small word that English often leaves out: du before a masculine noun, de la before a feminine noun, de l' before a vowel or silent h, and des before a plural.",
+          "Use it after verbs such as manger (to eat), acheter (to buy) and avoir, and after il y a (there is, there are): Je mange du pain = I eat bread, I am eating some bread.",
+          "The trap: after a negative, all four become plain de (d' before a vowel). Je mange du pain, but Je ne mange pas de pain."
+        ],
+        "examples": [
+          [
+            "Je mange du fromage.",
+            "I am eating (some) cheese."
+          ],
+          [
+            "Tu achètes de la salade ?",
+            "Are you buying (some) salad?"
+          ],
+          [
+            "Il y a de l'eau sur la table.",
+            "There is (some) water on the table."
+          ],
+          [
+            "Nous avons des pommes.",
+            "We have (some) apples."
+          ],
+          [
+            "Elle ne mange pas de viande.",
+            "She does not eat meat."
+          ]
+        ]
+      },
+      "instruction": "Two people look in the fridge before going shopping. Fill each gap with du, de la, de l', des, de or d'. Square brackets give the meaning and the gender (m = masculine, f = feminine).",
+      "numbered": false,
+      "lines": [
+        "— Qu'est-ce qu'il y a dans le frigo ? [What is there in the fridge?]",
+        "— Il y a ___ lait et ___ confiture. [le lait = milk, m; la confiture = jam, f]",
+        "— Et nous avons ___ eau ? [l'eau = water, f]",
+        "— Oui, mais nous n'avons pas ___ pain. [mais = but; le pain = bread, m]",
+        "— Alors j'achète ___ pain et ___ croissants. [alors = so; les croissants, plural]",
+        "— Tu manges ___ viande ce soir ? [la viande = meat, f; ce soir = this evening]",
+        "— Non, je ne mange pas ___ viande. Je mange ___ salade. [la salade = salad, f]",
+        "— Et les enfants ? [the children]",
+        "— Ils mangent ___ pâtes avec ___ fromage. [les pâtes = pasta, plural; avec = with; le fromage = cheese, m]",
+        "— Il y a ___ huile ? [l'huile = oil, f; the h is silent]",
+        "— Non, il n'y a pas ___ huile."
+      ],
+      "translate": "Translate: I eat bread and jam. We do not have any milk.",
+      "answers": [
+        "Il y a <b>du</b> lait et <b>de la</b> confiture. (There is milk and jam.) Lait is masculine, confiture feminine.",
+        "Et nous avons <b>de l'</b>eau ? (And do we have water?) Eau begins with a vowel.",
+        "Oui, mais nous n'avons pas <b>de</b> pain. (Yes, but we have no bread.) After pas: de.",
+        "Alors j'achète <b>du</b> pain et <b>des</b> croissants. (So I am buying bread and croissants.) Masculine, then plural.",
+        "Tu manges <b>de la</b> viande ce soir ? (Are you eating meat this evening?) Viande is feminine.",
+        "Non, je ne mange pas <b>de</b> viande. Je mange <b>de la</b> salade. (No, I am not eating meat. I am eating salad.) De after pas; de la in the positive sentence.",
+        "Ils mangent <b>des</b> pâtes avec <b>du</b> fromage. (They are eating pasta with cheese.) Pâtes is plural, fromage masculine.",
+        "Il y a <b>de l'</b>huile ? (Is there any oil?) The h is silent, so de l'.",
+        "Non, il n'y a pas <b>d'</b>huile. (No, there is no oil.) After pas, de; before a vowel sound it shortens to d'."
+      ],
+      "translate_answer": "Je mange du pain et de la confiture. Nous n'avons pas de lait. (De after pas.)"
+    }
+  ],
+  "quiz": {
+    "title": "The Friday quiz",
+    "label": "Five questions to end the week",
+    "short": "The Friday quiz",
+    "questions": [
+      "January is named after a Roman god with two faces. Which one?",
+      "Which country adopted the euro on 1 January 2026, becoming the 21st member of the euro area?",
+      "The Vienna Philharmonic's New Year's Concert traditionally ends with the Radetzky March. Who composed it?",
+      "How many time zones does Canada have?",
+      "What is the largest lake in Central Europe?"
+    ],
+    "answers": [
+      "Janus, the god of doorways and beginnings, who looks both back and forward.",
+      "Bulgaria.",
+      "Johann Strauss the Elder (the father, not the Waltz King), in 1848.",
+      "Six, from Newfoundland time in the east to Pacific time in the west.",
+      "Lake Balaton, in western Hungary."
+    ]
+  },
+  "weather_home": "Vaughan: high about 4°C, low about −2°C; mainly cloudy in the morning, showers turning to a mix of rain and snow late in the afternoon, and a few flurries in the evening.",
+  "on_this_day": {
+    "year": "1999",
+    "text": "The euro was born as the currency of eleven European Union countries, at first only for accounts and electronic payments; the notes and coins followed three years later."
+  }
+}
