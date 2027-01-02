@@ -1,0 +1,284 @@
+{
+  "date": "2027-01-02",
+  "weather": "Budapest: high about 8°C, low about 3°C; a grey, damp day with light rain at times and a gusty wind. Take an umbrella.",
+  "note": {
+    "from": "Vincent",
+    "text": ""
+  },
+  "snapshot": {
+    "asof": "Thursday's close, unchanged since: markets were shut on Friday (BUX: Wednesday)",
+    "rows": [
+      [
+        "S&P 500",
+        "US",
+        "7,266",
+        "−0.9%"
+      ],
+      [
+        "STOXX 600",
+        "Europe",
+        "663",
+        "0.0%"
+      ],
+      [
+        "BUX",
+        "Budapest",
+        "149,109",
+        "+0.6%"
+      ],
+      [
+        "CAD/HUF",
+        "",
+        "238",
+        ""
+      ],
+      [
+        "US 10-year yield",
+        "",
+        "5.21%",
+        ""
+      ]
+    ]
+  },
+  "briefs": [
+    {
+      "kicker": "Trade",
+      "headline": "Trump raises the tariff on Canadian cars and parts to 35%",
+      "body": [
+        "On New Year's Eve President Trump signed an order lifting the American import tax on passenger cars built in Canada from 25% to 35%, and setting a 35% duty on what the White House calls core car parts. It is not in force yet: it starts within a week of a formal notice from the Commerce Department, and by Thursday evening none had been published.",
+        "The White House says this answers the tariffs Canada placed on American cars. The legal tool is Section 232, a 1962 law that lets a president tax imports on national-security grounds without a vote in Congress.",
+        "Canada's prime minister, Mark Carney, called the move unjustified and said it broke the North American trade agreement. Ottawa would not hesitate to act if it took effect, he said. No countermeasure has been announced."
+      ],
+      "why": [
+        "There is a detail the headline hides. For cars that meet the trade agreement's rules, the 35% is charged only on the part of the car that is not American-made. Take an imaginary $40,000 car with half its content from the United States: the tax falls on $20,000, so it comes to $7,000, not $14,000. The more American parts a Canadian plant uses, the less it pays.",
+        "The people most exposed are in Ontario, whose plants build the Toyota RAV4, the Honda CR-V and the Chrysler Pacifica. Mr Carney says the industry employs 125,000 people in Canada directly and a million in the United States, because the two countries' factories supply each other.",
+        "Mr Trump had threatened 50% in August, so 35% is less than feared. Watch for the Commerce notice, which starts the one-week clock, and for Ottawa's answer: analysts at TD note that Canada met earlier rounds with tariffs of its own and aid for the firms affected."
+      ],
+      "sources": [
+        [
+          "ABC News",
+          "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412"
+        ],
+        [
+          "Fox Business",
+          "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+        ],
+        [
+          "International Business Times",
+          "https://www.ibtimes.com/trump-raises-canadian-vehicle-tariffs-35-percent-3811498"
+        ]
+      ],
+      "short": "US tariff on Canadian cars: 35%",
+      "standfirst": "The United States is raising its tariff on Canadian-built cars and core parts from 25% to 35%; Canada calls it unjustified and has not yet said how it will answer."
+    },
+    {
+      "kicker": "World",
+      "headline": "The United States and Israel resume air strikes on Iran",
+      "body": [
+        "The meeting described in yesterday's paper ended in a decision. On Friday the United States and Israel began a large joint air attack on Iran, the first major strikes in months. President Trump confirmed it on social media. A day earlier he had said nothing was imminent.",
+        "Israel's army said it had resumed strikes to damage Iran's nuclear programme, and that the first wave hit military commanders, missile launch sites and air defences. Iranian state media reported explosions in Tehran, Mashhad, Isfahan and other cities. The American military said operations were continuing.",
+        "Several American outlets, citing unnamed officials, report that Israel tried to kill Iran's supreme leader, Mojtaba Khamenei, in Mashhad. Whether it succeeded is not known, and Israel's statement did not mention him.",
+        "Iran fired ballistic missiles at Israel, where sirens sounded and interceptors were seen over Tel Aviv. Israel has banned gatherings until Sunday evening and suspended civilian flights. Neither side gave casualty figures in the first hours."
+      ],
+      "why": [
+        "Much is still unknown this morning: what was destroyed, how many people have died, and whether Iran's leader is alive. Treat early claims from all sides with care.",
+        "The next question is how far Iran's answer goes. Mr Trump has warned that if Iran hits energy facilities in the region, its own will be destroyed. That reaches Europe through the price of fuel: oil had already jumped to about $90 a barrel on Thursday on reports alone, and markets have not traded since.",
+        "A fight is coming in Washington too. Democrats take control of Congress on Sunday; their House leader, Hakeem Jeffries, says they will use every tool to stop the war, and some have promised to cut its funding. Lawmakers who were briefed expect the strikes to continue for days.",
+        "Watch for word on Khamenei, for any attack on Gulf states or shipping, and for whether a visit to Tehran by five regional foreign ministers, planned for Sunday, still happens."
+      ],
+      "sources": [
+        [
+          "Reuters via Military Times",
+          "https://www.militarytimes.com/news/your-military/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/"
+        ],
+        [
+          "NPR via WAMC",
+          "https://www.wamc.org/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran"
+        ],
+        [
+          "Air & Space Forces Magazine",
+          "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/"
+        ],
+        [
+          "The Defense Post",
+          "https://thedefensepost.com/2027/01/01/us-israel-resume-major-strikes-on-iran-in-joint-operation-true-alliance/"
+        ],
+        [
+          "Iran International",
+          "https://www.iranintl.com/en/202701029854"
+        ]
+      ],
+      "short": "US and Israel strike Iran again"
+    }
+  ],
+  "budapest": {
+    "kicker": "Budapest",
+    "headline": "MAACRAFT showroom",
+    "where": "Rózsa utca 64, District VI (Terézváros)",
+    "body": [
+      "A small shop where every object is a one-off. MAACRAFT is the workshop brand of the Miskolc Autism Foundation: the people who make its pieces are adults with autism or intellectual disabilities, and what they produce is handmade and individual, not factory goods.",
+      "The brand tried a pop-up shop in Budapest last summer. It went well enough that it has now opened a permanent showroom on Rózsa utca, a quiet street in Terézváros, next door to the shop Pikszis. We Love Budapest wrote about the opening in mid-December.",
+      "It is open Tuesday to Saturday from 10:00 to 16:00, so today works, but note the early closing time. It is the sort of place to find a present that nobody else will have, and the money goes back into the workshop.",
+      "The showroom is also collecting for something specific: the foundation wants to raise 10 million forints to buy a second-hand minibus. You can give in the shop or through the foundation's website.",
+      "The article gave no prices and did not list what is on the shelves at the moment, nor whether staff speak English. The hours above were published before the holidays, so a quick check online before setting out is sensible."
+    ],
+    "sources": [
+      [
+        "We Love Budapest (in Hungarian)",
+        "https://welovebudapest.com/cikk/2026/12/17/maacraft-budapest-allando-bemutatoterem-rozsa-utca-adomanygyujtes/"
+      ]
+    ],
+    "short": "Handmade one-offs on Rózsa utca"
+  },
+  "job": {
+    "kicker": "Job of the day",
+    "headline": "Finance Analyst",
+    "employer": "AstraZeneca, Budapest",
+    "facts": [
+      [
+        "Type",
+        "Full-time, listed by iAgora as a graduate job. Nothing in the advert mentions students or interns"
+      ],
+      [
+        "Work",
+        "Helping the finance business partner with budgeting, planning, forecasting and analysis of results; support on the profit and loss account (sales, investment and headcount analysis); building business cases; pricing and market-access models; financial reports"
+      ],
+      [
+        "Asks for",
+        "A degree in finance, business administration, accounting, economics or similar, or equivalent experience. Some professional experience in finance, audit, controlling or financial analysis; no number of years is given. An understanding of budgeting and forecasting"
+      ],
+      [
+        "Languages",
+        "Fluent English, and the listing also names native Hungarian. Applications are only considered if written in English"
+      ],
+      [
+        "Pay",
+        "Not shown"
+      ],
+      [
+        "Where",
+        "Budapest. The listing does not say whether the job is hybrid or office-based"
+      ],
+      [
+        "Apply",
+        "Through iAgora, which needs a free account; the listing says it comes from the company's own careers site. Posted on 10 December and checked by iAgora on 2 January. Closing date: 9 January, a week from today"
+      ],
+      [
+        "Unusual",
+        "The Hungarian requirement. A posting that insists on English-only applications yet lists native Hungarian is worth a direct question to the recruiter before you spend time on it"
+      ]
+    ],
+    "why": "This is the analysis end of finance inside a large drug company: forecasts, business cases and pricing models, not invoice processing. It asks for a degree and only some experience, which internships and a master's thesis can reasonably cover. Two cautions. The Hungarian line may rule you out today, though it is the kind of role to remember for later, and such requirements are sometimes softer than they read. And the deadline is close, so decide this week.",
+    "sources": [
+      [
+        "iAgora",
+        "https://www.iagora.com/work/en/offer/job-hungary-finance/6529557"
+      ]
+    ],
+    "short": "Finance analyst, AstraZeneca"
+  },
+  "languages": [
+    {
+      "language": "Hungarian",
+      "level": "B1/B2",
+      "title": "Magyar: mert, ezért, hanem, pedig",
+      "instruction": "Linking words. Choose the word in brackets that fits the sentence.",
+      "numbered": true,
+      "lines": [
+        "Nem megyek el a buliba, (mert / ezért) fáradt vagyok.",
+        "Esik az eső, (mert / ezért) otthon maradunk.",
+        "(Bár / Mert) sokat tanult, nem sikerült a vizsgája.",
+        "Nem kávét kérek, (de / hanem) teát.",
+        "Szeretem a telet, (de / hanem) a hideget nem bírom.",
+        "Azt mondta, (hogy / ha) holnap telefonál.",
+        "(Ha / Hogy) lesz időm, elmegyek veled moziba.",
+        "Már tíz óra van, ő (pedig / hanem) még mindig alszik.",
+        "Siess, (különben / ezért) lekéssük a vonatot!",
+        "(Miután / Mielőtt) megérkeztem, rögtön felhívtalak."
+      ],
+      "translate": "Translate: I am hungry, so I will make a sandwich.",
+      "answers": [
+        "Nem megyek el a buliba, <b>mert</b> fáradt vagyok. (I am not going to the party because I am tired.) Mert introduces the reason.",
+        "Esik az eső, <b>ezért</b> otthon maradunk. (It is raining, so we are staying at home.) Ezért introduces the result.",
+        "<b>Bár</b> sokat tanult, nem sikerült a vizsgája. (Although he or she studied a lot, the exam did not go well.) Bár = although.",
+        "Nem kávét kérek, <b>hanem</b> teát. (I would like tea, not coffee.) After a negative, 'but rather' is hanem.",
+        "Szeretem a telet, <b>de</b> a hideget nem bírom. (I like winter, but I cannot stand the cold.) No negative to correct, so plain de.",
+        "Azt mondta, <b>hogy</b> holnap telefonál. (He or she said that they would phone tomorrow.) Hogy = that, after verbs of saying.",
+        "<b>Ha</b> lesz időm, elmegyek veled moziba. (If I have time, I will go to the cinema with you.) Ha = if.",
+        "Már tíz óra van, ő <b>pedig</b> még mindig alszik. (It is already ten o'clock, and yet he or she is still asleep.) Pedig in second place marks a contrast: while, whereas.",
+        "Siess, <b>különben</b> lekéssük a vonatot! (Hurry up, otherwise we will miss the train!) Különben = otherwise.",
+        "<b>Miután</b> megérkeztem, rögtön felhívtalak. (After I arrived, I called you straight away.) Miután = after; mielőtt = before, which makes no sense with rögtön here."
+      ],
+      "translate_answer": "Éhes vagyok, ezért csinálok egy szendvicset. (Ezért for the result; készítek also works for 'make'.)"
+    },
+    {
+      "language": "French",
+      "level": "A1",
+      "title": "Français : je veux, je peux",
+      "lesson": {
+        "title": "Vouloir and pouvoir",
+        "points": [
+          "Vouloir means to want and pouvoir means can, to be able to. They are irregular but change in the same way: je veux, tu veux, il/elle veut, nous voulons, vous voulez, ils/elles veulent; je peux, tu peux, il/elle peut, nous pouvons, vous pouvez, ils/elles peuvent.",
+          "Both are usually followed by a second verb, and that second verb stays in the infinitive (the dictionary form): Je veux dormir = I want to sleep. Vouloir can also take a thing: Je veux un café.",
+          "For the negative, ne ... pas goes around veux or peux only, not around the infinitive: Je ne peux pas venir.",
+          "The trap is the spelling: -x for je and tu, -t for il and elle. And nous and vous keep the ou of the infinitive: voulons, pouvez."
+        ],
+        "examples": [
+          [
+            "Je veux un thé.",
+            "I want a tea."
+          ],
+          [
+            "Tu peux venir demain ?",
+            "Can you come tomorrow?"
+          ],
+          [
+            "Elle veut habiter à Paris.",
+            "She wants to live in Paris."
+          ],
+          [
+            "Nous ne pouvons pas rester.",
+            "We cannot stay."
+          ],
+          [
+            "Ils veulent manger maintenant.",
+            "They want to eat now."
+          ]
+        ]
+      },
+      "instruction": "In 1 to 8, write the right form of the verb in round brackets. In 9 and 10, put the words in order to make a sentence. Square brackets give the meaning of words you may not know.",
+      "numbered": true,
+      "lines": [
+        "Je ___ un café, s'il vous plaît. (vouloir)",
+        "Tu ___ venir ce soir ? (pouvoir) [ce soir = this evening]",
+        "Elle ___ parler à Marie. (vouloir)",
+        "Nous ___ manger au restaurant. (vouloir)",
+        "Vous ___ répéter, s'il vous plaît ? (pouvoir) [répéter = to repeat]",
+        "Ils ne ___ pas travailler demain. (pouvoir) [demain = tomorrow]",
+        "Je ne ___ pas aller au cinéma aujourd'hui. (pouvoir) [aujourd'hui = today]",
+        "Les enfants ___ du chocolat. (vouloir) [les enfants = the children]",
+        "pas / ne / je / danser / veux",
+        "nous / aider / pouvons / Paul [aider = to help]"
+      ],
+      "translate": "Translate: Can you come tomorrow? No, I cannot, but I want to come. [but = mais]",
+      "answers": [
+        "Je <b>veux</b> un café, s'il vous plaît. (I want a coffee, please.) Je takes -x.",
+        "Tu <b>peux</b> venir ce soir ? (Can you come this evening?) Tu takes -x too.",
+        "Elle <b>veut</b> parler à Marie. (She wants to speak to Marie.) Elle takes -t.",
+        "Nous <b>voulons</b> manger au restaurant. (We want to eat at the restaurant.) Nous keeps ou.",
+        "Vous <b>pouvez</b> répéter, s'il vous plaît ? (Can you repeat, please?) Vous keeps ou.",
+        "Ils ne <b>peuvent</b> pas travailler demain. (They cannot work tomorrow.) Ne ... pas goes around peuvent.",
+        "Je ne <b>peux</b> pas aller au cinéma aujourd'hui. (I cannot go to the cinema today.)",
+        "Les enfants <b>veulent</b> du chocolat. (The children want some chocolate.) Les enfants = ils.",
+        "<b>Je ne veux pas danser.</b> (I do not want to dance.) Ne ... pas around veux; the infinitive comes last.",
+        "<b>Nous pouvons aider Paul.</b> (We can help Paul.) Subject, pouvoir, infinitive, then the person."
+      ],
+      "translate_answer": "Tu peux venir demain ? Non, je ne peux pas, mais je veux venir. (Vous pouvez venir demain ? is also right.)"
+    }
+  ],
+  "weather_home": "Vaughan: high about 2°C, low about −7°C; cold and dry, with cloud giving way to sunshine after Friday's snow showers.",
+  "on_this_day": {
+    "year": "1959",
+    "text": "The Soviet Union launched Luna 1, the first spacecraft to escape the Earth's gravity; it missed the Moon, its intended target, and went into orbit around the Sun."
+  }
+}
